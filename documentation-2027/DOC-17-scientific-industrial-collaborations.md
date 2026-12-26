@@ -4,6 +4,23 @@ DOC-17 | Revision 1.0 draft | Public
 ## 1. Purpose and heritage
 Establish an international collaboration framework for the MARS CITY research initiative, whose origins date to 2010 and historical software records to 2013. Preserve Italian Mars Society historical attribution and distinguish Mars Planet Technologies industrial development. Historical evidence and rights require verification.
 
+## Collaboration ecosystem
+
+```mermaid
+flowchart TD
+ A[MARS CITY Research Program] --> B[Scientific collaboration]
+ A --> C[Industrial collaboration]
+ A --> D[Analog research network]
+ B --> E[Joint research and education]
+ C --> F[Technology development and transfer]
+ D --> G[Experimental validation and open science]
+ E --> H[Reviewed scientific and technical outputs]
+ F --> H
+ G --> H
+```
+
+*Figure 1 — Proposed collaboration ecosystem.*
+
 ## 2. Earth Moon Mars
 Enable terrestrial research and technology transfer, independent near-term lunar projects and the long-term Mars settlement vision at mars-city.org. Participation in an individual research domain does not require endorsement of the entire program or Mars settlement objectives.
 
@@ -49,6 +66,5 @@ DOC-01 Project Overview; DOC-02 Heritage; DOC-15 Analog Facilities; DOC-16 Techn
 https://marsplanet.org/
 https://mars-city.org/
 https://marscity.academy/
-https://europe2mars.space/
 https://robotsforspace.space/
 This is a proposed public collaboration framework, not a binding agreement, verified partner register or commitment of resources.

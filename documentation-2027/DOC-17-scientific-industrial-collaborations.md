@@ -1,0 +1,54 @@
+# MARS CITY — Scientific and Industrial Collaborations
+DOC-17 | Revision 1.0 draft | Public
+
+## 1. Purpose and heritage
+Establish an international collaboration framework for the MARS CITY research initiative, whose origins date to 2010 and historical software records to 2013. Preserve Italian Mars Society historical attribution and distinguish Mars Planet Technologies industrial development. Historical evidence and rights require verification.
+
+## 2. Earth Moon Mars
+Enable terrestrial research and technology transfer, independent near-term lunar projects and the long-term Mars settlement vision at mars-city.org. Participation in an individual research domain does not require endorsement of the entire program or Mars settlement objectives.
+
+## 3. Collaboration categories
+Proposed categories: COL-SCI scientific research; COL-TEC technology development; COL-IND industrial partnership; COL-ACA academic research; COL-EXP experimental validation; COL-DAT approved data sharing; COL-SW software contributions; COL-EDU education; COL-FUN joint funding applications; COL-TT technology transfer; COL-INF infrastructure access; COL-NET networking.
+
+## 4. Potential participants
+Invite space agencies, universities, research institutes, space and terrestrial industries, SMEs, startups, public institutions and analog mission communities. ESA, NASA, ASI, DLR, ESRIC and international Mars Society chapters are candidate interlocutors for further review, not claimed partners or endorsers.
+
+## 5. Research domains and working groups
+Propose thematic groups for habitat engineering and architecture; MOCC and digital twins; medicine and biotechnology; radiation protection; biology and agriculture; ECLSS; robotics and unmanned systems; ISRU and industrial technologies; telecommunications; AI; XR; suits and EVA; analog facilities and open science. Each group may define a coordinator, scope, deliverables, milestones and review process. Appointments and membership remain subject to agreement.
+
+## 6. Academic collaboration
+Explore joint research, thesis projects, doctoral research, internships, workshops, scientific publications and training through appropriate institutional agreements. Define supervision, ethics approval, authorship, access rights, funding and expected outcomes before work begins.
+
+## 7. Industrial collaboration
+Coordinate with DOC-16 for capability mapping, feasibility studies, proof of concept, controlled testing and technology transfer. Agree responsibilities, background and foreground IP, confidentiality, regulatory requirements and commercial terms. Proprietary analogs.design architecture and pre-launch roadmap are excluded.
+
+## 8. Collaboration lifecycle
+Receive expression of interest; assess domain fit, capabilities and constraints; define scope and mutual benefits; agree work plan, governance, rights and funding; conduct approved work; review results; authorize publication or commercialization; assess continuation. No submission creates an automatic partnership or commitment.
+
+## 9. International analog community
+Coordinate with DOC-15 and DOC-24 to invite facility profiles, mission reports, protocols, approved datasets, benchmark scenarios and reusable interfaces. Use reviewed contributions and explicit licenses. Preserve attribution, privacy and site security. Identifiable or pseudonymized biomedical records must not be uploaded to public repositories.
+
+## 10. Governance and funding
+Propose program coordination and thematic working groups with documented decisions, conflict-of-interest management and periodic review. Evaluate ESA, national, regional and EU funding opportunities against current eligibility and terms. Apply applicable export controls, research ethics, safety and data protection. No funding or institutional endorsement is claimed.
+
+## 11. Roadmap
+COL-01 map existing relationships and verify their status.
+COL-02 prepare public collaboration briefs and expression-of-interest templates.
+COL-03 define thematic working groups and governance.
+COL-04 invite academic and industrial expressions of interest.
+COL-05 identify joint research and funding opportunities.
+COL-06 agree pilot projects and authorized experimental protocols.
+COL-07 review deliverables and approved scientific outputs.
+COL-08 expand international analog and lunar collaborations.
+COL-09 evaluate outcomes and update the collaboration framework.
+
+## 12. References and status
+DOC-01 Project Overview; DOC-02 Heritage; DOC-15 Analog Facilities; DOC-16 Technology Transfer; DOC-18 Licensing and IP; DOC-19 Roadmap; DOC-24 Open Science.
+[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+[Community hub](community/README.md).
+https://marsplanet.org/
+https://mars-city.org/
+https://marscity.academy/
+https://europe2mars.space/
+https://robotsforspace.space/
+This is a proposed public collaboration framework, not a binding agreement, verified partner register or commitment of resources.

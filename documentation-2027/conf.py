@@ -15,3 +15,6 @@ html_theme_options = {"navigation_depth": 3, "collapse_navigation": False}
 html_static_path = ["_static"]
 html_css_files = ["program.css"]
 myst_enable_extensions = ["colon_fence"]
+
+# Stable anchors for individual bibliographic records.
+myst_heading_anchors = 3

@@ -1,5 +1,5 @@
 # MARS CITY — Global Space Analog Research Network and Open Science
-DOC-24 | Revision 2.0 draft | Public
+**DOC-24 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Vision and heritage
 Expand the research program initiated in 2010 into a proposed international collaborative infrastructure linking terrestrial analogs, orbital research and future lunar and Martian applications. The supplied research register records analog mission participation, SMOPS organization, a 2019 GNF on Martian and Lunar Analogues, and publications on analog mission risk, Kupol Mine and Antarctic human factors. Verify original records and attribution. No external membership is assumed.
@@ -64,10 +64,10 @@ NET-01 define charter and registry schema; NET-02 publish contribution and proto
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
-- **P18** — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris.
-- **P04** — The Kupol Mine: A Possible Analogue of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al., IAC 2017.
-- **P08** — Stress and Human Factors From Antarctica to Mars. Alcibiade, Del Mastro, Schlacht, Monaco et al., AHFE 2018.
-- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
+- [**P17**](RESEARCH-HERITAGE.md#p17) — Del Mastro, A.; Salotti, J. M.; Garofalo, G. A Method for Analog Space Missions Risk Analysis. *Journal of Space Safety Engineering*, 9(2), 132–144 (2022).
+- [**P18**](RESEARCH-HERITAGE.md#p18) — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris. (Record pending review.)
+- [**P04**](RESEARCH-HERITAGE.md#p04) — The Kupol Mine: A Possible Analog of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al. (programme-supplied authorship), IAC 2017. IAC-17.A3.IP.1.
+- [**P08**](RESEARCH-HERITAGE.md#p08) — Alcibiade, A.; Del Mastro, A.; Schlacht, I. L.; Monaco, F.; et al. Stress and Human Factors From Antarctica to Mars. AHFE 2018 proceedings, *Advances in Intelligent Systems and Computing*, 786, 183–194 (2019).
+- [**P25**](RESEARCH-HERITAGE.md#p25) — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.

@@ -1,5 +1,5 @@
 # MARS CITY — Robotics, Autonomous and Unmanned Systems
-DOC-07 | Revision 2.0 draft | Public
+**DOC-07 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope and heritage
 Develop a civil scientific and industrial robotics research framework for planetary exploration and terrestrial analog missions. The historical MOCC design (2015) identifies rovers as composite actors and observers and defines resources, telemetry, commands and mission planning. Historical robotics implementations require further inventory and verification. The program traces its origins to 2010 according to project leadership; software development is documented from 2013.
@@ -75,11 +75,11 @@ Preserve historical copyright, licenses and contributor attribution. New proprie
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P04** — The Kupol Mine: A Possible Analogue of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al., IAC 2017.
-- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
-- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
+- [**P04**](RESEARCH-HERITAGE.md#p04) — The Kupol Mine: A Possible Analog of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al. (programme-supplied authorship), IAC 2017. IAC-17.A3.IP.1.
+- [**P21**](RESEARCH-HERITAGE.md#p21) — Mangili, P.; Del Mastro, A. Martian Mission Control: A Novel Concept for Manned Interplanetary Missions. IAC 2023, Baku. IAC-23,A5,2,8.
+- [**P17**](RESEARCH-HERITAGE.md#p17) — Del Mastro, A.; Salotti, J. M.; Garofalo, G. A Method for Analog Space Missions Risk Analysis. *Journal of Space Safety Engineering*, 9(2), 132–144 (2022).
 
 ## Historical technical evidence
 

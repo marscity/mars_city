@@ -1,6 +1,6 @@
 # MARS CITY — Project Overview and Development Vision
 
-DOC-01 | Public research program | Revision 2.0 draft | 26 December 2026
+**DOC-01 | Revision 2.1 | Public research framework | 26 December 2026**
 
 **From Earth to Orbit, the Moon and Mars**
 
@@ -62,12 +62,12 @@ The historic [Read the Docs archive](https://marscity.readthedocs.io/en/latest/)
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
-- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
-- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
-- **P14** — Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy. A. Del Mastro, F. Monaco, GLEX 2021.
+- [**P25**](RESEARCH-HERITAGE.md#p25) — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
+- [**P21**](RESEARCH-HERITAGE.md#p21) — Mangili, P.; Del Mastro, A. Martian Mission Control: A Novel Concept for Manned Interplanetary Missions. IAC 2023, Baku. IAC-23,A5,2,8.
+- [**P17**](RESEARCH-HERITAGE.md#p17) — Del Mastro, A.; Salotti, J. M.; Garofalo, G. A Method for Analog Space Missions Risk Analysis. *Journal of Space Safety Engineering*, 9(2), 132–144 (2022).
+- [**P14**](RESEARCH-HERITAGE.md#p14) — Del Mastro, A.; Monaco, F. Space Readiness Level a Parameter to Help to Introduce Traditional Company in Space Economy. GLEX 2021.
 
 ## Historical technical evidence
 

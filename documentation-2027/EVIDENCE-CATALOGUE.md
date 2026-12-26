@@ -19,9 +19,21 @@ The following original technical figures are reproduced unchanged from the publi
 | [Historical full-body tracking system design](assets/heritage/SkeletalTrackerArchitecture.png) | [Original document](https://github.com/mars-planet/mars_city/blob/master/servers/body_tracker/doc/sad.rst) — Vito Gentile (2015) | DOC-08 |
 | [Historical radiation forecasting server interface design](assets/heritage/restapi.png) | [Original document](https://github.com/mars-planet/mars_city/blob/master/servers/Radiation/doc/swds.rst) — Nived Narayanan (2017) | DOC-09 |
 
-## Photographic archive and next validation step
+## Photographic evidence: acquisition priorities
 
-Potential additional evidence records from the supplied research register include SMOPS (2022), OeWF simulation missions (2015 and 2018), the wearable prototype presentation (2022), and analog BG-Suit zero-G testing (2024). These are candidate evidence entries; obtain original photographs or experiment records from their rights holders, record date, place, caption, participants and reuse authorization, and verify any technical claim against the underlying report. Only approved materials are to be added to public documentation. Photographs must not be inferred from conceptual illustrations.
+The following records are candidates for the photographic and experimental archive. They are not represented by substitute or generated imagery. The recorded activities are drawn from the [research register](RESEARCH-HERITAGE.md); original supporting materials are to be reviewed before publication.
+
+| Evidence subject | Original material sought | Research application |
+| --- | --- | --- |
+| SMOPS, 2022 ([mission website](https://smops.space/)) | Mission photographs, experiment logs and approved captions | DOC-04, DOC-15, DOC-24 |
+| OeWF analog missions, 2015 and 2018 | Original field photographs and experiment reports; confirm official mission designations and participant roles | DOC-07, DOC-08, DOC-15, DOC-22, DOC-24 |
+| BG-Suit zero-gravity flight testing, 2024 | Original test photographs, configuration record, flight context and approved experiment summary | DOC-06, DOC-22, DOC-25 |
+| Wearable prototype, 2022 | Original device photographs and presentation or test documentation | DOC-06, DOC-16, DOC-22 |
+| Underground analog and mining research | Authorized site photographs and records of actual activity, clearly distinguished from proposed test scenarios | DOC-07, DOC-14, DOC-15, DOC-20 |
+
+For each submission, retain the original file and register its source, date, place, photographer or rights holder, caption, participants (where appropriate), permission for public reuse, and supporting experiment record. Confirm the scope of consent for identifiable persons and remove sensitive operational or personal information from the public version. Publish only approved evidence; keep restricted photographs and supporting proprietary material under separate access controls.
+
+An archival photograph establishes the documented activity visible in it, not automatically a technical performance result or qualification. Captions should distinguish experiments, prototypes, conceptual designs and proposed work.
 
 ## Visual provenance
 

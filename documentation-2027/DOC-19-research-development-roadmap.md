@@ -1,5 +1,5 @@
 # MARS CITY — Research and Development Roadmap
-DOC-19 | Revision 2.0 draft | Public
+**DOC-19 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Purpose and heritage
 Integrate the research program originating in 2010, historical software records from 2013, and new Earth, Orbit, Moon and Mars research. Preserve Italian Mars Society attribution and distinguish Mars Planet Technologies industrial development. See [Research Heritage](RESEARCH-HERITAGE.md). The supplied bibliography supports thematic continuity, not verified technology readiness or ownership.
@@ -68,10 +68,10 @@ DOC-01–DOC-18 and DOC-20–DOC-25; [Research Heritage](RESEARCH-HERITAGE.md); 
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
-- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
-- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
-- **P18** — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris.
-- **P14** — Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy. A. Del Mastro, F. Monaco, GLEX 2021.
+- [**P25**](RESEARCH-HERITAGE.md#p25) — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
+- [**P21**](RESEARCH-HERITAGE.md#p21) — Mangili, P.; Del Mastro, A. Martian Mission Control: A Novel Concept for Manned Interplanetary Missions. IAC 2023, Baku. IAC-23,A5,2,8.
+- [**P17**](RESEARCH-HERITAGE.md#p17) — Del Mastro, A.; Salotti, J. M.; Garofalo, G. A Method for Analog Space Missions Risk Analysis. *Journal of Space Safety Engineering*, 9(2), 132–144 (2022).
+- [**P18**](RESEARCH-HERITAGE.md#p18) — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris. (Record pending review.)
+- [**P14**](RESEARCH-HERITAGE.md#p14) — Del Mastro, A.; Monaco, F. Space Readiness Level a Parameter to Help to Introduce Traditional Company in Space Economy. GLEX 2021.

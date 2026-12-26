@@ -1,8 +1,8 @@
 # MARS CITY — Space Suits and EVA Systems Development
-DOC-22 | Revision 2.0 draft | Public
+**DOC-22 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope and heritage
-Expand the multidisciplinary research program initiated in 2010 through analog suit development, wearable systems and future EVA research for Earth, Orbit, Moon and Mars. BG-Suit provides an analog technology heritage, not evidence of a flight-qualified pressure suit. The supplied research register records AMADEE participation in 2015 and 2018, SMOPS organization in 2022, Wearable Prototype for Space and Industrial Applications (Sintec Summer School, June 2022), and BG-Suit zero-G flight testing with University of Houston and Aurelia in 2024. Verify original test records, roles, configurations and results; do not assume BG-Suit was used in every mission. Preserve contributor attribution and applicable rights.
+Expand the multidisciplinary research program initiated in 2010 through analog suit development, wearable systems and future EVA research for Earth, Orbit, Moon and Mars. BG-Suit provides an analog technology heritage, not evidence of a flight-qualified pressure suit. The supplied research register records OeWF analog mission participation in 2015 and AMADEE participation in 2018, SMOPS organization in 2022, Wearable Prototype for Space and Industrial Applications (Sintec Summer School, June 2022), and BG-Suit zero-G flight testing with University of Houston and Aurelia in 2024. Verify original test records, roles, configurations and results; do not assume BG-Suit was used in every mission. Preserve contributor attribution and applicable rights.
 
 ![Integrated EVA systems](assets/diagrams/DOC-22-integrated-eva-systems.svg)
 
@@ -68,12 +68,12 @@ EVA-01 consolidate BG-Suit evidence and requirements; EVA-02 define wearable and
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P06** — Moon Gait: Investigating Walk Patterns in Reduced Gravity. Schlacht, Rittweger, Mukadam et al., IAC 2017.
-- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
-- **P02** — Human Factors for Mars. I. L. Schlacht, A. Del Mastro, AHFE 2016.
-- **P08** — Stress and Human Factors From Antarctica to Mars. Alcibiade, Del Mastro, Schlacht, Monaco et al., AHFE 2018.
+- [**P06**](RESEARCH-HERITAGE.md#p06) — Moon Gait: Investigating Walk Patterns in Reduced Gravity. Schlacht, Rittweger, Mukadam et al., IAC 2017.
+- [**P05**](RESEARCH-HERITAGE.md#p05) — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017. (Record pending review.)
+- [**P02**](RESEARCH-HERITAGE.md#p02) — Human Factors for Mars. I. L. Schlacht, A. Del Mastro, AHFE 2016. (Record pending review.)
+- [**P08**](RESEARCH-HERITAGE.md#p08) — Alcibiade, A.; Del Mastro, A.; Schlacht, I. L.; Monaco, F.; et al. Stress and Human Factors From Antarctica to Mars. AHFE 2018 proceedings, *Advances in Intelligent Systems and Computing*, 786, 183–194 (2019).
 
 ## Historical technical evidence
 

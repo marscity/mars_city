@@ -1,5 +1,5 @@
 # MARS CITY — Space Radiation Protection and Radiobiology
-DOC-09 | Revision 2.0 draft | Public
+**DOC-09 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope
 Develop destination-independent radiation research, engineering and operational capabilities for Earth, Orbit, Moon and Mars, supporting near-term lunar collaboration and the long-term mars-city.org vision. Mars City Academy Space Radiobiology and Space Radioprotection teaching materials are a proposed knowledge base; their detailed content and reuse permissions require review. Historical radiation-related software remains to be inventoried.
@@ -73,9 +73,9 @@ Preserve historical attribution and licensing. This is a proposed research basel
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
+- [**P05**](RESEARCH-HERITAGE.md#p05) — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017. (Record pending review.)
 
 ## Historical technical evidence
 

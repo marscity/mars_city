@@ -1,5 +1,5 @@
 # MARS CITY — Virtual Reality, Extended Reality and Human Interfaces
-DOC-08 | Revision 2.0 draft | Public
+**DOC-08 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope and heritage
 Develop immersive research, engineering, training and operational interfaces for MARS CITY. The program traces its origins to 2010 according to project leadership; software development is documented from 2013. The historical Health Monitor architecture (Mario Tambos, 2014) explicitly envisages biomedical visualization inside virtual environments. The Mars Virtual Systems application portfolio is an additional heritage area to inventory and verify, including legacy Oculus applications.
@@ -72,14 +72,14 @@ Preserve historical copyright, licenses and contributor attribution. Keep propri
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P12** — A Multi-User Virtual Reality Experience for Space Missions. Journal of Space Safety Engineering, 2019.
-- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.
-- **P07** — Virtual Reality for Multi-User Experience in Space Missions. Del Mastro, Schlacht, Alcibiade, Monaco et al., IAC 2018.
-- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
-- **P03** — Motigravity: A New VR System to Increase Performance and Safety in Space Operations Simulation. A. Del Mastro, I. L. Schlacht, Y. Benyoucef, G. Groemer, S. Nazir.
-- **P01** — Virtual Reality for Safety, Entertainment or Education: The Mars Mission Test. I. L. Schlacht, S. Nazir, A. Del Mastro, AHFE 2016.
+- [**P12**](RESEARCH-HERITAGE.md#p12) — Del Mastro, A.; Monaco, F.; Benyoucef, Y. A Multi-User Virtual Reality Experience for Space Missions. *Journal of Space Safety Engineering*, 8(2), 134–137 (2021).
+- [**P10**](RESEARCH-HERITAGE.md#p10) — Bruno, F.; Ceriani, A.; Zhan, Z.; Caruso, G.; Del Mastro, A. Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. *ASME IDETC/CIE*, vol. 9, V009T09A068 (2020).
+- [**P07**](RESEARCH-HERITAGE.md#p07) — Virtual Reality for Multi-User Experience in Space Missions. Del Mastro, Schlacht, Alcibiade, Monaco et al., IAC 2018.
+- [**P05**](RESEARCH-HERITAGE.md#p05) — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017. (Record pending review.)
+- [**P03**](RESEARCH-HERITAGE.md#p03) — Del Mastro, A.; Schlacht, I. L.; Benyoucef, Y.; Groemer, G.; Nazir, S. Motigravity: A New VR System to Increase Performance and Safety in Space Operations Simulation and Rehabilitation Medicine. AHFE 2017 proceedings, *Advances in Intelligent Systems and Computing*, 604.
+- [**P01**](RESEARCH-HERITAGE.md#p01) — Schlacht, I. L.; Del Mastro, A.; Nazir, S. Virtual Reality for Safety, Entertainment or Education: The Mars Mission Test. AHFE 2016 proceedings, *Advances in Intelligent Systems and Computing*, 481.
 
 ## Historical technical evidence
 

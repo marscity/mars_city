@@ -1,6 +1,6 @@
 # MARS CITY — Mission Operations Control Center (MOCC)
 
-**DOC-04 | Revision 2.0 draft | Public | References: DOC-01, DOC-02, DOC-03**
+**DOC-04 | Revision 2.1 | Public research framework | 26 December 2026 | References: DOC-01, DOC-02, DOC-03**
 
 ## 1. Purpose and scope
 The MOCC is the proposed operational coordination framework for MARS CITY, connecting human and robotic missions, physical analog facilities, engineering simulations and scientific experiments. It builds on the historical software and design heritage documented from 2013. The program traces its origins to 2010 according to project leadership.
@@ -95,12 +95,12 @@ Original documents, copyright, licensing and contributor attribution shall be pr
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
-- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
-- **P18** — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris.
-- **P09** — Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices. Monaco, Del Mastro, IAC 2019.
+- [**P21**](RESEARCH-HERITAGE.md#p21) — Mangili, P.; Del Mastro, A. Martian Mission Control: A Novel Concept for Manned Interplanetary Missions. IAC 2023, Baku. IAC-23,A5,2,8.
+- [**P17**](RESEARCH-HERITAGE.md#p17) — Del Mastro, A.; Salotti, J. M.; Garofalo, G. A Method for Analog Space Missions Risk Analysis. *Journal of Space Safety Engineering*, 9(2), 132–144 (2022).
+- [**P18**](RESEARCH-HERITAGE.md#p18) — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris. (Record pending review.)
+- [**P09**](RESEARCH-HERITAGE.md#p09) — Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices. Monaco, Del Mastro, IAC 2019. (Record pending review.)
 
 ## Historical technical evidence
 

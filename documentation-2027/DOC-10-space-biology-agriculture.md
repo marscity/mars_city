@@ -1,5 +1,5 @@
 # MARS CITY — Space Biology and Agriculture
-DOC-10 | Revision 2.0 draft | Public
+**DOC-10 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope
 Develop destination-independent biological and agricultural research for terrestrial analogs, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. Mars City Academy teaching activities are a prospective knowledge base; detailed materials and reuse permissions require review. Historical biological software and experimental records remain to be inventoried.
@@ -69,6 +69,6 @@ Preserve historical attribution and licensing. This is a proposed research basel
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.
+- [**P10**](RESEARCH-HERITAGE.md#p10) — Bruno, F.; Ceriani, A.; Zhan, Z.; Caruso, G.; Del Mastro, A. Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. *ASME IDETC/CIE*, vol. 9, V009T09A068 (2020).

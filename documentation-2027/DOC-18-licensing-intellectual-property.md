@@ -1,5 +1,5 @@
 # MARS CITY — Licensing and Intellectual Property
-DOC-18 | Revision 2.0 draft | Public
+**DOC-18 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Purpose
 Enable open scientific collaboration while protecting legitimate intellectual property and preserving historical attribution. This proposed framework is not a legal determination or a blanket license.

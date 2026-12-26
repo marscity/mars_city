@@ -1,5 +1,5 @@
 # MARS CITY — Artificial Intelligence and Autonomous Systems
-DOC-12 | Revision 2.0 draft | Public
+**DOC-12 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope and heritage
 Develop destination-independent AI capabilities for terrestrial analog research, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. The historical MOCC design (Mario Tambos, 2015) proposed AI assistants for planning feasibility, resource assessment, anomaly detection and corrective actions. Historical implementation status requires verification. The proposed MARS CITY Intelligence Framework extends these concepts across scientific and engineering domains.
@@ -71,12 +71,12 @@ Preserve historical attribution and licensing. This is a proposed research basel
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P23** — Wearable Sensors and Artificial Intelligence for the Diagnosis of Parkinson's Disease. Y. Benyoucef, I. Melliti, J. Harmouch, B. Asadi, A. Del Mastro et al., Journal of Clinical Medicine.
-- **P26** — Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. Y. Benyoucef, J. Harmouch, B. Asadi, I. Melliti, A. Del Mastro et al., Life, Vol. 16, Issue 2.
-- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
-- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
+- [**P23**](RESEARCH-HERITAGE.md#p23) — Benyoucef, Y.; Melliti, I.; Harmouch, J.; Asadi, B.; Del Mastro, A.; et al. Wearable Sensors and Artificial Intelligence for the Diagnosis of Parkinson's Disease. *Journal of Clinical Medicine*, 14(12), 4207 (2025).
+- [**P26**](RESEARCH-HERITAGE.md#p26) — Benyoucef, Y.; Harmouch, J.; Asadi, B.; Melliti, I.; Del Mastro, A.; et al. Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. *Life*, 16(2), 193 (2026).
+- [**P21**](RESEARCH-HERITAGE.md#p21) — Mangili, P.; Del Mastro, A. Martian Mission Control: A Novel Concept for Manned Interplanetary Missions. IAC 2023, Baku. IAC-23,A5,2,8.
+- [**P17**](RESEARCH-HERITAGE.md#p17) — Del Mastro, A.; Salotti, J. M.; Garofalo, G. A Method for Analog Space Missions Risk Analysis. *Journal of Space Safety Engineering*, 9(2), 132–144 (2022).
 
 ## Historical technical evidence
 

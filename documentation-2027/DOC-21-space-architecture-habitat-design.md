@@ -1,5 +1,5 @@
 # MARS CITY — Space Architecture and Habitat Design
-DOC-21 | Revision 2.0 draft | Public
+**DOC-21 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Purpose and scientific heritage
 Expand the multidisciplinary program initiated in 2010 toward integrated habitat architecture and engineering for terrestrial analogs, near-term lunar exploration and long-term Mars settlement. Relevant supplied research includes Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System (IAASS 2017), Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars (ASME 2020), The Kupol Mine (IAC 2017), and Terrestrial Education and Marine Structural Design (2025). These are thematic references; full-text findings and bibliographic details require verification. Preserve historical Italian Mars Society attribution and distinguish new industrial development.
@@ -68,9 +68,9 @@ ARC-01 heritage and requirements inventory; ARC-02 habitat typology and asset st
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
-- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.
-- **P12** — A Multi-User Virtual Reality Experience for Space Missions. Journal of Space Safety Engineering, 2019.
-- **P04** — The Kupol Mine: A Possible Analogue of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al., IAC 2017.
+- [**P05**](RESEARCH-HERITAGE.md#p05) — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017. (Record pending review.)
+- [**P10**](RESEARCH-HERITAGE.md#p10) — Bruno, F.; Ceriani, A.; Zhan, Z.; Caruso, G.; Del Mastro, A. Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. *ASME IDETC/CIE*, vol. 9, V009T09A068 (2020).
+- [**P12**](RESEARCH-HERITAGE.md#p12) — Del Mastro, A.; Monaco, F.; Benyoucef, Y. A Multi-User Virtual Reality Experience for Space Missions. *Journal of Space Safety Engineering*, 8(2), 134–137 (2021).
+- [**P04**](RESEARCH-HERITAGE.md#p04) — The Kupol Mine: A Possible Analog of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al. (programme-supplied authorship), IAC 2017. IAC-17.A3.IP.1.

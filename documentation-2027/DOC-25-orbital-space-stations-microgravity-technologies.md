@@ -1,5 +1,5 @@
 # MARS CITY — Orbital Space Stations and Microgravity Technologies
-DOC-25 | Revision 2.0 draft | Public
+**DOC-25 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Vision and scope
 Expand the multidisciplinary program initiated in 2010 to Earth, Orbit, Moon and Mars. Develop research methods, engineering tools, payload concepts and interoperable technologies for crewed and uncrewed orbital platforms, commercial stations and cislunar infrastructure. No station ownership, flight access or provider partnership is claimed.
@@ -27,7 +27,7 @@ Expand the multidisciplinary program initiated in 2010 to Earth, Orbit, Moon and
 See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md).
 
 ## 2. Scientific heritage
-The supplied research register includes Martian Mission Control (IAC 2023), Moon Gait (2017), Human Factors for Mars (2016), multi-user VR research (2019), wearable research (2022), BG-Suit zero-G flight testing (2024), and an ASI workshop contribution on ISS for Mars (2017). These are thematic foundations, not proof of orbital payload qualification. Verify original records and attribution.
+The supplied research register includes Martian Mission Control (IAC 2023), Moon Gait (2017), Human Factors for Mars (2016), multi-user VR research (2021), wearable research (2022), BG-Suit zero-G flight testing (2024), and an ASI workshop contribution on ISS for Mars (2017). These are thematic foundations, not proof of orbital payload qualification. Verify original records and attribution.
 
 ## 3. Orbital infrastructure and environment
 Consider ISS heritage, commercial LEO station concepts, uncrewed free flyers, expandable habitats and cislunar stations. Candidate reference programs include Axiom Station, Starlab, Orbital Reef, Haven and Gateway; current status, interfaces and access require independent verification. Model residual acceleration, vibration, vacuum, thermal cycles, radiation, orbital debris, logistics, communication coverage and crew constraints. LEO and cislunar environments differ substantially.
@@ -64,12 +64,12 @@ Invite universities, biomedical and pharmaceutical companies, materials manufact
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
-- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
-- **P06** — Moon Gait: Investigating Walk Patterns in Reduced Gravity. Schlacht, Rittweger, Mukadam et al., IAC 2017.
-- **P11** — Immersive Virtual Reality and Antigravity Treadmill Training for Gait Rehabilitation in Parkinson's Disease. N. Brandín-De la Cruz et al., Rev Neurol, 2020.
-- **P23** — Wearable Sensors and Artificial Intelligence for the Diagnosis of Parkinson's Disease. Y. Benyoucef, I. Melliti, J. Harmouch, B. Asadi, A. Del Mastro et al., Journal of Clinical Medicine.
-- **P26** — Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. Y. Benyoucef, J. Harmouch, B. Asadi, I. Melliti, A. Del Mastro et al., Life, Vol. 16, Issue 2.
-- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.
+- [**P25**](RESEARCH-HERITAGE.md#p25) — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
+- [**P21**](RESEARCH-HERITAGE.md#p21) — Mangili, P.; Del Mastro, A. Martian Mission Control: A Novel Concept for Manned Interplanetary Missions. IAC 2023, Baku. IAC-23,A5,2,8.
+- [**P06**](RESEARCH-HERITAGE.md#p06) — Moon Gait: Investigating Walk Patterns in Reduced Gravity. Schlacht, Rittweger, Mukadam et al., IAC 2017.
+- [**P11**](RESEARCH-HERITAGE.md#p11) — Brandín-De la Cruz, N.; et al. Immersive Virtual Reality and Antigravity Treadmill Training for Gait Rehabilitation in Parkinson's Disease: A Pilot and Feasibility Study. *Revista de Neurología*, 71(12), 447–454 (2020). Related research reference.
+- [**P23**](RESEARCH-HERITAGE.md#p23) — Benyoucef, Y.; Melliti, I.; Harmouch, J.; Asadi, B.; Del Mastro, A.; et al. Wearable Sensors and Artificial Intelligence for the Diagnosis of Parkinson's Disease. *Journal of Clinical Medicine*, 14(12), 4207 (2025).
+- [**P26**](RESEARCH-HERITAGE.md#p26) — Benyoucef, Y.; Harmouch, J.; Asadi, B.; Melliti, I.; Del Mastro, A.; et al. Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. *Life*, 16(2), 193 (2026).
+- [**P10**](RESEARCH-HERITAGE.md#p10) — Bruno, F.; Ceriani, A.; Zhan, Z.; Caruso, G.; Del Mastro, A. Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. *ASME IDETC/CIE*, vol. 9, V009T09A068 (2020).

@@ -1,5 +1,5 @@
 # MARS CITY — Scientific and Industrial Collaborations
-DOC-17 | Revision 2.0 draft | Public
+**DOC-17 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Purpose and heritage
 Establish an international collaboration framework for the MARS CITY research initiative, whose origins date to 2010 and historical software records to 2013. Preserve Italian Mars Society historical attribution and distinguish Mars Planet Technologies industrial development. Historical evidence and rights require verification.
@@ -85,9 +85,9 @@ This is a proposed public collaboration framework, not a binding agreement, veri
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
-- **P20** — "Space 2030" Agenda: Space Economy's Challenges and SDGs' Opportunities. A. Del Mastro, F. Monaco, G. Bordacchini, V. Tewari, IAC 2022, Paris.
-- **P14** — Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy. A. Del Mastro, F. Monaco, GLEX 2021.
-- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
+- [**P25**](RESEARCH-HERITAGE.md#p25) — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
+- [**P20**](RESEARCH-HERITAGE.md#p20) — "Space 2030" Agenda: Space Economy's Challenges and SDGs' Opportunities. A. Del Mastro, F. Monaco, G. Bordacchini, V. Tewari, IAC 2022, Paris. (Record pending review.)
+- [**P14**](RESEARCH-HERITAGE.md#p14) — Del Mastro, A.; Monaco, F. Space Readiness Level a Parameter to Help to Introduce Traditional Company in Space Economy. GLEX 2021.
+- [**P17**](RESEARCH-HERITAGE.md#p17) — Del Mastro, A.; Salotti, J. M.; Garofalo, G. A Method for Analog Space Missions Risk Analysis. *Journal of Space Safety Engineering*, 9(2), 132–144 (2022).

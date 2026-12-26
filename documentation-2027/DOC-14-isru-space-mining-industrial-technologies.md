@@ -1,5 +1,5 @@
 # MARS CITY — ISRU, Space Mining and Industrial Technologies
-DOC-14 | Revision 2.0 draft | Public
+**DOC-14 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope and heritage
 Develop destination-independent research and industrial technologies for terrestrial validation, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. In-situ resource utilization (ISRU) is a distinct research domain connecting geology, robotics, engineering, energy, manufacturing and habitat sustainability. Historical mining-related software and research records require inventory. No operational extraterrestrial mining capability is claimed.
@@ -70,8 +70,8 @@ Preserve historical attribution and licensing. This is a proposed research basel
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P04** — The Kupol Mine: A Possible Analogue of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al., IAC 2017.
-- **P14** — Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy. A. Del Mastro, F. Monaco, GLEX 2021.
-- **P24** — Terrestrial Education and Marine Structural Design: A Post-Sustainability Framework for Ocean Engineering Innovation. Del Mastro, Garofalo, Veragouth, Sustainable Marine Structures, Vol. 7, Issue 03, Sept. 2025.
+- [**P04**](RESEARCH-HERITAGE.md#p04) — The Kupol Mine: A Possible Analog of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al. (programme-supplied authorship), IAC 2017. IAC-17.A3.IP.1.
+- [**P14**](RESEARCH-HERITAGE.md#p14) — Del Mastro, A.; Monaco, F. Space Readiness Level a Parameter to Help to Introduce Traditional Company in Space Economy. GLEX 2021.
+- [**P24**](RESEARCH-HERITAGE.md#p24) — Del Mastro, A.; Garofalo, G.; Veragouth. Terrestrial Education and Marine Structural Design: A Post-Sustainability Framework for Ocean Engineering Innovation. *Sustainable Marine Structures*, 7(3), 88–100 (2025).

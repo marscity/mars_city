@@ -1,5 +1,5 @@
 # MARS CITY — Space Telecommunications and Connectivity
-DOC-20 | Revision 2.0 draft | Public
+**DOC-20 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope and scientific heritage
 Expand the research program initiated in 2010 with communication methodologies for terrestrial analogs, near-term lunar exploration and long-term Mars missions. The supplied research register includes Monaco and Del Mastro, Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices, IAC 2019. This establishes thematic continuity; full-text findings and historical implementation require verification. Preserve historical Italian Mars Society attribution and distinguish new industrial development.
@@ -74,10 +74,10 @@ Public research framework, not a qualified communication system, spectrum author
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P09** — Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices. Monaco, Del Mastro, IAC 2019.
-- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
+- [**P09**](RESEARCH-HERITAGE.md#p09) — Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices. Monaco, Del Mastro, IAC 2019. (Record pending review.)
+- [**P21**](RESEARCH-HERITAGE.md#p21) — Mangili, P.; Del Mastro, A. Martian Mission Control: A Novel Concept for Manned Interplanetary Missions. IAC 2023, Baku. IAC-23,A5,2,8.
 
 ## Historical technical evidence
 

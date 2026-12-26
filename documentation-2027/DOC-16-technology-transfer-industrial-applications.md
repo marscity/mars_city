@@ -1,5 +1,5 @@
 # MARS CITY — Technology Transfer and Industrial Applications
-DOC-16 | Revision 2.0 draft | Public
+**DOC-16 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope and heritage
 Connect the MARS CITY research program, whose origins date to 2010 and whose historical software records date to 2013, with terrestrial innovation, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. Preserve Italian Mars Society historical attribution and distinguish Mars Planet Technologies industrial development. Historical ownership and implementation records require verification.
@@ -47,12 +47,7 @@ Coordinate with DOC-15 for authorized analog testing and DOC-04 for simulated or
 ## 8.1 Digital Health Earth — terrestrial application case
 Digital Health Earth (https://dhe.global/) is an independent research initiative connecting planetary and human health through terrestrial applications of space technologies. It is presented as a Space-to-Earth research case, not a core MARS CITY subsystem or a validated commercial healthcare product.
 
-Research references supplied by the program:
-- A. Del Mastro, F. Monaco, E. Eremchenko, A. Nelson, Digital Health Earth: Towards Global Healthcare Management, Geocontext, Vol. 8, 2020.
-- F. Monaco, A. Del Mastro, E. Eremchenko, A. Binti Nelson, Digital Health Earth for Covid-19: Simulating Pandemic Emergency Plan by Open Data From Space Applications, IAC 2022, Paris.
-- A. Del Mastro, F. Monaco, Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy, GLEX 2021 (related technology transfer methodology).
-
-Bibliographic metadata and full-text findings remain subject to verification. See https://marsplanet.org/research#publications.
+Research foundations include [P13](RESEARCH-HERITAGE.md#p13), the Digital Health Earth article; [P19](RESEARCH-HERITAGE.md#p19), the IAC 2022 conference abstract on pandemic emergency planning; and [P14](RESEARCH-HERITAGE.md#p14), the GLEX 2021 contribution on space-sector entry methodology. Full-text evidence and clinical or technical performance claims require separate assessment.
 
 ### Discovery One — access to the space economy
 
@@ -87,12 +82,12 @@ This is a proposed public framework, not a claim of technology readiness, commer
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P14** — Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy. A. Del Mastro, F. Monaco, GLEX 2021.
-- **P13** — Digital Health Earth: Towards Global Healthcare Management. A. Del Mastro, F. Monaco, E. Eremchenko, A. Nelson, Geocontext Vol. 8, 2020.
-- **P19** — Digital Health Earth for Covid-19: Simulating Pandemic Emergency Plan by Open Data From Space Applications. F. Monaco, A. Del Mastro, E. Eremchenko, A. Binti Nelson, IAC 2022, Paris.
-- **P20** — "Space 2030" Agenda: Space Economy's Challenges and SDGs' Opportunities. A. Del Mastro, F. Monaco, G. Bordacchini, V. Tewari, IAC 2022, Paris.
-- **P22** — Terrestrial Education: A Conceptual Shift Beyond Sustainability. A. Del Mastro, Zenodo, 2025.
-- **P24** — Terrestrial Education and Marine Structural Design: A Post-Sustainability Framework for Ocean Engineering Innovation. Del Mastro, Garofalo, Veragouth, Sustainable Marine Structures, Vol. 7, Issue 03, Sept. 2025.
-- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
+- [**P14**](RESEARCH-HERITAGE.md#p14) — Del Mastro, A.; Monaco, F. Space Readiness Level a Parameter to Help to Introduce Traditional Company in Space Economy. GLEX 2021.
+- [**P13**](RESEARCH-HERITAGE.md#p13) — Del Mastro, A.; Monaco, F.; Eremchenko, E.; Nelson, A. ‘Digital Health Earth’: Towards a Global Healthcare Management Geolocating Human Health Condition by Means of Space Technology. *GeoContext*, 8(1), 52–71 (2020).
+- [**P19**](RESEARCH-HERITAGE.md#p19) — Digital Health Earth for Covid-19: Simulating Pandemic Emergency Plan by Open Data From Space Applications. F. Monaco, A. Del Mastro, E. Eremchenko, A. Binti Nelson, IAC 2022, Paris.
+- [**P20**](RESEARCH-HERITAGE.md#p20) — "Space 2030" Agenda: Space Economy's Challenges and SDGs' Opportunities. A. Del Mastro, F. Monaco, G. Bordacchini, V. Tewari, IAC 2022, Paris. (Record pending review.)
+- [**P22**](RESEARCH-HERITAGE.md#p22) — Terrestrial Education: A Conceptual Shift Beyond Sustainability. A. Del Mastro, Zenodo, 2025. (Record pending review.)
+- [**P24**](RESEARCH-HERITAGE.md#p24) — Del Mastro, A.; Garofalo, G.; Veragouth. Terrestrial Education and Marine Structural Design: A Post-Sustainability Framework for Ocean Engineering Innovation. *Sustainable Marine Structures*, 7(3), 88–100 (2025).
+- [**P25**](RESEARCH-HERITAGE.md#p25) — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.

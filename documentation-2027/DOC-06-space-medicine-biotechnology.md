@@ -1,5 +1,5 @@
 # MARS CITY — Space Medicine and Space Biotechnology
-DOC-06 | Revision 2.0 draft | Public
+**DOC-06 | Revision 2.1 | Public research framework | 26 December 2026**
 
 ## 1. Scope and heritage
 The program traces its origins to 2010 according to project leadership; software development is documented from 2013. The [Health Monitor architecture](https://github.com/mars-planet/mars_city/blob/master/servers/health_monitor/doc/sad.rst), Mario Tambos, created 18 May 2014 and updated 20 August 2014, describes crew health monitoring, EVA suit telemetry, a Tango data collector, database, overview and detailed GUI, VR visualization and Raspberry Pi-compatible suit simulation. It identifies ECG, EEG, accelerometry and heart rate in its development plan. These are documented design and development records, not evidence of clinical validation.
@@ -63,14 +63,14 @@ Preserve historical copyright, licenses and contributor attribution. New proprie
 
 ## Selected scientific heritage
 
-The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.
 
-- **P26** — Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. Y. Benyoucef, J. Harmouch, B. Asadi, I. Melliti, A. Del Mastro et al., Life, Vol. 16, Issue 2.
-- **P23** — Wearable Sensors and Artificial Intelligence for the Diagnosis of Parkinson's Disease. Y. Benyoucef, I. Melliti, J. Harmouch, B. Asadi, A. Del Mastro et al., Journal of Clinical Medicine.
-- **P11** — Immersive Virtual Reality and Antigravity Treadmill Training for Gait Rehabilitation in Parkinson's Disease. N. Brandín-De la Cruz et al., Rev Neurol, 2020.
-- **P08** — Stress and Human Factors From Antarctica to Mars. Alcibiade, Del Mastro, Schlacht, Monaco et al., AHFE 2018.
-- **P06** — Moon Gait: Investigating Walk Patterns in Reduced Gravity. Schlacht, Rittweger, Mukadam et al., IAC 2017.
-- **P02** — Human Factors for Mars. I. L. Schlacht, A. Del Mastro, AHFE 2016.
+- [**P26**](RESEARCH-HERITAGE.md#p26) — Benyoucef, Y.; Harmouch, J.; Asadi, B.; Melliti, I.; Del Mastro, A.; et al. Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. *Life*, 16(2), 193 (2026).
+- [**P23**](RESEARCH-HERITAGE.md#p23) — Benyoucef, Y.; Melliti, I.; Harmouch, J.; Asadi, B.; Del Mastro, A.; et al. Wearable Sensors and Artificial Intelligence for the Diagnosis of Parkinson's Disease. *Journal of Clinical Medicine*, 14(12), 4207 (2025).
+- [**P11**](RESEARCH-HERITAGE.md#p11) — Brandín-De la Cruz, N.; et al. Immersive Virtual Reality and Antigravity Treadmill Training for Gait Rehabilitation in Parkinson's Disease: A Pilot and Feasibility Study. *Revista de Neurología*, 71(12), 447–454 (2020). Related research reference.
+- [**P08**](RESEARCH-HERITAGE.md#p08) — Alcibiade, A.; Del Mastro, A.; Schlacht, I. L.; Monaco, F.; et al. Stress and Human Factors From Antarctica to Mars. AHFE 2018 proceedings, *Advances in Intelligent Systems and Computing*, 786, 183–194 (2019).
+- [**P06**](RESEARCH-HERITAGE.md#p06) — Moon Gait: Investigating Walk Patterns in Reduced Gravity. Schlacht, Rittweger, Mukadam et al., IAC 2017.
+- [**P02**](RESEARCH-HERITAGE.md#p02) — Human Factors for Mars. I. L. Schlacht, A. Del Mastro, AHFE 2016. (Record pending review.)
 
 ## Historical technical evidence
 

@@ -22,6 +22,9 @@ Evaluate Bundle Protocol v7 (RFC 9171) and BPSec (RFC 9172), contact planning, p
 ## 5. RF, optical and relay systems
 Evaluate link budgets, antenna gain, path loss, receiver sensitivity, modulation, coding, bandwidth, pointing, optical weather constraints, interference and power. Compare direct links and relay architectures. Candidate references include CCSDS standards, ESA Moonlight and NASA LunaNet; verify applicable versions and access. No participation or interoperability is claimed.
 
+## 5.1 Satellite communications and orbital infrastructure
+Expand the research scope to Earth-orbiting satellites and constellations (LEO, MEO and GEO), lunar and Martian orbital relay concepts, crewed orbital stations, inter-satellite RF and optical links, ground stations, gateways, contact scheduling, antenna tracking, link budgets, Doppler, handover and network availability. Distinguish telemetry, tracking and command (TT&C) from payload data and crew communications. Evaluate CubeSat and small-satellite communication demonstrators, satellite-to-ground and station-to-ground interfaces, spectrum coordination, cybersecurity and interoperability with MOCC. Orbital dynamics and coverage models must be validated; no satellite deployment, spectrum authorization or flight readiness is implied.
+
 ## 6. Underground and remote connectivity
 Evaluate wired backhaul, fiber, wireless mesh, repeaters, leaky feeder and suitable low-power sensor networks. Characterize tunnel geometry, rock attenuation, multipath, coverage gaps, throughput and handover. Casnigo and Villa di Serio are candidate test environments subject to permissions, safety and site agreements. No existing network deployment is assumed.
 

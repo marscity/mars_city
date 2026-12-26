@@ -42,6 +42,7 @@ Technical documentation
    Programme vision <PROGRAM-VISION-earth-moon-mars>
    Scientific publications and research heritage <RESEARCH-HERITAGE>
    Historical technical evidence <EVIDENCE-CATALOGUE>
+   Analog missions and photographic archive <missions/README>
    DOC-01 — Project overview <DOC-01-project-overview>
    DOC-02 — Scientific and technological heritage <DOC-02-scientific-heritage>
 

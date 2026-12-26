@@ -194,7 +194,7 @@ Main publisher of Mars Transactions, 2010–2011.
 
 Reported participation and activities from the programme inventory. Original mission reports, images, dates and institutional roles are subject to documentary review.
 - **M04** — Test of the Bg-Suit in Zero G-flight, University of Houston, Aurelia, 2024.
-- **M03** — Organization of SMOPS mission (smops.space), 2022.
+- **M03** — Organization of [SMOPS 2022 — Space Medicine Operations](missions/SMOPS-2022.md), MDRS Crew 245, Utah, USA. [Official mission report](https://reports.marssociety.org/2022/04/24/).
 - **M02** — Participation in 2018 AMADEE OeWF simulation mission.
 - **M01** — Participation in an OeWF simulation mission in 2015 (mission designation to be verified).
 

@@ -111,3 +111,7 @@ These references connect the research area to the programme’s scientific liter
 ![Historical telemetry subsystem](assets/heritage/MOCC_Telemetry.png)
 
 *Historical telemetry subsystem. Source: Mario Tambos (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_design.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/images/MOCC_Telemetry.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*
+
+## Mission photographs and operational records
+
+[SMOPS 2022 — Space Medicine Operations](missions/SMOPS-2022.md): original photographs from the MDRS analog mission and links to the official Crew 245 mission documentation.

@@ -86,3 +86,7 @@ These references connect the research area to the programme’s scientific liter
 ![Historical telerobotics architecture](assets/heritage/arch1.png)
 
 *Historical telerobotics architecture. Source: Siddhant Shrivastava (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/servers/telerobotics/doc/sad.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/servers/telerobotics/doc/arch1.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*
+
+## Mission photographs and operational records
+
+[SMOPS 2022 — Space Medicine Operations](missions/SMOPS-2022.md): original photographs from the MDRS analog mission and links to the official Crew 245 mission documentation.

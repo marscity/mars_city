@@ -1,6 +1,6 @@
 # Historical technical evidence catalogue
 
-The following original technical figures are reproduced unchanged from the public historic GitHub archive. Their accompanying historical design documents identify their authors. The repository's [historical license](https://github.com/mars-planet/mars_city/blob/master/LICENSE) and any specific asset rights remain applicable. Reproductions are documentary evidence of archived design work; they are not current prototypes, test results or flight qualification. No third-party product photographs or unverified mission photographs are reproduced.
+The following original technical figures are reproduced unchanged from the public historic GitHub archive. Their accompanying historical design documents identify their authors. The repository's [historical license](https://github.com/mars-planet/mars_city/blob/master/LICENSE) and any specific asset rights remain applicable. Reproductions are documentary evidence of archived design work; they are not current prototypes, test results or flight qualification. Mission photographs are catalogued separately below.
 
 | Figure | Archived source and author | Related document |
 | --- | --- | --- |
@@ -19,13 +19,19 @@ The following original technical figures are reproduced unchanged from the publi
 | [Historical full-body tracking system design](assets/heritage/SkeletalTrackerArchitecture.png) | [Original document](https://github.com/mars-planet/mars_city/blob/master/servers/body_tracker/doc/sad.rst) — Vito Gentile (2015) | DOC-08 |
 | [Historical radiation forecasting server interface design](assets/heritage/restapi.png) | [Original document](https://github.com/mars-planet/mars_city/blob/master/servers/Radiation/doc/swds.rst) — Nived Narayanan (2017) | DOC-09 |
 
+## Published mission photography
+
+- [SMOPS 2022 — Space Medicine Operations, MDRS Crew 245](missions/SMOPS-2022.md): four original photographic records and the historical planning brochure, with links to the official mission reports.
+
+See the [analog missions archive](missions/README.md) for future additions.
+
 ## Photographic evidence: acquisition priorities
 
 The following records are candidates for the photographic and experimental archive. They are not represented by substitute or generated imagery. The recorded activities are drawn from the [research register](RESEARCH-HERITAGE.md); original supporting materials are to be reviewed before publication.
 
 | Evidence subject | Original material sought | Research application |
 | --- | --- | --- |
-| SMOPS, 2022 ([mission website](https://smops.space/)) | Mission photographs, experiment logs and approved captions | DOC-04, DOC-15, DOC-24 |
+| SMOPS, 2022 ([photographic archive](missions/SMOPS-2022.md)) | Photographs published; further experiment records and photographer credits may be added | DOC-04, DOC-06, DOC-07, DOC-15, DOC-22, DOC-24 |
 | OeWF analog missions, 2015 and 2018 | Original field photographs and experiment reports; confirm official mission designations and participant roles | DOC-07, DOC-08, DOC-15, DOC-22, DOC-24 |
 | BG-Suit zero-gravity flight testing, 2024 | Original test photographs, configuration record, flight context and approved experiment summary | DOC-06, DOC-22, DOC-25 |
 | Wearable prototype, 2022 | Original device photographs and presentation or test documentation | DOC-06, DOC-16, DOC-22 |

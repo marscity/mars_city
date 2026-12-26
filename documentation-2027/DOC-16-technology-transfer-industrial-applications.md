@@ -25,6 +25,16 @@ Potential services include technology scouting, space-sector entry assessments, 
 ## 8. Experimental facilities and digital integration
 Coordinate with DOC-15 for authorized analog testing and DOC-04 for simulated or authorized mission monitoring. Potential Casnigo and Villa di Serio activities require site permissions and safety assessment. Evaluate digital twins and interoperable data interfaces without disclosing proprietary analogs.design architecture or pre-launch plans.
 
+## 8.1 Digital Health Earth — terrestrial application case
+Digital Health Earth (https://dhe.global/) is an independent research initiative connecting planetary and human health through terrestrial applications of space technologies. It is presented as a Space-to-Earth research case, not a core MARS CITY subsystem or a validated commercial healthcare product.
+
+Research references supplied by the program:
+- A. Del Mastro, F. Monaco, E. Eremchenko, A. Nelson, Digital Health Earth: Towards Global Healthcare Management, Geocontext, Vol. 8, 2020.
+- F. Monaco, A. Del Mastro, E. Eremchenko, A. Binti Nelson, Digital Health Earth for Covid-19: Simulating Pandemic Emergency Plan by Open Data From Space Applications, IAC 2022, Paris.
+- A. Del Mastro, F. Monaco, Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy, GLEX 2021 (related technology transfer methodology).
+
+Bibliographic metadata and full-text findings remain subject to verification. See https://marsplanet.org/research#publications.
+
 ## 9. Collaboration and funding
 Evaluate suitable ESA technology transfer and business incubation opportunities, national and regional innovation programs, EU research and innovation calls, university collaborations and industrial co-development. Verify eligibility, current calls and terms before pursuing funding. No grant, endorsement or partnership is claimed.
 

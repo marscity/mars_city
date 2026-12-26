@@ -56,16 +56,7 @@ Evaluate parametric and generative design, BIM-style asset information, CAD inte
 Link reviewed habitat asset models to MOCC telemetry, maintenance, mission planning and simulated scenarios through controlled interfaces. Distinguish measured, simulated and predicted data. Local safety functions remain independent of research software.
 
 ## 10. Design and experimental validation
-```mermaid
-flowchart TD
- A[Mission and site requirements] --> B[Architectural concept]
- B --> C[Multidisciplinary engineering]
- C --> D[Digital simulation and human factors]
- D --> E[Controlled prototype or analog tests]
- E --> F[Evidence and design review]
- F --> B
- F --> G[Partner-specific qualification pathway]
-```
+![Iterative habitat design and validation](assets/diagrams/DOC-21-design-validation-workflow.svg)
 *Figure 3 — Iterative design and validation workflow.*
 Use requirements traceability, calibrated models, documented uncertainty, ergonomic trials and approved analog protocols. Casnigo and Villa di Serio are potential underground research environments subject to permissions and safety agreements. No construction or flight readiness is claimed.
 

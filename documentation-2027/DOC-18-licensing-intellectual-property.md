@@ -49,16 +49,7 @@ Define background and foreground IP, ownership, access, licensing, publication, 
 Trademark rights are distinct from copyright, patents, software ownership and prior development. Preserve dated evidence and attribution without claiming that historical use automatically establishes present trademark rights. Obtain qualified advice on relevant territories, classes and current use. Do not publish confidential legal strategy.
 
 ## 9. Publication and release review
-```mermaid
-flowchart TD
- A[New asset or contribution] --> B[Identify provenance and rights]
- B --> C{Rights and disclosure approved?}
- C -->|No or uncertain| D[Restrict and resolve]
- C -->|Yes| E{Public release authorized?}
- E -->|No| F[Controlled access]
- E -->|Yes| G[Apply approved license and attribution]
- G --> H[Publish reviewed version]
-```
+![Release decision workflow](assets/diagrams/DOC-18-release-decision-workflow.svg)
 *Figure 2 — Proposed release decision workflow.*
 
 ## 10. Data and compliance

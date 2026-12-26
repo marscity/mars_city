@@ -25,18 +25,7 @@ See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md)
 
 ## Collaboration ecosystem
 
-```mermaid
-flowchart TD
- A[MARS CITY Research Program] --> B[Scientific collaboration]
- A --> C[Industrial collaboration]
- A --> D[Analog research network]
- B --> E[Joint research and education]
- C --> F[Technology development and transfer]
- D --> G[Experimental validation and open science]
- E --> H[Reviewed scientific and technical outputs]
- F --> H
- G --> H
-```
+![Collaboration ecosystem](assets/diagrams/DOC-17-collaboration-ecosystem.svg)
 
 *Figure 1 — Proposed collaboration ecosystem.*
 

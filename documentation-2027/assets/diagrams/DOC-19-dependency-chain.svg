@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="419pt" height="467pt"
+ viewBox="0.00 0.00 418.68 466.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 450.84)">
+<title>Research dependency chain</title>
+<polygon fill="#ffffff" stroke="transparent" points="-15.84,15.84 -15.84,-450.84 402.84,-450.84 402.84,15.84 -15.84,15.84"/>
+<text text-anchor="middle" x="193.5" y="-417.4" font-family="DejaVu Sans" font-size="17.00" fill="#071a30">Research dependency chain</text>
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#071a30" stroke="#071a30" stroke-width="1.35" d="M297,-408C297,-408 119,-408 119,-408 113,-408 107,-402 107,-396 107,-396 107,-384 107,-384 107,-378 113,-372 119,-372 119,-372 297,-372 297,-372 303,-372 309,-378 309,-384 309,-384 309,-396 309,-396 309,-402 303,-408 297,-408"/>
+<text text-anchor="middle" x="208" y="-386.9" font-family="DejaVu Sans" font-size="12.00" fill="#ffffff">Heritage and rights inventory</text>
+</g>
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M317.5,-346C317.5,-346 98.5,-346 98.5,-346 92.5,-346 86.5,-340 86.5,-334 86.5,-334 86.5,-322 86.5,-322 86.5,-316 92.5,-310 98.5,-310 98.5,-310 317.5,-310 317.5,-310 323.5,-310 329.5,-316 329.5,-322 329.5,-322 329.5,-334 329.5,-334 329.5,-340 323.5,-346 317.5,-346"/>
+<text text-anchor="middle" x="208" y="-324.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Requirements and shared interfaces</text>
+</g>
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M208,-371.97C208,-366.32 208,-359.9 208,-353.79"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="210.63,-353.78 208,-346.28 205.38,-353.78 210.63,-353.78"/>
+</g>
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M200,-284C200,-284 12,-284 12,-284 6,-284 0,-278 0,-272 0,-272 0,-260 0,-260 0,-254 6,-248 12,-248 12,-248 200,-248 200,-248 206,-248 212,-254 212,-260 212,-260 212,-272 212,-272 212,-278 206,-284 200,-284"/>
+<text text-anchor="middle" x="106" y="-262.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Simulation and domain models</text>
+</g>
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M179.04,-309.97C167.42,-303.13 153.89,-295.17 141.67,-287.98"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="142.82,-285.62 135.03,-284.08 140.16,-290.14 142.82,-285.62"/>
+</g>
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M375,-284C375,-284 247,-284 247,-284 241,-284 235,-278 235,-272 235,-272 235,-260 235,-260 235,-254 241,-248 247,-248 247,-248 375,-248 375,-248 381,-248 387,-254 387,-260 387,-260 387,-272 387,-272 387,-278 381,-284 375,-284"/>
+<text text-anchor="middle" x="311" y="-262.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">MOCC and telemetry</text>
+</g>
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M237.24,-309.97C248.98,-303.13 262.64,-295.17 274.98,-287.98"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="276.53,-290.12 281.69,-284.08 273.88,-285.58 276.53,-290.12"/>
+</g>
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M315,-222C315,-222 101,-222 101,-222 95,-222 89,-216 89,-210 89,-210 89,-198 89,-198 89,-192 95,-186 101,-186 101,-186 315,-186 315,-186 321,-186 327,-192 327,-198 327,-198 327,-210 327,-210 327,-216 321,-222 315,-222"/>
+<text text-anchor="middle" x="208" y="-200.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Integrated simulated demonstrator</text>
+</g>
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M134.96,-247.97C146.58,-241.13 160.11,-233.17 172.33,-225.98"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="173.84,-228.14 178.97,-222.08 171.18,-223.62 173.84,-228.14"/>
+</g>
+<g id="edge5" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M281.76,-247.97C270.02,-241.13 256.36,-233.17 244.02,-225.98"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="245.12,-223.58 237.31,-222.08 242.47,-228.12 245.12,-223.58"/>
+</g>
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M292.5,-160C292.5,-160 123.5,-160 123.5,-160 117.5,-160 111.5,-154 111.5,-148 111.5,-148 111.5,-136 111.5,-136 111.5,-130 117.5,-124 123.5,-124 123.5,-124 292.5,-124 292.5,-124 298.5,-124 304.5,-130 304.5,-136 304.5,-136 304.5,-148 304.5,-148 304.5,-154 298.5,-160 292.5,-160"/>
+<text text-anchor="middle" x="208" y="-138.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Controlled analog validation</text>
+</g>
+<g id="edge6" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M208,-185.97C208,-180.32 208,-173.9 208,-167.79"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="210.63,-167.78 208,-160.28 205.38,-167.78 210.63,-167.78"/>
+</g>
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M308.5,-98C308.5,-98 107.5,-98 107.5,-98 101.5,-98 95.5,-92 95.5,-86 95.5,-86 95.5,-74 95.5,-74 95.5,-68 101.5,-62 107.5,-62 107.5,-62 308.5,-62 308.5,-62 314.5,-62 320.5,-68 320.5,-74 320.5,-74 320.5,-86 320.5,-86 320.5,-92 314.5,-98 308.5,-98"/>
+<text text-anchor="middle" x="208" y="-76.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Industrial and lunar collaboration</text>
+</g>
+<g id="edge7" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M208,-123.97C208,-118.32 208,-111.9 208,-105.79"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="210.63,-105.78 208,-98.28 205.38,-105.78 210.63,-105.78"/>
+</g>
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#071a30" stroke="#071a30" stroke-width="1.35" d="M302.5,-36C302.5,-36 113.5,-36 113.5,-36 107.5,-36 101.5,-30 101.5,-24 101.5,-24 101.5,-12 101.5,-12 101.5,-6 107.5,0 113.5,0 113.5,0 302.5,0 302.5,0 308.5,0 314.5,-6 314.5,-12 314.5,-12 314.5,-24 314.5,-24 314.5,-30 308.5,-36 302.5,-36"/>
+<text text-anchor="middle" x="208" y="-14.9" font-family="DejaVu Sans" font-size="12.00" fill="#ffffff">Advanced exploration research</text>
+</g>
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M208,-61.97C208,-56.32 208,-49.9 208,-43.79"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="210.63,-43.78 208,-36.28 205.38,-43.78 210.63,-43.78"/>
+</g>
+</g>
+</svg>

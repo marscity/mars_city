@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="370pt" height="473pt"
+ viewBox="0.00 0.00 369.68 472.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 456.84)">
+<title>Iterative habitat design and validation</title>
+<polygon fill="#ffffff" stroke="transparent" points="-15.84,15.84 -15.84,-456.84 353.84,-456.84 353.84,15.84 -15.84,15.84"/>
+<text text-anchor="middle" x="169" y="-423.4" font-family="DejaVu Sans" font-size="17.00" fill="#071a30">Iterative habitat design and validation</text>
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#071a30" stroke="#071a30" stroke-width="1.35" d="M225.75,-414C225.75,-414 45.75,-414 45.75,-414 39.75,-414 33.75,-408 33.75,-402 33.75,-402 33.75,-390 33.75,-390 33.75,-384 39.75,-378 45.75,-378 45.75,-378 225.75,-378 225.75,-378 231.75,-378 237.75,-384 237.75,-390 237.75,-390 237.75,-402 237.75,-402 237.75,-408 231.75,-414 225.75,-414"/>
+<text text-anchor="middle" x="135.75" y="-392.9" font-family="DejaVu Sans" font-size="12.00" fill="#ffffff">Mission and site requirements</text>
+</g>
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M201.25,-351C201.25,-351 70.25,-351 70.25,-351 64.25,-351 58.25,-345 58.25,-339 58.25,-339 58.25,-327 58.25,-327 58.25,-321 64.25,-315 70.25,-315 70.25,-315 201.25,-315 201.25,-315 207.25,-315 213.25,-321 213.25,-327 213.25,-327 213.25,-339 213.25,-339 213.25,-345 207.25,-351 201.25,-351"/>
+<text text-anchor="middle" x="135.75" y="-329.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Architectural concept</text>
+</g>
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M135.75,-377.68C135.75,-371.84 135.75,-365.19 135.75,-358.88"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="138.38,-358.65 135.75,-351.15 133.13,-358.65 138.38,-358.65"/>
+</g>
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M222.25,-288C222.25,-288 49.25,-288 49.25,-288 43.25,-288 37.25,-282 37.25,-276 37.25,-276 37.25,-264 37.25,-264 37.25,-258 43.25,-252 49.25,-252 49.25,-252 222.25,-252 222.25,-252 228.25,-252 234.25,-258 234.25,-264 234.25,-264 234.25,-276 234.25,-276 234.25,-282 228.25,-288 222.25,-288"/>
+<text text-anchor="middle" x="135.75" y="-266.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Multidisciplinary engineering</text>
+</g>
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M135.75,-314.68C135.75,-308.84 135.75,-302.19 135.75,-295.88"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="138.38,-295.65 135.75,-288.15 133.13,-295.65 138.38,-295.65"/>
+</g>
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M247.25,-225C247.25,-225 24.25,-225 24.25,-225 18.25,-225 12.25,-219 12.25,-213 12.25,-213 12.25,-201 12.25,-201 12.25,-195 18.25,-189 24.25,-189 24.25,-189 247.25,-189 247.25,-189 253.25,-189 259.25,-195 259.25,-201 259.25,-201 259.25,-213 259.25,-213 259.25,-219 253.25,-225 247.25,-225"/>
+<text text-anchor="middle" x="135.75" y="-203.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Digital simulation and human factors</text>
+</g>
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M135.75,-251.68C135.75,-245.84 135.75,-239.19 135.75,-232.88"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="138.38,-232.65 135.75,-225.15 133.13,-232.65 138.38,-232.65"/>
+</g>
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M244.75,-162C244.75,-162 26.75,-162 26.75,-162 20.75,-162 14.75,-156 14.75,-150 14.75,-150 14.75,-138 14.75,-138 14.75,-132 20.75,-126 26.75,-126 26.75,-126 244.75,-126 244.75,-126 250.75,-126 256.75,-132 256.75,-138 256.75,-138 256.75,-150 256.75,-150 256.75,-156 250.75,-162 244.75,-162"/>
+<text text-anchor="middle" x="135.75" y="-140.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Controlled prototype or analog tests</text>
+</g>
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M135.75,-188.68C135.75,-182.84 135.75,-176.19 135.75,-169.88"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="138.38,-169.65 135.75,-162.15 133.13,-169.65 138.38,-169.65"/>
+</g>
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf2f6" stroke="#aebfce" stroke-width="1.35" d="M219.75,-99C219.75,-99 51.75,-99 51.75,-99 45.75,-99 39.75,-93 39.75,-87 39.75,-87 39.75,-75 39.75,-75 39.75,-69 45.75,-63 51.75,-63 51.75,-63 219.75,-63 219.75,-63 225.75,-63 231.75,-69 231.75,-75 231.75,-75 231.75,-87 231.75,-87 231.75,-93 225.75,-99 219.75,-99"/>
+<text text-anchor="middle" x="135.75" y="-77.9" font-family="DejaVu Sans" font-size="12.00" fill="#071a30">Evidence and design review</text>
+</g>
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M135.75,-125.68C135.75,-119.84 135.75,-113.19 135.75,-106.88"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="138.38,-106.65 135.75,-99.15 133.13,-106.65 138.38,-106.65"/>
+</g>
+<g id="edge6" class="edge">
+<title>F&#45;&gt;B</title>
+<path fill="none" stroke="#c3582a" stroke-width="1.2" stroke-dasharray="5,2" d="M186.78,-99.01C223.93,-111.39 267.75,-126 267.75,-126 267.75,-126 270.75,-189 270.75,-189 270.75,-189 270.75,-225 270.75,-225 270.75,-225 245.75,-288 245.75,-288 245.75,-288 214.45,-300.52 185.25,-312.2"/>
+<polygon fill="#c3582a" stroke="#c3582a" stroke-width="1.2" points="184.27,-309.77 178.28,-314.99 186.22,-314.64 184.27,-309.77"/>
+<text text-anchor="middle" x="299.25" y="-204.5" font-family="DejaVu Sans" font-size="10.00" fill="#813311">Refinement</text>
+</g>
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#071a30" stroke="#071a30" stroke-width="1.35" d="M249.25,-36C249.25,-36 22.25,-36 22.25,-36 16.25,-36 10.25,-30 10.25,-24 10.25,-24 10.25,-12 10.25,-12 10.25,-6 16.25,0 22.25,0 22.25,0 249.25,0 249.25,0 255.25,0 261.25,-6 261.25,-12 261.25,-12 261.25,-24 261.25,-24 261.25,-30 255.25,-36 249.25,-36"/>
+<text text-anchor="middle" x="135.75" y="-14.9" font-family="DejaVu Sans" font-size="12.00" fill="#ffffff">Partner&#45;specific qualification pathway</text>
+</g>
+<g id="edge7" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#496882" stroke-width="1.2" d="M135.75,-62.68C135.75,-56.84 135.75,-50.19 135.75,-43.88"/>
+<polygon fill="#496882" stroke="#496882" stroke-width="1.2" points="138.38,-43.65 135.75,-36.15 133.13,-43.65 138.38,-43.65"/>
+</g>
+</g>
+</svg>

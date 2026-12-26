@@ -1,8 +1,27 @@
-:root { --program-navy:#18334d; --program-teal:#426f69; }
-.wy-side-nav-search { background:var(--program-navy); }
-.wy-nav-top { background:var(--program-navy); }
-.rst-content h1, .rst-content h2 { color:var(--program-navy); }
-.rst-content h2 { border-bottom:1px solid #dce5eb; padding-bottom:.25rem; }
-.rst-content img { max-width:100%; height:auto; }
+/* Mars Planet institutional palette, adapted for technical reading. */
+:root {
+    --program-navy: #071a30;
+    --program-orange: #ee5b2b;
+    --program-link: #a63d19;
+    --program-rule: #d7e1e9;
+}
+.wy-side-nav-search, .wy-nav-top { background: var(--program-navy); }
+.wy-side-nav-search { border-bottom: 3px solid var(--program-orange); }
+.wy-nav-side { background: #10243b; }
+.wy-menu-vertical header, .wy-menu-vertical p.caption { color: #ff916d; }
+.wy-menu-vertical a { color: #e0e9f2; }
+.wy-menu-vertical a:hover { background: #243f5b; }
+.wy-menu-vertical li.current > a { color: var(--program-navy); }
+.wy-menu-vertical li.toctree-l2 a, .wy-menu-vertical li.toctree-l3 a { color: #263d54; }
+.wy-nav-content { max-width: 1080px; }
+.rst-content h1, .rst-content h2, .rst-content h3 { color: var(--program-navy); }
+.rst-content h2 { border-bottom: 1px solid var(--program-rule); padding-bottom: .28rem; }
+.rst-content a:not(.btn) { color: var(--program-link); }
+.rst-content a:not(.btn):hover { text-decoration: underline; }
+.rst-content a:focus-visible { outline: 2px solid var(--program-orange); outline-offset: 3px; }
+.rst-content img { max-width: 100%; height: auto; }
 .rst-content table.docutils td { white-space: normal; }
-.wy-nav-content { max-width:1100px; }
+.rst-content table.docutils th { background: #e9f0f5; color: var(--program-navy); }
+@media print {
+    .rst-content a:not(.btn) { color: #071a30; }
+}

@@ -1,3 +1,4 @@
-sphinx>=7.4,<9
-myst-parser>=3,<5
-sphinx-rtd-theme>=2,<4
+# Tested with Python 3.12 and sphinx-build -W.
+sphinx==8.2.3
+myst-parser==4.0.1
+sphinx-rtd-theme==3.1.1

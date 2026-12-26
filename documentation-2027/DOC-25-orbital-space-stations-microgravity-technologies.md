@@ -54,15 +54,7 @@ Evaluate configurable orbital habitat and payload models, crew training, immersi
 ![Payload pathway](assets/diagrams/DOC-25-earth-to-orbit-payload.svg)
 *Figure 2 — Proposed development and qualification pathway.*
 Define scientific question, ground controls, payload requirements, mass, volume, power, heat, data, containment, materials, crew time, launch loads, safety and return needs. Conduct controlled ground tests and appropriate environmental qualification under provider requirements. Flight access, integration, launch and return depend on agreements, approvals and funding. No orbital experiment is currently claimed.
-```mermaid
-flowchart TD
- A[Research question] --> B[Ground controls and feasibility]
- B --> C[Payload concept and interfaces]
- C --> D[Provider safety and qualification review]
- D --> E[Approved orbital experiment]
- E --> F[Data analysis and reproducibility]
- F --> B
-```
+![Orbital experiment development pathway](assets/diagrams/DOC-25-orbital-payload-validation.svg)
 
 ## 11. Roadmap
 ORB-R01 inventory heritage and provider requirements; ORB-R02 orbital environment profiles and payload templates; ORB-R03 simulated payload and MOCC demonstrator; ORB-R04 ground microgravity-related research and controls; ORB-R05 biomedical and manufacturing feasibility; ORB-R06 digital twins and resource models; ORB-R07 evaluate provider interfaces and partnerships; ORB-R08 partner-specific qualification and funding proposals; ORB-R09 approved flight opportunities and reviewed scientific results. Dates and access remain conditional.

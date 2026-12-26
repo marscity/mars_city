@@ -56,16 +56,7 @@ Evaluate suit geometry, kinematic models, task simulation, immersive training, h
 Earth analogs: safe mobility, instrumentation and environmental constraints. Moon: vacuum, dust, thermal extremes, reduced gravity and radiation. Mars: low atmospheric pressure, dust, thermal cycles, reduced gravity and communication delays. Define requirements separately; no analog test establishes flight readiness.
 
 ## 10. Experimental validation
-```mermaid
-flowchart TD
- A[Requirements and heritage evidence] --> B[Component and material tests]
- B --> C[Instrumented analog prototype]
- C --> D[Controlled human factors trials]
- D --> E[Approved analog mission tests]
- E --> F[Evidence and design review]
- F --> B
- F --> G[Specialist flight qualification research]
-```
+![EVA development and validation](assets/diagrams/DOC-22-eva-validation-workflow.svg)
 *Figure 3 — Proposed iterative development and validation cycle.*
 Use risk assessment, ethics approval where applicable, calibrated instruments, emergency procedures, documented uncertainty and independent safety review. Publish only approved non-sensitive results.
 

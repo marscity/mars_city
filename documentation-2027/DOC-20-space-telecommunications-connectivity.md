@@ -56,15 +56,7 @@ Use versioned asset identifiers, timestamps, units, sequence numbers, quality an
 ## 9. Simulation and engineering
 Develop configurable link budgets, contact schedules, delay, packet loss, outage, bandwidth, storage and energy models. Evaluate network emulation and digital twin interoperability without publishing proprietary product architecture. Validate against calibrated measurements and distinguish model assumptions from field results.
 
-```mermaid
-flowchart TD
- A[Mission requirements] --> B[Link and contact model]
- B --> C[Network emulation]
- C --> D[MOCC telemetry and data services]
- D --> E[Controlled analog tests]
- E --> F[Evidence and model refinement]
- F --> B
-```
+![Communications engineering and validation](assets/diagrams/DOC-20-communications-validation.svg)
 *Figure 3 — Proposed communication engineering and validation cycle.*
 
 ## 10. Security and experimental validation

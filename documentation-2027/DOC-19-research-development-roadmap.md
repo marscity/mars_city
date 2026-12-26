@@ -45,17 +45,7 @@ WP01 heritage, rights and documentation; WP02 interoperability, data and simulat
 Use the supplied research register to identify relevant prior work: Martian Mission Control (2023), DTN (2019), analog mission risk analysis (2022), Kupol Mine (2017), hydroponic greenhouse VR (2020), human factors and wearable research, BG-Suit experiments, and Space Readiness Levels (2021). Verify full texts, attribution and evidence before claiming specific findings. Digital Health Earth is an independent terrestrial transfer case in DOC-16.
 
 ## 6. Dependencies
-```mermaid
-flowchart TD
- A[Heritage and rights inventory] --> B[Requirements and shared interfaces]
- B --> C[Simulation and domain models]
- B --> D[MOCC and telemetry]
- C --> E[Integrated simulated demonstrator]
- D --> E
- E --> F[Controlled analog validation]
- F --> G[Industrial and lunar collaboration]
- G --> H[Advanced exploration research]
-```
+![Research dependency chain](assets/diagrams/DOC-19-dependency-chain.svg)
 *Figure 3 — Proposed dependency chain. Parallel domain research remains possible.*
 
 ## 7. Near-term priorities

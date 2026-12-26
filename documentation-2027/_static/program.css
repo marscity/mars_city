@@ -5,14 +5,87 @@
     --program-link: #a63d19;
     --program-rule: #d7e1e9;
 }
-.wy-side-nav-search, .wy-nav-top { background: var(--program-navy); }
-.wy-side-nav-search { border-bottom: 3px solid var(--program-orange); }
-.wy-nav-side { background: #10243b; }
-.wy-menu-vertical header, .wy-menu-vertical p.caption { color: #ff916d; }
-.wy-menu-vertical a { color: #e0e9f2; }
-.wy-menu-vertical a:hover { background: #243f5b; }
-.wy-menu-vertical li.current > a { color: var(--program-navy); }
-.wy-menu-vertical li.toctree-l2 a, .wy-menu-vertical li.toctree-l3 a { color: #263d54; }
+/* White technical navigation; preserve the programme palette inside documents. */
+.wy-nav-side {
+    background: #fff;
+    color: #222;
+    border-right: 1px solid #dedede;
+}
+.wy-side-nav-search, .wy-nav-top {
+    background: #fff;
+    color: #111;
+    border-bottom: 1px solid #e2e2e2;
+}
+.wy-side-nav-search > a, .wy-side-nav-search .wy-dropdown > a, .wy-nav-top a {
+    color: #111;
+}
+.wy-side-nav-search > a:hover, .wy-side-nav-search .wy-dropdown > a:hover {
+    background: #f3f3f3;
+}
+.wy-side-nav-search input[type=text] {
+    background: #fff;
+    color: #111;
+    border-color: #b7b7b7;
+}
+.wy-side-nav-search > div.switch-menus,
+.wy-side-nav-search > div.switch-menus > div.language-switch select,
+.wy-side-nav-search > div.switch-menus > div.version-switch select {
+    color: #333;
+}
+.wy-side-nav-search > div.switch-menus > div.language-switch select:hover,
+.wy-side-nav-search > div.switch-menus > div.version-switch select:hover,
+.wy-side-nav-search > div.switch-menus > div.language-switch select:focus,
+.wy-side-nav-search > div.switch-menus > div.version-switch select:focus {
+    background: #f1f1f1;
+    color: #111;
+}
+.wy-nav-side .wy-menu-vertical header,
+.wy-nav-side .wy-menu-vertical p.caption {
+    color: #111;
+    font-weight: 700;
+    white-space: normal;
+    height: auto;
+    line-height: 1.4;
+    padding: .7rem 1.4rem .3rem;
+}
+.wy-nav-side .wy-menu-vertical a,
+.wy-nav-side .wy-menu-vertical li.current a,
+.wy-nav-side .wy-menu-vertical li ul li a {
+    color: #171717;
+}
+.wy-nav-side .wy-menu-vertical li.current {
+    background: #fafafa;
+}
+.wy-nav-side .wy-menu-vertical li.current a {
+    border-color: #dedede;
+}
+.wy-nav-side .wy-menu-vertical li.current li[class*="toctree-l"] > a {
+    background: #fff;
+}
+.wy-nav-side .wy-menu-vertical li.current > a,
+.wy-nav-side .wy-menu-vertical li.current li.current > a,
+.wy-nav-side .wy-menu-vertical li.on > a {
+    background: #ededed;
+    color: #111;
+    font-weight: 700;
+}
+.wy-nav-side .wy-menu-vertical li a:hover,
+.wy-nav-side .wy-menu-vertical li a:active,
+.wy-nav-side .wy-menu-vertical li.current li[class*="toctree-l"] > a:hover {
+    background: #f1f1f1;
+    color: #111;
+}
+.wy-nav-side .wy-menu-vertical li button.toctree-expand,
+.wy-nav-side .wy-menu-vertical li a:hover button.toctree-expand,
+.wy-nav-side .wy-menu-vertical li a:active button.toctree-expand {
+    color: #555;
+}
+.wy-nav-side .wy-menu-vertical a:focus-visible,
+.wy-side-nav-search input:focus-visible,
+.wy-side-nav-search a:focus-visible {
+    outline: 2px solid #333;
+    outline-offset: -2px;
+}
 .wy-nav-content { max-width: 1080px; }
 .rst-content h1, .rst-content h2, .rst-content h3 { color: var(--program-navy); }
 .rst-content h2 { border-bottom: 1px solid var(--program-rule); padding-bottom: .28rem; }

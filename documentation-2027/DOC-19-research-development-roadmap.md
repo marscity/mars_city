@@ -9,10 +9,11 @@ Integrate the research program originating in 2010, historical software records 
 *Figure 1 — Original conceptual roadmap; indicative horizons.*
 
 ## 2. Development categories
-RECOVERY: inventory historical code, documents and prototypes. MODERNIZATION: evaluate and migrate reusable components. NEW DEVELOPMENT: develop missing scientific and engineering capabilities. INTEGRATION AND VALIDATION: test interoperable systems against approved requirements.
+HERITAGE INTEGRATION: consolidate historical code, documents, prototypes and research experience. MODERNIZATION: evaluate and migrate reusable components. NEW DEVELOPMENT: develop missing scientific and engineering capabilities. INTEGRATION AND VALIDATION: test interoperable systems against approved requirements.
 
 ## 3. Planning horizons
-2026–2027 recovery and foundation; 2027–2028 technology development; 2028–2030 experimental validation; 2030–2032 industrial and lunar integration; 2032–2035 advanced exploration research. These are proposed overlapping horizons, not funded commitments or mission launch dates. Lunar projects may proceed independently of Mars milestones.
+The current phase expands the program initiated in 2010 by integrating new scientific domains, methodologies, experimental experience, partnerships and concrete research and industrial projects. Existing collaborations and proposed partnerships must be distinguished.
+2026–2027 program expansion and scientific integration; 2027–2028 technology development; 2028–2030 experimental validation; 2030–2032 industrial and lunar integration; 2032–2035 advanced exploration research. These are proposed overlapping horizons, not funded commitments or mission launch dates. Lunar projects may proceed independently of Mars milestones.
 
 ![Integrated schedule](assets/diagrams/DOC-19-integrated-schedule.svg)
 
@@ -39,7 +40,7 @@ flowchart TD
 *Figure 3 — Proposed dependency chain. Parallel domain research remains possible.*
 
 ## 7. Near-term priorities
-Complete documentation and graphical review; verify publications and historical assets; define common IDs, units, timestamps and provenance; develop simulation-only telemetry and mission scenarios; evaluate domain models and adapters; establish collaboration and analog facility readiness. Physical tests require authorization and independent safeguards.
+Expand scientific and technical documentation and graphical review; verify publications and historical assets; define common IDs, units, timestamps and provenance; develop simulation-only telemetry and mission scenarios; evaluate domain models and adapters; establish collaboration and analog facility readiness. Physical tests require authorization and independent safeguards.
 
 ## 8. Milestones and acceptance gates
 G1 verified inventory and rights; G2 reviewed requirements and interfaces; G3 reproducible component demonstrators; G4 integrated simulation; G5 approved experimental protocols and site readiness; G6 controlled validation against acceptance criteria; G7 partner-specific qualification and deployment assessment. Failed gates trigger review and corrective work, not automatic progression.

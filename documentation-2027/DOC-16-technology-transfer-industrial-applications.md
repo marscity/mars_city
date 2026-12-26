@@ -1,0 +1,51 @@
+# MARS CITY — Technology Transfer and Industrial Applications
+DOC-16 | Revision 1.0 draft | Public
+
+## 1. Scope and heritage
+Connect the MARS CITY research program, whose origins date to 2010 and whose historical software records date to 2013, with terrestrial innovation, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. Preserve Italian Mars Society historical attribution and distinguish Mars Planet Technologies industrial development. Historical ownership and implementation records require verification.
+
+## 2. Bidirectional technology transfer
+Space-to-Earth transfers space research into terrestrial applications. Earth-to-Space adapts existing industrial technologies to mission requirements. Dual-use research develops capabilities for both domains, subject to applicable export controls and end-use restrictions. No flight qualification or commercial readiness is implied.
+
+## 3. Application portfolio
+Evaluate medicine and wearables for remote health monitoring; radiation protection for industrial and research environments; agriculture and ECLSS for controlled growing, water recovery and air treatment; robotics, drones and ISRU for mining and inspection; telecommunications for remote and underground networks; MOCC and digital twins for industrial operations; XR for training; architecture and materials for modular infrastructure; biotechnology for controlled manufacturing; AI for supervised optimization. Medical and safety-critical products require applicable regulatory and validation pathways.
+
+## 4. Industrial participation
+Invite mining, automation, machinery, energy, telecommunications, construction, materials, agriculture, healthcare, biotechnology and software companies, including SMEs outside the space sector. Identify existing capabilities, adaptation requirements, customer needs and evidence gaps. Participation is voluntary and does not imply existing partnerships.
+
+## 5. Technology transfer pipeline
+Identify technology and ownership; assess application and market needs; establish requirements and baseline maturity; conduct feasibility and gap analysis; agree IP, confidentiality and responsibilities; develop proof of concept; validate in controlled environments; evaluate compliance and qualification; prepare deployment or licensing; monitor performance and feedback.
+
+## 6. Maturity and validation
+Use evidence-based Technology Readiness Level assessments where appropriate, separately for terrestrial and space use. Consider manufacturing readiness, integration readiness, commercial feasibility, reliability and regulatory requirements. A terrestrial prototype does not automatically qualify for space. Define measurable acceptance criteria, traceability, uncertainty and independent review.
+
+## 7. Industrial research services
+Potential services include technology scouting, space-sector entry assessments, engineering feasibility, simulation, analog testing, technical training, joint R&D and technology licensing. Mars Planet Technologies may develop commercial offerings separately from the public research framework. No pricing, proprietary product architecture or confidential commercial roadmap is disclosed.
+
+## 8. Experimental facilities and digital integration
+Coordinate with DOC-15 for authorized analog testing and DOC-04 for simulated or authorized mission monitoring. Potential Casnigo and Villa di Serio activities require site permissions and safety assessment. Evaluate digital twins and interoperable data interfaces without disclosing proprietary analogs.design architecture or pre-launch plans.
+
+## 9. Collaboration and funding
+Evaluate suitable ESA technology transfer and business incubation opportunities, national and regional innovation programs, EU research and innovation calls, university collaborations and industrial co-development. Verify eligibility, current calls and terms before pursuing funding. No grant, endorsement or partnership is claimed.
+
+## 10. Intellectual property and governance
+Document background and foreground IP, contributor rights, licenses, confidentiality, publication review, data ownership and commercialization terms before collaboration. Preserve historical open-source notices. Distinguish trademark rights from copyright and technical ownership. Apply export-control, privacy, cybersecurity and sector-specific compliance review where relevant. Detailed historical evidence and proprietary plans remain restricted.
+
+## 11. Roadmap
+TT-01 inventory technologies, evidence and rights.
+TT-02 map terrestrial and space application opportunities.
+TT-03 define industrial capability and gap assessment templates.
+TT-04 prepare technology briefs and collaboration models.
+TT-05 select proof-of-concept projects with agreed requirements.
+TT-06 conduct authorized analog validation.
+TT-07 assess maturity, compliance and commercialization pathways.
+TT-08 pursue suitable funding and industrial collaborations.
+TT-09 publish approved case studies and monitor transfer outcomes.
+
+## 12. References and status
+DOC-01 Project Overview; DOC-02 Heritage; DOC-04 MOCC; DOC-14 ISRU; DOC-15 Analog Facilities; DOC-17 Collaborations; DOC-18 Licensing and IP; DOC-19 Roadmap; DOC-24 Open Science.
+[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+[Community hub](community/README.md).
+https://marsplanet.org/
+https://robotsforspace.space/
+This is a proposed public framework, not a claim of technology readiness, commercial commitments or confirmed partnerships.

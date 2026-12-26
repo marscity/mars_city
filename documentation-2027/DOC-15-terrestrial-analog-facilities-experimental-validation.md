@@ -1,8 +1,27 @@
 # MARS CITY — Terrestrial Analog Facilities and Experimental Validation
-DOC-15 | Revision 1.0 draft | Public
+DOC-15 | Revision 2.0 draft | Public
 
 ## 1. Scope and heritage
 Establish a common research framework for terrestrial analog facilities, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. Support independent lunar collaborations and terrestrial technology transfer. Historical facility records and experimental results require inventory and attribution.
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Analog facility validation across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-15-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Deserts; polar; mines; underwater |
+| Orbit | Ground control and payload precursors |
+| Moon | Terrain, dust and reduced-gravity analogs |
+| Mars | Isolation; delayed links; habitat analogs |
+
+**Orbital application and validation:** Treat terrestrial analog sites as experimental precursors for orbital payloads and ground controls. Record what each test environment reproduces, what it omits and what requires flight or dedicated reduced-gravity testing.
+
+**Shared research output:** Fidelity matrix · protocol · measured evidence.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Facility classification
 Proposed nonexclusive internal taxonomy: ANA-DES desert; ANA-ARC Arctic; ANA-ANT Antarctic; ANA-UND underground; ANA-AQU underwater; ANA-NBF neutral buoyancy; ANA-HAB controlled habitat; ANA-ALT high altitude; ANA-BIO biological; ANA-IND industrial and mining; ANA-VIR virtual; ANA-HYB hybrid physical-virtual; ANA-MOB mobile; ANA-LAB specialized laboratory. This is a proposed community taxonomy, not an accredited international standard.
@@ -44,7 +63,17 @@ ANA-09 publish approved reproducible benchmarks and refine the framework.
 
 ## 12. References and status
 DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-07 Robotics; DOC-08 XR; DOC-09 Radiation Protection; DOC-10 Space Biology; DOC-11 ECLSS; DOC-14 ISRU; DOC-16 Technology Transfer; DOC-20 Telecommunications; DOC-22 Space Suits; DOC-24 Open Science.
-[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+[Earth–Orbit–Moon–Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
 [Community hub](community/README.md).
 https://robotsforspace.space/
 Preserve historical attribution and licensing. This is a proposed research and validation framework, not an accredited standard, facility certification or claim of established international partnerships.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
+- **P18** — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris.
+- **P08** — Stress and Human Factors From Antarctica to Mars. Alcibiade, Del Mastro, Schlacht, Monaco et al., AHFE 2018.
+- **P04** — The Kupol Mine: A Possible Analogue of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al., IAC 2017.
+- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.

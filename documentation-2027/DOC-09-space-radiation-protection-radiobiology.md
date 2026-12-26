@@ -1,8 +1,27 @@
 # MARS CITY — Space Radiation Protection and Radiobiology
-DOC-09 | Revision 1.0 draft | Public
+DOC-09 | Revision 2.0 draft | Public
 
 ## 1. Scope
-Develop destination-independent radiation research, engineering and operational capabilities for Earth, Moon and Mars, supporting near-term lunar collaboration and the long-term mars-city.org vision. Mars City Academy Space Radiobiology and Space Radioprotection teaching materials are a proposed knowledge base; their detailed content and reuse permissions require review. Historical radiation-related software remains to be inventoried.
+Develop destination-independent radiation research, engineering and operational capabilities for Earth, Orbit, Moon and Mars, supporting near-term lunar collaboration and the long-term mars-city.org vision. Mars City Academy Space Radiobiology and Space Radioprotection teaching materials are a proposed knowledge base; their detailed content and reuse permissions require review. Historical radiation-related software remains to be inventoried.
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Radiation protection across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-09-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Beam tests; dosimetry benchmarks |
+| Orbit | Shielding and orbital exposure |
+| Moon | Surface shelter and EVA research |
+| Mars | Transit plus surface exposure profiles |
+
+**Orbital application and validation:** For orbital studies, model orbit, solar conditions, shielding geometry, instrument response and exposure duration. Use measured benchmark datasets and uncertainty ranges where available. Do not equate ground, orbital, lunar or Martian exposure; partner radiation safety rules govern operational use.
+
+**Shared research output:** Environment model · transport · dosimetry · decision support.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Radiation environments
 Characterize galactic cosmic rays (GCR), solar energetic particles (SEP), trapped radiation where relevant, and secondary particles. Define location, mission phase, solar conditions, atmospheric and surface properties, source spectra and uncertainty. Lunar vacuum and Martian atmospheric transport require different models. Terrestrial analogs reproduce selected experimental conditions, not the full space radiation environment.
@@ -10,7 +29,7 @@ Characterize galactic cosmic rays (GCR), solar energetic particles (SEP), trappe
 ## 3. Shielding engineering
 Evaluate structural materials, hydrogen-rich materials, water, regolith, multilayer systems, storm shelters and underground habitats. Consider geometry, composition, density, areal density, secondary particle production, mass and structural constraints. Active shielding is a research topic, not a validated operational capability.
 
-## 4. analogs.design integration
+## 4. Digital engineering integration
 Define versioned material libraries, layer stacks, surface habitat geometry, occupancy points, source scenarios and solver adapters. Provide preliminary areal-density calculations separately from validated radiation transport. Report particle spectra, absorbed dose, dose equivalent where justified, uncertainty and model limitations. Do not infer shielding effectiveness from thickness alone. Underground shielding may be evaluated separately with site-specific overburden geometry and composition.
 
 ## 5. Computational transport
@@ -33,7 +52,7 @@ RAD-01 inventory historical code and teaching references.
 RAD-02 define radiation environment and material schemas.
 RAD-03 build surface habitat layer-stack and areal-density demonstrator.
 RAD-04 select transport solvers and benchmark configurations.
-RAD-05 integrate validated transport outputs with analogs.design.
+RAD-05 integrate validated transport outputs with digital engineering tools.
 RAD-06 develop simulated dosimetry and MOCC alert workflows.
 RAD-07 evaluate radiobiology models and countermeasure research.
 RAD-08 evaluate experimental validation and international collaboration.
@@ -47,7 +66,19 @@ DOC-09-D Operational Radiation Protection.
 DOC-09-E Experimental Validation and Countermeasures.
 
 ## 12. Related documents and status
-DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-13 analogs.design; DOC-14 ISRU; DOC-21 Space Architecture; DOC-22 Space Suits; DOC-24 Open Science.
-[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-14 ISRU; DOC-21 Space Architecture; DOC-22 Space Suits; DOC-24 Open Science.
+[Earth–Orbit–Moon–Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
 [Community hub](community/README.md).
 Preserve historical attribution and licensing. This is a proposed research baseline, not a validated radiation protection system or flight qualification record.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
+
+## Historical technical evidence
+
+![Historical radiation forecasting server interface design](assets/heritage/restapi.png)
+
+*Historical radiation forecasting server interface design. Source: Nived Narayanan (2017), [original archived document](https://github.com/mars-planet/mars_city/blob/master/servers/Radiation/doc/swds.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/servers/Radiation/doc/restapi.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*

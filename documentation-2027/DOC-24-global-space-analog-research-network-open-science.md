@@ -1,11 +1,30 @@
 # MARS CITY — Global Space Analog Research Network and Open Science
-DOC-24 | Revision 1.0 draft | Public
+DOC-24 | Revision 2.0 draft | Public
 
 ## 1. Vision and heritage
 Expand the research program initiated in 2010 into a proposed international collaborative infrastructure linking terrestrial analogs, orbital research and future lunar and Martian applications. The supplied research register records analog mission participation, SMOPS organization, a 2019 GNF on Martian and Lunar Analogues, and publications on analog mission risk, Kupol Mine and Antarctic human factors. Verify original records and attribution. No external membership is assumed.
 
 ![Global network](assets/diagrams/DOC-24-global-analog-network.svg)
 *Figure 1 — Proposed collaboration framework.*
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Global analog research network across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-24-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Facility registry; protocol exchange |
+| Orbit | Ground-to-flight research partners |
+| Moon | Lunar-focused analog experiments |
+| Mars | Remote operations and habitat science |
+
+**Orbital application and validation:** Invite orbital research organizations as a distinct partner category, with ground-control and protocol exchange opportunities. The network must preserve environment-specific metadata and avoid combining unlike measurements without explicit harmonization.
+
+**Shared research output:** FAIR metadata · reviewed datasets · joint studies.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Facility scope
 Include desert, Arctic, Antarctic, underground, underwater, neutral buoyancy, remote, mobile, industrial, laboratory, virtual and hybrid analogs. Include orbital research operators as a distinct collaboration category, not terrestrial analog facilities. Reference examples include MDRS, FMARS, Concordia, ESA CAVES, NEEMO and ISS research; verify current operations and access independently.
@@ -41,4 +60,14 @@ Propose a coordinating group, scientific review, facility representatives and th
 NET-01 define charter and registry schema; NET-02 publish contribution and protocol templates; NET-03 invite candidate facilities and verify entries; NET-04 pilot comparative protocol; NET-05 publish approved metadata and benchmarks; NET-06 evaluate shared MOCC simulation; NET-07 develop joint research proposals and orbital links; NET-08 organize scientific exchange and training; NET-09 review network outcomes and sustainability. Track confirmed participants, approved protocols, reproducible datasets and actual joint projects.
 
 ## 12. References and status
-[Research Heritage](RESEARCH-HERITAGE.md); [Community hub](community/README.md); DOC-15 Analog Facilities; DOC-17 Collaborations; DOC-18 IP; DOC-19 Roadmap; planned DOC-25 Orbital Stations. Public proposal, not an operational international consortium. Preserve historical documentation and distinguish actual activities from proposed programs.
+[Research Heritage](RESEARCH-HERITAGE.md); [Community hub](community/README.md); DOC-15 Analog Facilities; DOC-17 Collaborations; DOC-18 IP; DOC-19 Roadmap; DOC-25 Orbital Stations. Public proposal, not an operational international consortium. Preserve historical documentation and distinguish actual activities from proposed programs.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
+- **P18** — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris.
+- **P04** — The Kupol Mine: A Possible Analogue of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al., IAC 2017.
+- **P08** — Stress and Human Factors From Antarctica to Mars. Alcibiade, Del Mastro, Schlacht, Monaco et al., AHFE 2018.
+- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.

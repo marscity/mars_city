@@ -1,8 +1,27 @@
 # MARS CITY — Technology Transfer and Industrial Applications
-DOC-16 | Revision 1.0 draft | Public
+DOC-16 | Revision 2.0 draft | Public
 
 ## 1. Scope and heritage
 Connect the MARS CITY research program, whose origins date to 2010 and whose historical software records date to 2013, with terrestrial innovation, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. Preserve Italian Mars Society historical attribution and distinguish Mars Planet Technologies industrial development. Historical ownership and implementation records require verification.
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Bidirectional technology transfer across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-16-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Industrial pilots; remote environments |
+| Orbit | Payload and station service opportunities |
+| Moon | Surface infrastructure supply chains |
+| Mars | Long-duration systems and spinoffs |
+
+**Orbital application and validation:** Potential station-sector collaborations include payload hardware, environmental sensing, biological manufacturing, crew interfaces and approved analytics. Establish customer and provider requirements before advancing a pilot; commercialization is not guaranteed.
+
+**Shared research output:** Need · feasibility · demonstration · adoption.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Bidirectional technology transfer
 Space-to-Earth transfers space research into terrestrial applications. Earth-to-Space adapts existing industrial technologies to mission requirements. Dual-use research develops capabilities for both domains, subject to applicable export controls and end-use restrictions. No flight qualification or commercial readiness is implied.
@@ -23,7 +42,7 @@ Use evidence-based Technology Readiness Level assessments where appropriate, sep
 Potential services include technology scouting, space-sector entry assessments, engineering feasibility, simulation, analog testing, technical training, joint R&D and technology licensing. Mars Planet Technologies may develop commercial offerings separately from the public research framework. No pricing, proprietary product architecture or confidential commercial roadmap is disclosed.
 
 ## 8. Experimental facilities and digital integration
-Coordinate with DOC-15 for authorized analog testing and DOC-04 for simulated or authorized mission monitoring. Potential Casnigo and Villa di Serio activities require site permissions and safety assessment. Evaluate digital twins and interoperable data interfaces without disclosing proprietary analogs.design architecture or pre-launch plans.
+Coordinate with DOC-15 for authorized analog testing and DOC-04 for simulated or authorized mission monitoring. Potential Casnigo and Villa di Serio activities require site permissions and safety assessment. Evaluate digital twins and interoperable data interfaces using approved public interface descriptions.
 
 ## 8.1 Digital Health Earth — terrestrial application case
 Digital Health Earth (https://dhe.global/) is an independent research initiative connecting planetary and human health through terrestrial applications of space technologies. It is presented as a Space-to-Earth research case, not a core MARS CITY subsystem or a validated commercial healthcare product.
@@ -34,6 +53,12 @@ Research references supplied by the program:
 - A. Del Mastro, F. Monaco, Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy, GLEX 2021 (related technology transfer methodology).
 
 Bibliographic metadata and full-text findings remain subject to verification. See https://marsplanet.org/research#publications.
+
+### Discovery One — access to the space economy
+
+[Discovery One](https://www.discovery-one.space/) is a Mars Planet Technologies program supporting companies and organizations interested in entering the space sector. It provides a point of entry for exploring how existing terrestrial capabilities may address space-market needs, identifying suitable research and industrial collaboration opportunities, and defining a possible pathway from initial assessment to targeted development or demonstration.
+
+Organizations may start through the [Discovery One assessment portal](https://start.discovery-one.space/en). Any engagement, work package or outcome is subject to a separate agreed scope, feasibility assessment and applicable requirements. Discovery One participation does not imply qualification, funding or acceptance by any space agency or station operator.
 
 ## 9. Collaboration and funding
 Evaluate suitable ESA technology transfer and business incubation opportunities, national and regional innovation programs, EU research and innovation calls, university collaborations and industrial co-development. Verify eligibility, current calls and terms before pursuing funding. No grant, endorsement or partnership is claimed.
@@ -54,8 +79,20 @@ TT-09 publish approved case studies and monitor transfer outcomes.
 
 ## 12. References and status
 DOC-01 Project Overview; DOC-02 Heritage; DOC-04 MOCC; DOC-14 ISRU; DOC-15 Analog Facilities; DOC-17 Collaborations; DOC-18 Licensing and IP; DOC-19 Roadmap; DOC-24 Open Science.
-[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+[Earth–Orbit–Moon–Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
 [Community hub](community/README.md).
 https://marsplanet.org/
 https://robotsforspace.space/
 This is a proposed public framework, not a claim of technology readiness, commercial commitments or confirmed partnerships.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P14** — Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy. A. Del Mastro, F. Monaco, GLEX 2021.
+- **P13** — Digital Health Earth: Towards Global Healthcare Management. A. Del Mastro, F. Monaco, E. Eremchenko, A. Nelson, Geocontext Vol. 8, 2020.
+- **P19** — Digital Health Earth for Covid-19: Simulating Pandemic Emergency Plan by Open Data From Space Applications. F. Monaco, A. Del Mastro, E. Eremchenko, A. Binti Nelson, IAC 2022, Paris.
+- **P20** — "Space 2030" Agenda: Space Economy's Challenges and SDGs' Opportunities. A. Del Mastro, F. Monaco, G. Bordacchini, V. Tewari, IAC 2022, Paris.
+- **P22** — Terrestrial Education: A Conceptual Shift Beyond Sustainability. A. Del Mastro, Zenodo, 2025.
+- **P24** — Terrestrial Education and Marine Structural Design: A Post-Sustainability Framework for Ocean Engineering Innovation. Del Mastro, Garofalo, Veragouth, Sustainable Marine Structures, Vol. 7, Issue 03, Sept. 2025.
+- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.

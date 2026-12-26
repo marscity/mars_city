@@ -1,8 +1,27 @@
 # MARS CITY — Space Biology and Agriculture
-DOC-10 | Revision 1.0 draft | Public
+DOC-10 | Revision 2.0 draft | Public
 
 ## 1. Scope
 Develop destination-independent biological and agricultural research for terrestrial analogs, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. Mars City Academy teaching activities are a prospective knowledge base; detailed materials and reuse permissions require review. Historical biological software and experimental records remain to be inventoried.
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Space biology and agriculture across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-10-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Controlled growth; ground controls |
+| Orbit | Microgravity biology; contained payloads |
+| Moon | Partial-gravity growth; resource budgets |
+| Mars | Long-duration agriculture; closed loops |
+
+**Orbital application and validation:** An orbital biology payload requires suitable containment, sample logistics, environmental logging, controls and approved procedures. Compare matched ground and orbital samples; treat partial-gravity and surface agriculture as distinct experimental questions.
+
+**Shared research output:** Protocol · environmental logging · growth metrics.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Space biology
 Investigate plant physiology, gravitational biology, radiation responses, gene expression, microbiology, microbial ecology, extremophiles and biological adaptation. Distinguish microgravity from lunar and Martian partial gravity. Ground analogs reproduce selected stressors only. Coordinate radiobiology with DOC-09 and human biotechnology with DOC-06.
@@ -16,7 +35,7 @@ Use configurable gravity, atmosphere, radiation, thermal and resource profiles. 
 ## 5. Microbiology and bioregenerative systems
 Investigate algae, cyanobacteria, microbial nutrient recycling, photobioreactors and biological waste processing. Evaluate carbon, oxygen, water and nutrient balances with DOC-11 ECLSS. Include contamination control, biosafety, food safety and planetary protection. Do not assume complete closure or reliable crew life support from unvalidated biological models.
 
-## 6. analogs.design integration
+## 6. Digital engineering integration
 Define greenhouse geometry, crop zones, growth schedules, environmental setpoints, lighting, resource inputs and outputs. Evaluate crop growth models, photosynthesis, evapotranspiration, energy and mass balances. Distinguish illustrative budgets from calibrated predictions. Exchange versioned data with ECLSS and habitat digital twins. Report assumptions, uncertainty and model validity.
 
 ## 7. MOCC integration
@@ -35,7 +54,7 @@ Investigate terrestrial controlled-environment agriculture, remote food producti
 BIO-01 inventory historical biological work and teaching references.
 BIO-02 define crop and greenhouse data schemas.
 BIO-03 build preliminary resource-budget demonstrator.
-BIO-04 integrate greenhouse geometry with analogs.design.
+BIO-04 integrate greenhouse geometry with digital engineering tools.
 BIO-05 evaluate crop growth and environmental models.
 BIO-06 integrate simulated MOCC telemetry and experiment schedules.
 BIO-07 investigate bioregenerative mass balances with ECLSS.
@@ -43,7 +62,13 @@ BIO-08 validate controlled growth chamber experiments.
 BIO-09 publish approved protocols and benchmarks and pursue lunar collaborations.
 
 ## 12. Related documents and status
-DOC-05 Habitat Engineering; DOC-06 Space Medicine and Biotechnology; DOC-09 Radiation Protection; DOC-11 ECLSS; DOC-13 analogs.design; DOC-14 ISRU; DOC-24 Open Science.
-[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+DOC-05 Habitat Engineering; DOC-06 Space Medicine and Biotechnology; DOC-09 Radiation Protection; DOC-11 ECLSS; DOC-14 ISRU; DOC-24 Open Science.
+[Earth–Orbit–Moon–Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
 [Community hub](community/README.md).
 Preserve historical attribution and licensing. This is a proposed research baseline, not a validated agricultural or life-support system.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.

@@ -1,13 +1,32 @@
 # MARS CITY — Environmental Control and Life Support Systems (ECLSS)
-DOC-11 | Revision 1.0 draft | Public
+DOC-11 | Revision 2.0 draft | Public
 
 ## 1. Scope
 Develop destination-independent habitat life-support engineering for terrestrial analogs, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. Historical ECLSS-specific software and experimental records require inventory. This document defines a proposed research baseline, not a qualified life-support system.
 
+## Earth–Orbit–Moon–Mars application profiles
+
+![Life support and environmental control across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-11-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Closed-loop test rigs; analog budgets |
+| Orbit | Air/water loops; station interfaces |
+| Moon | Surface habitat; dust exclusion |
+| Mars | Long-duration recycling; limited resupply |
+
+**Orbital application and validation:** For orbital stations identify external interfaces, air and water budgets, heat rejection, consumables and resupply. Test resource accounting and failure transitions in software first; make no intervention in operational station systems without provider approval.
+
+**Shared research output:** Mass/energy balances · sensors · fault response.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
+
 ## 2. Functional architecture
 Atmosphere composition, oxygen supply and generation, carbon dioxide removal, trace contaminant control, ventilation, pressure and leakage management, humidity and thermal control, water storage and recovery, sanitation, waste management, food supply, fire detection, emergency reserves and environmental monitoring. Energy, agriculture and ISRU are interfacing subsystems.
 
-## 3. Earth, Moon and Mars
+## 3. Earth, Orbit, Moon and Mars
 Configure gravity, external pressure, atmospheric composition, thermal boundaries, dust, radiation, resource availability, logistics and communications. Terrestrial analogs validate selected functions only. Lunar and Martian resource extraction and processing must not be assumed available without evidence. Lunar collaborations may proceed independently of Mars settlement milestones.
 
 ## 4. Physicochemical systems
@@ -19,7 +38,7 @@ Coordinate with DOC-10 for crop production, photobioreactors, microbial processi
 ## 6. Resource and dynamic models
 For each resource inventory use dM/dt = inputs + generation - consumption - losses - outputs, with consistent system boundaries and units. Avoid double counting internal transfers. Model crew schedules, equipment duty cycles, recovery efficiencies, storage capacity, leakage, startup, degradation and resupply. Track energy and heat separately. Distinguish steady-state budgets from transient simulation and uncertainty.
 
-## 7. analogs.design integration
+## 7. Digital engineering integration
 Define habitat volumes, compartments, crew occupancy, equipment, resource tanks, distribution networks, thermal boundaries and greenhouse interfaces. Provide configurable mission scenarios, mass and energy budgets, time-series plots and sensitivity analysis. Evaluate SIMOC and other candidate modeling approaches for interoperability, licenses and validation. No integration is claimed.
 
 ## 8. MOCC integration
@@ -36,14 +55,22 @@ ECL-01 inventory historical software and reference systems.
 ECL-02 define resource, equipment and telemetry schemas.
 ECL-03 build crew consumables and water balance demonstrator.
 ECL-04 develop atmosphere, pressure and thermal models.
-ECL-05 integrate habitat geometry and equipment in analogs.design.
+ECL-05 integrate habitat geometry and equipment in digital engineering tools.
 ECL-06 couple agriculture, energy and ISRU models.
 ECL-07 integrate simulated MOCC monitoring and fault scenarios.
 ECL-08 evaluate SIMOC interoperability and controlled testbeds.
 ECL-09 validate models and publish approved benchmarks.
 
 ## 12. Related documents and status
-DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-09 Radiation Protection; DOC-10 Space Biology; DOC-13 analogs.design; DOC-14 ISRU; DOC-21 Space Architecture; DOC-24 Open Science.
-[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-09 Radiation Protection; DOC-10 Space Biology; DOC-14 ISRU; DOC-21 Space Architecture; DOC-24 Open Science.
+[Earth–Orbit–Moon–Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
 [Community hub](community/README.md).
 Preserve historical attribution and licensing. Engineering models require verification and independent validation before any safety-critical use.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.
+- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
+- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.

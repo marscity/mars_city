@@ -1,5 +1,5 @@
 # MARS CITY — Space Architecture and Habitat Design
-DOC-21 | Revision 1.0 draft | Public
+DOC-21 | Revision 2.0 draft | Public
 
 ## 1. Purpose and scientific heritage
 Expand the multidisciplinary program initiated in 2010 toward integrated habitat architecture and engineering for terrestrial analogs, near-term lunar exploration and long-term Mars settlement. Relevant supplied research includes Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System (IAASS 2017), Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars (ASME 2020), The Kupol Mine (IAC 2017), and Terrestrial Education and Marine Structural Design (2025). These are thematic references; full-text findings and bibliographic details require verification. Preserve historical Italian Mars Society attribution and distinguish new industrial development.
@@ -7,6 +7,25 @@ Expand the multidisciplinary program initiated in 2010 toward integrated habitat
 ![Integrated habitat engineering](assets/diagrams/DOC-21-integrated-habitat-engineering.svg)
 
 *Figure 1 — Original multidisciplinary design framework.*
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Habitat architecture across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-21-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Modular and underground demonstrators |
+| Orbit | Pressurized modules; microgravity interiors |
+| Moon | Regolith shielding; surface layout |
+| Mars | Dust, resource loops; expandable habitats |
+
+**Orbital application and validation:** Orbital architecture trades microgravity orientation, circulation, restraint, equipment mounting, noise and emergency access against pressure and structural requirements. Ground layouts and virtual evaluations are precursors, not substitutes for platform-specific certification.
+
+**Shared research output:** Requirements · geometry · engineering trades · validation.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Habitat typologies
 Surface lunar and Martian habitats; underground and lava-tube concepts; modular rigid, inflatable and hybrid structures; multi-storey and mobile habitats; underwater and neutral-buoyancy analogs; polar, desert and remote facilities; pressurized greenhouses; industrial and ISRU infrastructure. Terrestrial analogs reproduce selected stressors, not all extraterrestrial conditions.
@@ -55,3 +74,12 @@ ARC-01 heritage and requirements inventory; ARC-02 habitat typology and asset st
 
 ## 12. References and status
 [Research Heritage](RESEARCH-HERITAGE.md); DOC-05 Habitat Engineering; DOC-06 Medicine; DOC-08 XR; DOC-09 Radiation; DOC-10 Agriculture; DOC-11 ECLSS; DOC-14 ISRU; DOC-15 Analog Facilities; DOC-19 Roadmap; DOC-20 Telecommunications; DOC-22 EVA. Public research framework, not a certified habitat design. No partner participation is implied.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
+- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.
+- **P12** — A Multi-User Virtual Reality Experience for Space Missions. Journal of Space Safety Engineering, 2019.
+- **P04** — The Kupol Mine: A Possible Analogue of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al., IAC 2017.

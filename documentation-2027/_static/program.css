@@ -1,0 +1,8 @@
+:root { --program-navy:#18334d; --program-teal:#426f69; }
+.wy-side-nav-search { background:var(--program-navy); }
+.wy-nav-top { background:var(--program-navy); }
+.rst-content h1, .rst-content h2 { color:var(--program-navy); }
+.rst-content h2 { border-bottom:1px solid #dce5eb; padding-bottom:.25rem; }
+.rst-content img { max-width:100%; height:auto; }
+.rst-content table.docutils td { white-space: normal; }
+.wy-nav-content { max-width:1100px; }

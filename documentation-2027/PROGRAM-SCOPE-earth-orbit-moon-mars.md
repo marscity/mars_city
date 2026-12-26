@@ -1,7 +1,18 @@
 # MARS CITY — From Earth to Orbit, the Moon and Mars
 
-The program initiated in 2010 expands across terrestrial analogs and industrial applications, orbital stations and microgravity research, lunar infrastructure and Martian habitats. These are complementary environments, not mandatory sequential stages.
+Public program scope | Revision 2.0 draft
 
-Orbital research includes commercial stations, payload integration, microgravity biology and biomanufacturing, crew health, radiation, ECLSS, station architecture, robotics, docking and logistics interfaces, mission operations and digital twins. Satellite communications, constellations and ground segments are included in DOC-20.
+![Four application environments](assets/diagrams/DOC-01-four-environments.svg)
 
-Proposed DOC-25: Orbital Space Stations and Microgravity Technologies. Update DOC-01, 03–12, 16–22 and 24 where applicable during the general revision; keep proprietary DOC-13 restricted. NASA commercial station programs are external references, not confirmed partners: https://www.nasa.gov/humans-in-space/commercial-space/commercial-space-stations/ . No flight qualification or funded commitments are implied.
+The program traces its origins to 2010 according to program leadership, with software development documented from 2013. Four complementary environments are addressed in parallel, not as compulsory sequential stages.
+
+| Environment | Scope |
+| --- | --- |
+| Earth | Analog missions, field and laboratory testbeds, research methods, technology transfer and industrial applications |
+| Orbit | Orbital stations, satellite and relay systems, microgravity research, crew health, payload engineering, biotechnology and station services |
+| Moon | Independent lunar scientific and industrial collaboration, habitats, surface operations, communications, ISRU and human factors |
+| Mars | Long-duration exploration and future settlement research, with a long-term vision at [mars-city.org](https://mars-city.org/) |
+
+Use explicit environmental profiles for gravity, atmosphere or vacuum, radiation, thermal conditions, local resources, logistics and communication constraints. Ground analogs reproduce selected conditions only. Verification, qualification, ethical and regulatory requirements must be assessed separately for each proposed application.
+
+See [DOC-01](DOC-01-project-overview.md), [DOC-20](DOC-20-space-telecommunications-connectivity.md), [DOC-25](DOC-25-orbital-space-stations-microgravity-technologies.md), [the public index](README.md) and [Research Heritage](RESEARCH-HERITAGE.md). No future flight access, partnerships or technology readiness are implied.

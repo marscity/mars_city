@@ -1,12 +1,31 @@
 # MARS CITY — Space Suits and EVA Systems Development
-DOC-22 | Revision 1.0 draft | Public
+DOC-22 | Revision 2.0 draft | Public
 
 ## 1. Scope and heritage
-Expand the multidisciplinary research program initiated in 2010 through analog suit development, wearable systems and future EVA research for Earth, Moon and Mars. BG-Suit provides an analog technology heritage, not evidence of a flight-qualified pressure suit. The supplied research register records AMADEE participation in 2015 and 2018, SMOPS organization in 2022, Wearable Prototype for Space and Industrial Applications (Sintec Summer School, June 2022), and BG-Suit zero-G flight testing with University of Houston and Aurelia in 2024. Verify original test records, roles, configurations and results; do not assume BG-Suit was used in every mission. Preserve contributor attribution and applicable rights.
+Expand the multidisciplinary research program initiated in 2010 through analog suit development, wearable systems and future EVA research for Earth, Orbit, Moon and Mars. BG-Suit provides an analog technology heritage, not evidence of a flight-qualified pressure suit. The supplied research register records AMADEE participation in 2015 and 2018, SMOPS organization in 2022, Wearable Prototype for Space and Industrial Applications (Sintec Summer School, June 2022), and BG-Suit zero-G flight testing with University of Houston and Aurelia in 2024. Verify original test records, roles, configurations and results; do not assume BG-Suit was used in every mission. Preserve contributor attribution and applicable rights.
 
 ![Integrated EVA systems](assets/diagrams/DOC-22-integrated-eva-systems.svg)
 
 *Figure 1 — Original conceptual research framework.*
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Suits and EVA systems across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-22-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Analog garments; wearable test rigs |
+| Orbit | EVA interfaces; restraint and mobility studies |
+| Moon | Dust, reduced gravity; surface EVA |
+| Mars | Dust and thermal cycles; remote care |
+
+**Orbital application and validation:** For orbital EVA research, evaluate interface concepts, restraint and mobility, telemetry, human factors and training in approved test conditions; distinguish external vacuum services and station operator procedures from surface EVA. No analog garment is presented as a pressure suit.
+
+**Shared research output:** Mobility · ergonomics · telemetry · controlled tests.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Research domains
 Analog suits; mobility and ergonomics; textiles and protective materials; wearable biomedical sensors; thermal management; helmet vision and displays; communications and localization; human-robot cooperation; dust mitigation; future pressure garment and portable life-support research. Distinguish analog equipment, industrial wearables and flight-system research.
@@ -55,3 +74,18 @@ EVA-01 consolidate BG-Suit evidence and requirements; EVA-02 define wearable and
 
 ## 12. References and status
 [Research Heritage](RESEARCH-HERITAGE.md); DOC-04 MOCC; DOC-06 Medicine; DOC-07 Robotics; DOC-08 XR; DOC-09 Radiation; DOC-15 Analog Facilities; DOC-19 Roadmap; DOC-20 Telecommunications; DOC-21 Architecture. Public research framework. No flight qualification, medical certification, confirmed new partnerships or proprietary design disclosure is implied.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P06** — Moon Gait: Investigating Walk Patterns in Reduced Gravity. Schlacht, Rittweger, Mukadam et al., IAC 2017.
+- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
+- **P02** — Human Factors for Mars. I. L. Schlacht, A. Del Mastro, AHFE 2016.
+- **P08** — Stress and Human Factors From Antarctica to Mars. Alcibiade, Del Mastro, Schlacht, Monaco et al., AHFE 2018.
+
+## Historical technical evidence
+
+![Historical software interface to a third-party analog suit; not ownership of suit hardware](assets/heritage/Sequence_data_update.png)
+
+*Historical software interface to a third-party analog suit; not ownership of suit hardware. Source: Mario Tambos (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/servers/aouda/AoudaOBDHJava/doc/sad.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/servers/aouda/AoudaOBDHJava/doc/images/Sequence_data_update.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*

@@ -1,9 +1,28 @@
 # MARS CITY — Mission Operations Control Center (MOCC)
 
-**DOC-04 | Revision 1.0 draft | Public | References: DOC-01, DOC-02, DOC-03**
+**DOC-04 | Revision 2.0 draft | Public | References: DOC-01, DOC-02, DOC-03**
 
 ## 1. Purpose and scope
 The MOCC is the proposed operational coordination framework for MARS CITY, connecting human and robotic missions, physical analog facilities, engineering simulations and scientific experiments. It builds on the historical software and design heritage documented from 2013. The program traces its origins to 2010 according to project leadership.
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Mission operations across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-04-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Exercise planning; live field telemetry |
+| Orbit | Payload schedules; station coordination |
+| Moon | Surface EVA; rover coordination |
+| Mars | Asynchronous planning; local authority |
+
+**Orbital application and validation:** For orbital missions, coordinate payload task windows, crew time, consumables, planned and unplanned events with the station operator. Ground systems should support time correlation, command approval and accountability without implying access to station controls.
+
+**Shared research output:** Plan → monitor → assess → authorize.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Historical foundation
 The High Level Design (Mario Tambos, 16 June 2015) and Implementation Documentation (Mario Tambos, 22 June 2015) define a modular architecture emphasizing extensibility, separation of concerns and fault tolerance. They describe design requirements, not proof that every component was implemented or validated.
@@ -44,7 +63,7 @@ Physical and simulated assets connect through adapters to telemetry and command 
 - Life support: atmospheric, thermal, water and energy monitoring.
 - Virtual reality and digital twins: operational visualization and replay.
 
-## 7. analogs.design integration
+## 7. Digital engineering integration
 Use versioned asset identifiers and model interfaces to associate engineering models with operational telemetry. Exchange scenario definitions, simulated observations, resource budgets and mission events. Preserve the distinction between predicted and measured data. Proposed workflow: design habitat, configure scenario, plan mission, simulate, review results, validate in controlled experiments and update models.
 
 ## 8. AI and autonomy
@@ -62,14 +81,33 @@ MOCC-02: define telemetry, resource and command contracts.
 MOCC-03: implement a simulation-only telemetry demonstrator.
 MOCC-04: evaluate Open MCT visualization integration.
 MOCC-05: implement planning and execution demonstrators.
-MOCC-06: integrate analogs.design scenarios and digital twins.
+MOCC-06: integrate engineering simulation scenarios and digital twins.
 MOCC-07: validate supervised robotics, suit and habitat adapters.
 MOCC-08: evaluate underground communications and ISRU experimental workflows subject to site authorization.
 MOCC-09: validate safety, cybersecurity and reproducibility.
 
 ## 12. Historical references
-- [High Level Design Documentation](../MOCC/docs/MOCC_design.rst), Mario Tambos, 2015-06-16.
-- [Implementation Documentation](../MOCC/docs/MOCC_implementation.rst), Mario Tambos, 2015-06-22.
-- [Historical architecture diagrams](../MOCC/docs/images/).
+- [High Level Design Documentation](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_design.rst), Mario Tambos, 2015-06-16.
+- [Implementation Documentation](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_implementation.rst), Mario Tambos, 2015-06-22.
+- [Historical architecture diagrams](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/images/).
 
 Original documents, copyright, licensing and contributor attribution shall be preserved. New proprietary implementations shall be managed separately. This document is a public proposed design baseline, not a certification or deployment record.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
+- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
+- **P18** — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris.
+- **P09** — Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices. Monaco, Del Mastro, IAC 2019.
+
+## Historical technical evidence
+
+![Historical MOCC architecture](assets/heritage/MOCC_Subsystems.png)
+
+*Historical MOCC architecture. Source: Mario Tambos (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_design.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/images/MOCC_Subsystems.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*
+
+![Historical telemetry subsystem](assets/heritage/MOCC_Telemetry.png)
+
+*Historical telemetry subsystem. Source: Mario Tambos (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_design.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/images/MOCC_Telemetry.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*

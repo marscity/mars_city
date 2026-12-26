@@ -1,13 +1,32 @@
 # MARS CITY — ISRU, Space Mining and Industrial Technologies
-DOC-14 | Revision 1.0 draft | Public
+DOC-14 | Revision 2.0 draft | Public
 
 ## 1. Scope and heritage
 Develop destination-independent research and industrial technologies for terrestrial validation, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. In-situ resource utilization (ISRU) is a distinct research domain connecting geology, robotics, engineering, energy, manufacturing and habitat sustainability. Historical mining-related software and research records require inventory. No operational extraterrestrial mining capability is claimed.
 
+## Earth–Orbit–Moon–Mars application profiles
+
+![ISRU and industrial systems across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-14-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Geology; mining and process testbeds |
+| Orbit | Recycling; in-space manufacturing |
+| Moon | Regolith handling; resource extraction |
+| Mars | Atmospheric and mineral resources |
+
+**Orbital application and validation:** Orbital industrial research emphasizes enclosed processing, recycling, material handling and manufacturing under microgravity, rather than mining a local surface. Separate payload material, waste, contamination and energy constraints from lunar or Martian extraction chains.
+
+**Shared research output:** Characterize · process · measure · validate.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
+
 ## 2. Planetary geology and prospecting
 Investigate remote sensing, geological mapping, mineralogy, sampling, resource characterization and uncertainty. Distinguish inferred resources from verified recoverable reserves. Evaluate water ice, oxygen-bearing minerals, metals and rare earth elements without assuming economically recoverable deposits.
 
-## 3. Earth Moon Mars environments
+## 3. Earth–Orbit–Moon–Mars environments
 Configure gravity, atmosphere or vacuum, dust, radiation, thermal conditions, terrain, resource composition and logistics. Lunar polar volatiles and oxygen-bearing regolith are candidate research targets. Martian ice, hydrated minerals, regolith and atmospheric CO2 offer different potential pathways. Terrestrial analogs reproduce selected constraints only. Lunar collaboration is independent of Mars settlement milestones.
 
 ## 4. Excavation and autonomous mining
@@ -23,7 +42,7 @@ Evaluate regolith-based construction, sintering, additive manufacturing, modular
 Develop mass and energy balances, equipment duty cycles, storage, power availability, heat rejection, process scheduling and reliability models. Evaluate solar and other mission-appropriate energy sources. Compare system mass, resource yield, logistics savings and uncertainty against imported-resource alternatives.
 
 ## 8. Digital simulation and MOCC
-Define interoperable equipment, material-flow, terrain and telemetry schemas. Evaluate digital twins for excavation, transport, processing, storage and maintenance. Connect simulated operations to MOCC planning, monitoring and authorized commands. Separate simulated and physical execution. Potential engineering-platform integration is subject to separate internal development and disclosure approval; proprietary analogs.design architecture and roadmap are excluded from this public document.
+Define interoperable equipment, material-flow, terrain and telemetry schemas. Evaluate digital twins for excavation, transport, processing, storage and maintenance. Connect simulated operations to MOCC planning, monitoring and authorized commands. Separate simulated and physical execution. Future engineering interfaces are subject to requirements and disclosure review.
 
 ## 9. Terrestrial underground experimental facilities
 Evaluate potential test activities at Casnigo and Villa di Serio, subject to ownership or municipal agreements, applicable regulations, site safety assessment and required permissions. Candidate activities include GNSS-denied navigation, mapping, underground communications, environmental monitoring and supervised robot cooperation. No operational facility status or authorization is claimed. Coordinate with robotsforspace.space and DOC-15.
@@ -44,7 +63,15 @@ ISR-09 publish approved benchmarks and pursue independent lunar and Martian coll
 
 ## 12. References and status
 DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-07 Robotics; DOC-09 Radiation Protection; DOC-11 ECLSS; DOC-15 Terrestrial Analog Facilities; DOC-16 Technology Transfer; DOC-20 Telecommunications; DOC-21 Space Architecture; DOC-24 Open Science.
-[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+[Earth–Orbit–Moon–Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
 [Community hub](community/README.md).
 https://robotsforspace.space/
 Preserve historical attribution and licensing. This is a proposed research baseline, not a validated industrial system or a claim of resource reserves.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P04** — The Kupol Mine: A Possible Analogue of a Mars or Moon Outpost on Earth. A. Del Mastro, I. L. Schlacht, F. Monaco et al., IAC 2017.
+- **P14** — Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy. A. Del Mastro, F. Monaco, GLEX 2021.
+- **P24** — Terrestrial Education and Marine Structural Design: A Post-Sustainability Framework for Ocean Engineering Innovation. Del Mastro, Garofalo, Veragouth, Sustainable Marine Structures, Vol. 7, Issue 03, Sept. 2025.

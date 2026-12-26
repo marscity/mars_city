@@ -1,14 +1,33 @@
 # MARS CITY — Virtual Reality, Extended Reality and Human Interfaces
-DOC-08 | Revision 1.0 draft | Public
+DOC-08 | Revision 2.0 draft | Public
 
 ## 1. Scope and heritage
 Develop immersive research, engineering, training and operational interfaces for MARS CITY. The program traces its origins to 2010 according to project leadership; software development is documented from 2013. The historical Health Monitor architecture (Mario Tambos, 2014) explicitly envisages biomedical visualization inside virtual environments. The Mars Virtual Systems application portfolio is an additional heritage area to inventory and verify, including legacy Oculus applications.
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![XR and human interfaces across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-08-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Training; virtual analog missions |
+| Orbit | Station procedures; payload rehearsal |
+| Moon | Lunar EVA and interior mockups |
+| Mars | Delayed support; habitat walkthroughs |
+
+**Orbital application and validation:** Evaluate training representations against provider-approved station procedures and ergonomic constraints, including orientation cues and restraint use. Compare task time and error rates under documented conditions rather than assuming immersive realism establishes operational validity.
+
+**Shared research output:** Human task model · interactive rehearsal · evaluation.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Research domains
 Virtual reality, augmented reality, mixed reality, human-machine interfaces, scientific visualization, collaborative simulation, astronaut training, robotic teleoperation, space medicine, industrial and mining simulation, education and digital twins.
 
 ## 3. Habitat engineering
-Integrate analogs.design exterior and interior models, floor plans, terrain and immersive walkthroughs. Evaluate compatible 3D asset import, physically based materials, lighting, scale, collision handling and accessible navigation. Support surface, underground, underwater, inflatable and modular habitats. Separate visual realism from validated engineering accuracy.
+Integrate digital engineering models of exteriors and interiors, floor plans, terrain and immersive walkthroughs. Evaluate compatible 3D asset import, physically based materials, lighting, scale, collision handling and accessible navigation. Support surface, underground, underwater, inflatable and modular habitats. Separate visual realism from validated engineering accuracy.
 
 ## 4. Mission operations
 Integrate authorized MOCC telemetry, mission timelines, alarms and equipment status with spatial interfaces. Distinguish live, replayed and simulated data. Physical commands require authorization, independent safeguards and clear operator feedback. Immersive interfaces must not replace local emergency controls.
@@ -43,10 +62,27 @@ XR-08 evaluate multi-user analog mission collaboration.
 XR-09 validate performance, human factors and interoperability.
 
 ## 12. References and attribution
-- [Historical Health Monitor architecture](../servers/health_monitor/doc/sad.rst), Mario Tambos, 2014.
+- [Historical Health Monitor architecture](https://github.com/mars-planet/mars_city/blob/master/servers/health_monitor/doc/sad.rst), Mario Tambos, 2014.
 - [DOC-04 MOCC](DOC-04-mission-operations-control-center.md).
 - [DOC-05 Habitat Engineering](DOC-05-habitat-engineering-monitoring-digital-twins.md).
 - [DOC-07 Robotics](DOC-07-robotics-autonomous-unmanned-systems.md).
 - [Community hub](community/README.md).
 
 Preserve historical copyright, licenses and contributor attribution. Keep proprietary implementations separate. This is a proposed research baseline, not a deployment record.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P12** — A Multi-User Virtual Reality Experience for Space Missions. Journal of Space Safety Engineering, 2019.
+- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.
+- **P07** — Virtual Reality for Multi-User Experience in Space Missions. Del Mastro, Schlacht, Alcibiade, Monaco et al., IAC 2018.
+- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
+- **P03** — Motigravity: A New VR System to Increase Performance and Safety in Space Operations Simulation. A. Del Mastro, I. L. Schlacht, Y. Benyoucef, G. Groemer, S. Nazir.
+- **P01** — Virtual Reality for Safety, Entertainment or Education: The Mars Mission Test. I. L. Schlacht, S. Nazir, A. Del Mastro, AHFE 2016.
+
+## Historical technical evidence
+
+![Historical full-body tracking system design](assets/heritage/SkeletalTrackerArchitecture.png)
+
+*Historical full-body tracking system design. Source: Vito Gentile (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/servers/body_tracker/doc/sad.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/servers/body_tracker/doc/images/SkeletalTrackerArchitecture.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*

@@ -1,5 +1,5 @@
 # MARS CITY — Space Telecommunications and Connectivity
-DOC-20 | Revision 1.0 draft | Public
+DOC-20 | Revision 2.0 draft | Public
 
 ## 1. Scope and scientific heritage
 Expand the research program initiated in 2010 with communication methodologies for terrestrial analogs, near-term lunar exploration and long-term Mars missions. The supplied research register includes Monaco and Del Mastro, Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices, IAC 2019. This establishes thematic continuity; full-text findings and historical implementation require verification. Preserve historical Italian Mars Society attribution and distinguish new industrial development.
@@ -7,11 +7,30 @@ Expand the research program initiated in 2010 with communication methodologies f
 ![Communication architecture](assets/diagrams/DOC-20-connectivity-architecture.svg)
 *Figure 1 — Original conceptual architecture, not a deployed network.*
 
+## Earth–Orbit–Moon–Mars application profiles
+
+![Connectivity and satellite systems across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-20-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Terrestrial, underground and remote links |
+| Orbit | Satellites; station links; ground segments |
+| Moon | Surface relays; contact planning |
+| Mars | Disruption-tolerant links; local networks |
+
+**Orbital application and validation:** Model orbital connectivity using visibility and contact windows, handovers, link budget, antenna constraints and ground-segment availability. Include satellite relay and station interfaces; test disruption-tolerant delivery with repeatable contact traces.
+
+**Shared research output:** Contact plan · routing · telemetry · security.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
+
 ## 2. Research domains
 Deep-space links; DTN; lunar and Martian surface and relay networks; RF and optical communications; underground networks; robotics and UAV connectivity; EVA communications; habitat IoT; cybersecurity and resilience; communication simulation.
 
 ## 3. Destination profiles
-Model Earth, Moon and Mars separately: distance, propagation delay, visibility, terrain, atmosphere, link availability, power and infrastructure. Earth–Moon mean one-way light time is approximately 1.28 s; Earth–Mars varies approximately 3–22 minutes one way. These are propagation estimates, not end-to-end service guarantees. Use relay and contact planning where appropriate; lunar far-side direct Earth visibility is absent.
+Model Earth, Orbit, Moon and Mars separately: distance, propagation delay, visibility, terrain, atmosphere, link availability, power and infrastructure. Earth–Moon mean one-way light time is approximately 1.28 s; Earth–Mars varies approximately 3–22 minutes one way. These are propagation estimates, not end-to-end service guarantees. Use relay and contact planning where appropriate; lunar far-side direct Earth visibility is absent.
 
 ## 4. Delay and disruption tolerant networking
 Evaluate Bundle Protocol v7 (RFC 9171) and BPSec (RFC 9172), contact planning, persistent storage, expiration, priority policy, congestion and integrity. Store-carry-forward can tolerate intermittent contacts but does not guarantee delivery. Evaluate interoperability and security before adoption.
@@ -60,3 +79,16 @@ RFC 9171: https://www.rfc-editor.org/rfc/rfc9171
 RFC 9172: https://www.rfc-editor.org/rfc/rfc9172
 CCSDS: https://ccsds.org/
 Public research framework, not a qualified communication system, spectrum authorization or confirmed partnership.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P09** — Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices. Monaco, Del Mastro, IAC 2019.
+- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
+
+## Historical technical evidence
+
+![Historical operations–telemetry interface](assets/heritage/MOCC_Operations-Telemetry.png)
+
+*Historical operations–telemetry interface. Source: Mario Tambos (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_design.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/images/MOCC_Operations-Telemetry.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*

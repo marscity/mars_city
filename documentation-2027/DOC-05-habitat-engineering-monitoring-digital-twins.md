@@ -1,15 +1,34 @@
 # MARS CITY — Habitat Engineering, Monitoring and Digital Twins
 
-DOC-05 | Revision 1.0 draft | Public | References: DOC-01 to DOC-04
+DOC-05 | Revision 2.0 draft | Public | References: DOC-01 to DOC-04
 
 ## 1. Purpose
-Define the proposed integrated habitat engineering and monitoring architecture connecting physical analog facilities, simulation, analogs.design and mission operations. The program traces its origins to 2010 according to project leadership; software development is documented from 2013.
+Define the proposed integrated habitat engineering and monitoring architecture connecting physical analog facilities, simulation, digital engineering tools and mission operations. The program traces its origins to 2010 according to project leadership; software development is documented from 2013.
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Habitat digital twins across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-05-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Testbed instrumentation; digital models |
+| Orbit | Module and rack state; maintenance |
+| Moon | Habitat envelopes; surface logistics |
+| Mars | Resource budgets; remote maintenance |
+
+**Orbital application and validation:** For orbital modules, the digital state should capture rack interfaces, cabin/resource allocations, configuration history and equipment status. Correlate with permitted telemetry and test ground-to-orbit model consistency before any operational use.
+
+**Shared research output:** Asset registry · observations · validated model state.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Historical foundation
 The Software Architecture Document for the Habitat Monitoring and Alarming Interface (Ambar Mehrotra, 25 May 2015) specifies centralized monitoring, sensor data retrieval, alarm retrieval, adding Tango devices by address and detailed device views. It envisages a Python 2, Ubuntu, PyQt and PyTango implementation, using PANIC for alarm information, with a health monitoring sub-GUI for EVA biosensors. These are documented design requirements, not evidence of complete implementation.
 
 ## 3. Target architecture
-Physical and simulated assets connect via device adapters to telemetry services. A versioned asset registry associates devices with habitat modules and engineering models. A digital twin core maintains geometry, configuration, observations and model state. analogs.design supplies engineering and simulation interfaces; the MOCC supplies operational planning, supervision and authorized command workflows. Dashboards and immersive interfaces present data according to user roles.
+Physical and simulated assets connect via device adapters to telemetry services. A versioned asset registry associates devices with habitat modules and engineering models. A digital twin core maintains geometry, configuration, observations and model state. Digital engineering tools supply engineering and simulation interfaces; the MOCC supplies operational planning, supervision and authorized command workflows. Dashboards and immersive interfaces present data according to user roles.
 
 ## 4. Habitat typologies
 Surface lunar and Martian habitats, underground facilities, modular and inflatable structures, terrestrial analog stations, underwater habitats and pool-based training environments. Environmental assumptions shall be explicit; terrestrial analogs do not reproduce all extraterrestrial conditions.
@@ -23,7 +42,7 @@ Each asset shall have a stable identifier, parent habitat/module, geometry refer
 ## 7. Monitoring and alarms
 Preserve historical use cases: retrieve sensor history, retrieve alarms, register devices and inspect detailed data. Add live telemetry, historical replay, trend visualization, stale-data indicators, alarm severity, acknowledgement and audit history. Define alarm thresholds per validated experiment; avoid treating missing data as normal. Protect biomedical data through role-based access and data minimization.
 
-## 8. analogs.design integration
+## 8. Digital engineering integration
 Support parametric exterior and interior design, floor plans, terrain, walkthroughs and import of compatible 3D assets. Associate equipment and sensor points with geometry. Exchange versioned scenario definitions, engineering model outputs and resource budgets. Candidate simulation modules include radiation transport, thermal analysis, structural analysis, life support, agriculture and ISRU. Solver selection and validation remain future work.
 
 ## 9. MOCC integration
@@ -36,7 +55,7 @@ Use simulation-only scenarios first, then controlled sensor testbeds and authori
 HAB-01: inventory historical habitat monitoring code and dependencies.
 HAB-02: define habitat and asset data model.
 HAB-03: implement simulated habitat telemetry and alarm demonstrator.
-HAB-04: bind telemetry to 3D geometry in analogs.design.
+HAB-04: bind telemetry to 3D geometry in digital engineering tools.
 HAB-05: integrate MOCC dashboards and mission replay.
 HAB-06: integrate validated engineering models, including radiation protection.
 HAB-07: evaluate immersive walkthrough and equipment inspection.
@@ -44,8 +63,27 @@ HAB-08: validate physical sensor adapters in controlled experiments.
 HAB-09: evaluate integrated analog facility demonstrator.
 
 ## 12. References and attribution
-- [Historical Habitat Monitoring Architecture](../servers/habitat_monitor/doc/sad.rst), Ambar Mehrotra, 2015-05-25.
-- [Historical MOCC Design](../MOCC/docs/MOCC_design.rst), Mario Tambos, 2015-06-16.
+- [Historical Habitat Monitoring Architecture](https://github.com/mars-planet/mars_city/blob/master/servers/habitat_monitor/doc/sad.rst), Ambar Mehrotra, 2015-05-25.
+- [Historical MOCC Design](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_design.rst), Mario Tambos, 2015-06-16.
 - [DOC-04 MOCC](DOC-04-mission-operations-control-center.md).
 
 Preserve historical documents, copyright, licenses and contributor attribution. New proprietary implementations shall be managed separately. This document is a proposed design baseline.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P05** — Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System. A. Del Mastro, I. L. Schlacht, IAASS 2017.
+- **P10** — Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars. F. Bruno, A. Ceriani, Z. Zhan, G. Caruso, A. Del Mastro, ASME 2020.
+- **P12** — A Multi-User Virtual Reality Experience for Space Missions. Journal of Space Safety Engineering, 2019.
+- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
+
+## Historical technical evidence
+
+![Historical habitat monitoring concept](assets/heritage/habitat_monitoring.png)
+
+*Historical habitat monitoring concept. Source: Ambar Mehrotra (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/servers/habitat_monitor/doc/sad.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/servers/habitat_monitor/doc/images/habitat_monitoring.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*
+
+![Historical interface mockup, not current software](assets/heritage/Mockup1.png)
+
+*Historical interface mockup, not current software. Source: Ambar Mehrotra (2015), [original archived document](https://github.com/mars-planet/mars_city/blob/master/servers/habitat_monitor/doc/sad.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/servers/habitat_monitor/doc/images/Mockup1.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*

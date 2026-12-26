@@ -1,26 +1,45 @@
 # MARS CITY — Research and Development Roadmap
-DOC-19 | Revision 1.0 draft | Public
+DOC-19 | Revision 2.0 draft | Public
 
 ## 1. Purpose and heritage
-Integrate the research program originating in 2010, historical software records from 2013, and new Earth, Moon and Mars research. Preserve Italian Mars Society attribution and distinguish Mars Planet Technologies industrial development. See [Research Heritage](RESEARCH-HERITAGE.md). The supplied bibliography supports thematic continuity, not verified technology readiness or ownership.
+Integrate the research program originating in 2010, historical software records from 2013, and new Earth, Orbit, Moon and Mars research. Preserve Italian Mars Society attribution and distinguish Mars Planet Technologies industrial development. See [Research Heritage](RESEARCH-HERITAGE.md). The supplied bibliography supports thematic continuity, not verified technology readiness or ownership.
 
 ![Strategic roadmap](assets/diagrams/DOC-19-strategic-roadmap.svg)
 
 *Figure 1 — Original conceptual roadmap; indicative horizons.*
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![Integrated development roadmap across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-19-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Testbeds; simulation; industrial pilots |
+| Orbit | Payload feasibility; interface reviews |
+| Moon | Surface validation; independent projects |
+| Mars | Exploration studies; long-term capability |
+
+**Orbital application and validation:** Add an independent orbital workstream for ground controls, payload feasibility, interface compliance and operator-led reviews. Progress gates concern evidence and readiness, never an assumed station launch or flight allocation.
+
+**Shared research output:** Reviewed requirements · demonstrators · evidence gates.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Development categories
 HERITAGE INTEGRATION: consolidate historical code, documents, prototypes and research experience. MODERNIZATION: evaluate and migrate reusable components. NEW DEVELOPMENT: develop missing scientific and engineering capabilities. INTEGRATION AND VALIDATION: test interoperable systems against approved requirements.
 
 ## 3. Planning horizons
 The current phase expands the program initiated in 2010 by integrating new scientific domains, methodologies, experimental experience, partnerships and concrete research and industrial projects. Existing collaborations and proposed partnerships must be distinguished.
-2026–2027 program expansion and scientific integration; 2027–2028 technology development; 2028–2030 experimental validation; 2030–2032 industrial and lunar integration; 2032–2035 advanced exploration research. These are proposed overlapping horizons, not funded commitments or mission launch dates. Lunar projects may proceed independently of Mars milestones.
+2026–2027 program expansion and scientific integration; 2027–2028 technology development and orbital payload feasibility; 2028–2030 experimental validation; 2030–2032 industrial, orbital and lunar integration where feasible; 2032–2035 advanced exploration research. These are proposed overlapping horizons, not funded commitments or mission launch dates. Lunar projects may proceed independently of Mars milestones.
 
 ![Integrated schedule](assets/diagrams/DOC-19-integrated-schedule.svg)
 
 *Figure 2 — Original indicative schedule for public research domains.*
 
 ## 4. Work packages
-WP01 heritage, rights and documentation; WP02 interoperability, data and simulation; WP03 MOCC and digital twins; WP04 habitat architecture and XR; WP05 medicine, biotechnology and human factors; WP06 radiation; WP07 biology, agriculture and ECLSS; WP08 robotics, drones and ISRU; WP09 telecommunications; WP10 AI and autonomy; WP11 suits and EVA; WP12 analog validation; WP13 technology transfer; WP14 international collaboration and open science. Detailed proprietary product roadmaps are excluded.
+WP01 heritage, rights and documentation; WP02 interoperability, data and simulation; WP03 MOCC and digital twins; WP04 habitat architecture and XR; WP05 medicine, biotechnology and human factors; WP06 radiation; WP07 biology, agriculture and ECLSS; WP08 robotics, drones and ISRU; WP09 telecommunications; WP10 AI and autonomy; WP11 suits and EVA; WP12 analog validation; WP13 technology transfer; WP14 international collaboration and open science; WP15 orbital stations and microgravity technologies. Detailed proprietary product roadmaps are excluded.
 
 ## 5. Scientific continuity
 Use the supplied research register to identify relevant prior work: Martian Mission Control (2023), DTN (2019), analog mission risk analysis (2022), Kupol Mine (2017), hydroponic greenhouse VR (2020), human factors and wearable research, BG-Suit experiments, and Space Readiness Levels (2021). Verify full texts, attribution and evidence before claiming specific findings. Digital Health Earth is an independent terrestrial transfer case in DOC-16.
@@ -49,10 +68,20 @@ G1 verified inventory and rights; G2 reviewed requirements and interfaces; G3 re
 Record evidence, baseline configurations, uncertainty, limitations and reproducibility. Assess TRL per technology and intended environment only after evidence review. Separate measured, simulated and predicted outputs. No clinical, flight or safety qualification is implied. Local safety controls remain independent of research software.
 
 ## 10. Resources and governance
-Define work package owners, budgets, personnel, facilities, dependencies, risks and partner agreements before committing schedules. Review funding opportunities and eligibility. Use periodic technical reviews and maintain public versus restricted information boundaries. DOC-13 and DOC-23 remain private.
+Define work package owners, budgets, personnel, facilities, dependencies, risks and partner agreements before committing schedules. Review funding opportunities and eligibility. Use periodic technical reviews and maintain public versus restricted information boundaries. Restricted material remains private.
 
 ## 11. Progress indicators
 Track reviewed requirements, verified references, reproducible tests, interface conformance, approved protocols, documented experiments, reviewed contributions and agreed industrial milestones. Establish baselines and targets before reporting performance. No unverified completion percentages for technology maturity.
 
 ## 12. References and status
-DOC-01–DOC-18 and planned DOC-20–DOC-24; [Research Heritage](RESEARCH-HERITAGE.md); [Community hub](community/README.md); Earth Moon Mars program vision. The public roadmap is a proposed planning framework. No partner participation, budget, qualification or future mission is guaranteed.
+DOC-01–DOC-18 and DOC-20–DOC-25; [Research Heritage](RESEARCH-HERITAGE.md); [Community hub](community/README.md); Earth–Orbit–Moon–Mars program vision. The public roadmap is a proposed planning framework. No partner participation, budget, qualification or future mission is guaranteed.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P25** — Initiatives of Mars Planet Technologies in Italy. Del Mastro, Monaco, Garofalo, European Mars Conference, Paris, 28–29 November 2025.
+- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
+- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
+- **P18** — Managing an Intuitive Risk Assessment Tool for Future Space Missions: The Risk Cube Concept. A. Del Mastro, G. Garofalo, IAC 2022, Paris.
+- **P14** — Space Readiness Levels: A Parameter to Help Introduce Traditional Companies in the Space Economy. A. Del Mastro, F. Monaco, GLEX 2021.

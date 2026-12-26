@@ -1,14 +1,33 @@
 # MARS CITY — Artificial Intelligence and Autonomous Systems
-DOC-12 | Revision 1.0 draft | Public
+DOC-12 | Revision 2.0 draft | Public
 
 ## 1. Scope and heritage
 Develop destination-independent AI capabilities for terrestrial analog research, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. The historical MOCC design (Mario Tambos, 2015) proposed AI assistants for planning feasibility, resource assessment, anomaly detection and corrective actions. Historical implementation status requires verification. The proposed MARS CITY Intelligence Framework extends these concepts across scientific and engineering domains.
+
+## Earth–Orbit–Moon–Mars application profiles
+
+![AI and autonomy across Earth, Orbit, Moon and Mars](assets/diagrams/DOC-12-four-environments.svg)
+
+*Four complementary application profiles; conceptual illustration. Each profile requires separate requirements, constraints and validation.*
+
+| Environment | Research or collaboration focus |
+| --- | --- |
+| Earth | Offline replay; supervised field tests |
+| Orbit | Edge inference; payload monitoring |
+| Moon | Local planning; intermittent relays |
+| Mars | Delayed supervision; constrained autonomy |
+
+**Orbital application and validation:** Orbital AI should start with advisory or isolated payload inference; protect command authority and use approved runtime limits. Test domain shift, missing data, radiation-induced faults and degraded communications in representative simulation.
+
+**Shared research output:** Verified models · human authority · assurance.
+
+See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md) and [orbital research framework](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 2. Architecture
 Separate knowledge retrieval, scientific solvers, prediction, planning, optimization, agent orchestration, policy enforcement and execution. Use versioned interfaces, explicit units, provenance, uncertainty and audit trails. AI-generated claims are not substitutes for verified scientific calculations. Agents have bounded permissions and no unrestricted physical command access.
 
 ## 3. Engineering intelligence
-Integrate analogs.design with constrained generative design, parametric optimization, trade studies and solver adapters for structures, thermal control, radiation shielding, ECLSS, agriculture and ISRU. Evaluate competing objectives such as mass, energy, reliability, cost and habitability. Require engineering verification and independent validation of proposed designs.
+Integrate digital engineering tools with constrained generative design, parametric optimization, trade studies and solver adapters for structures, thermal control, radiation shielding, ECLSS, agriculture and ISRU. Evaluate competing objectives such as mass, energy, reliability, cost and habitability. Require engineering verification and independent validation of proposed designs.
 
 ## 4. Mission intelligence
 Support MOCC resource scheduling, constraint checking, mission planning, anomaly detection, predictive maintenance and corrective-action proposals. Compare deterministic planners and optimization methods with learned approaches. Maintain command authorization, operator review, local interlocks and safe fallback. Separate simulated and physical execution.
@@ -19,7 +38,7 @@ Evaluate specialized assistants for medicine, radiobiology, agriculture, biotech
 ## 6. Robotics and industrial autonomy
 Coordinate DOC-07 and DOC-14 for supervised rover, drone, underground robotics, manipulation and ISRU research. Evaluate perception, task allocation, navigation, fault recovery and communications constraints in simulation before controlled field trials. Use platform-specific safety requirements and authorized operational boundaries.
 
-## 7. Edge AI and Earth Moon Mars
+## 7. Edge AI and Earth–Orbit–Moon–Mars
 Evaluate local inference, offline knowledge stores, resource-aware computing, model compression, delayed synchronization and fault tolerance. Configure mission-specific latency, bandwidth, power, thermal and radiation constraints. Lunar applications can proceed independently of Mars milestones. Terrestrial analogs reproduce selected constraints only.
 
 ## 8. Knowledge and data architecture
@@ -36,16 +55,31 @@ AI-01 inventory historical AI and planning concepts and implementations.
 AI-02 define shared agent, tool and knowledge interfaces.
 AI-03 build read-only scientific knowledge assistant demonstrator.
 AI-04 integrate deterministic mission planning and simulated telemetry analysis.
-AI-05 evaluate engineering optimization with analogs.design solvers.
+AI-05 evaluate engineering optimization with engineering solvers.
 AI-06 develop simulated ECLSS, agriculture and radiation advisory agents.
 AI-07 evaluate supervised robotics and ISRU autonomy in simulation.
 AI-08 benchmark offline inference and communications disruption.
 AI-09 validate safety, cybersecurity, human factors and reproducibility.
 
 ## 12. References and status
-[Historical MOCC design](../MOCC/docs/MOCC_design.rst), Mario Tambos, 2015.
+[Historical MOCC design](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_design.rst), Mario Tambos, 2015.
 [DOC-04 MOCC](DOC-04-mission-operations-control-center.md).
-[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+[Earth–Orbit–Moon–Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
 [Community hub](community/README.md).
-Related: DOC-05 through DOC-11, DOC-13, DOC-14, DOC-20, DOC-24.
+Related: DOC-05 through DOC-11, DOC-14, DOC-20, DOC-24.
 Preserve historical attribution and licensing. This is a proposed research baseline, not a deployed or safety-qualified AI system.
+
+## Selected scientific heritage
+
+The following entries from the [supplied research register](RESEARCH-HERITAGE.md) are thematically relevant. Bibliographic metadata and full-text results are not independently validated by this revision; inclusion is not a claim of implementation, qualification or endorsement.
+
+- **P23** — Wearable Sensors and Artificial Intelligence for the Diagnosis of Parkinson's Disease. Y. Benyoucef, I. Melliti, J. Harmouch, B. Asadi, A. Del Mastro et al., Journal of Clinical Medicine.
+- **P26** — Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. Y. Benyoucef, J. Harmouch, B. Asadi, I. Melliti, A. Del Mastro et al., Life, Vol. 16, Issue 2.
+- **P21** — Martian Mission Control: A Novel Concept for Manned Interplanetary Mission. P. Mangili, A. Del Mastro, IAC 2023, Baku.
+- **P17** — A Method for Analog Space Missions Risk Analysis. A. Del Mastro, J. M. Salotti, G. Garofalo, Journal of Space Safety Engineering, Feb. 2022.
+
+## Historical technical evidence
+
+![Historical neural-network training design for solar storm forecasting](assets/heritage/NeuralTrainingDesign.png)
+
+*Historical neural-network training design for solar storm forecasting. Source: Simar Preet Singh (2013), [original archived document](https://github.com/mars-planet/mars_city/blob/master/servers/solarstorm/doc/swds.rst), [original figure](https://github.com/mars-planet/mars_city/blob/master/servers/solarstorm/doc/images/NeuralTrainingDesign.png). Reproduced unchanged from the historical public archive; original attribution and applicable rights retained. The figure documents the historical design, not present-day operational or flight readiness.*

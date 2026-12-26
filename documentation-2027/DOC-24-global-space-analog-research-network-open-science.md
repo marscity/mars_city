@@ -1,0 +1,44 @@
+# MARS CITY — Global Space Analog Research Network and Open Science
+DOC-24 | Revision 1.0 draft | Public
+
+## 1. Vision and heritage
+Expand the research program initiated in 2010 into a proposed international collaborative infrastructure linking terrestrial analogs, orbital research and future lunar and Martian applications. The supplied research register records analog mission participation, SMOPS organization, a 2019 GNF on Martian and Lunar Analogues, and publications on analog mission risk, Kupol Mine and Antarctic human factors. Verify original records and attribution. No external membership is assumed.
+
+![Global network](assets/diagrams/DOC-24-global-analog-network.svg)
+*Figure 1 — Proposed collaboration framework.*
+
+## 2. Facility scope
+Include desert, Arctic, Antarctic, underground, underwater, neutral buoyancy, remote, mobile, industrial, laboratory, virtual and hybrid analogs. Include orbital research operators as a distinct collaboration category, not terrestrial analog facilities. Reference examples include MDRS, FMARS, Concordia, ESA CAVES, NEEMO and ISS research; verify current operations and access independently.
+
+## 3. Network objectives
+Enable joint research proposals, shared protocols, comparative experiments, reproducible benchmarks, scientific exchange, technology demonstrations, training and industrial collaboration. Preserve independent facility governance and voluntary participation.
+
+## 4. Facility registry
+Proposed metadata: stable facility ID, operator, country, environment, capabilities, fidelity limitations, available instrumentation, access conditions, safety and ethics requirements, contact and consent to publication, dataset links and last verification date. Operators approve their entries; distinguish candidate, invited and confirmed participants.
+
+## 5. Research working groups
+Habitat engineering; human factors and medicine; biology and ECLSS; radiation; robotics and ISRU; telecommunications; EVA; XR and digital twins; MOCC and AI; orbital microgravity and manufacturing; safety and experimental methods. Working groups are proposals, not constituted bodies.
+
+## 6. Shared experimental methodology
+Define research question, requirements, baseline, protocol version, instruments, calibration, units, sampling, uncertainty, confounders, safety, ethics, analysis plan and acceptance criteria. Compare environments only where fidelity and measurement limitations permit. Encourage preregistration where appropriate.
+
+## 7. Open science and data governance
+Use FAIR principles, persistent identifiers, machine-readable metadata, versioning, provenance and documented licenses. FAIR does not require unrestricted access. Public release requires rights and privacy review. Keep identifiable or pseudonymized biomedical records, proprietary designs, security-sensitive information and restricted site details out of public repositories. Controlled access requires agreements and applicable legal and ethics review.
+
+![Open science lifecycle](assets/diagrams/DOC-24-open-science-lifecycle.svg)
+*Figure 2 — Proposed evidence sharing workflow.*
+
+## 8. Digital collaboration infrastructure
+Use the existing public GitHub community hub and historical Read the Docs as starting points. Propose facility registry, protocol catalog, dataset index, experiment registry, collaboration calls and contribution templates. Large approved datasets may use suitable DOI repositories. MOCC and digital twin interoperability should use reviewed interfaces, not unrestricted remote control. Private product and IP documentation remains separate.
+
+## 9. Joint programs and orbital bridge
+Propose comparative human factors studies, underground communication and robot trials, greenhouse and ECLSS experiments, wearable and EVA research, radiation modeling benchmarks and digital mission simulations. Connect ground studies to orbital payload feasibility, microgravity research and manufacturing where justified. Ground analogs cannot reproduce all orbital or planetary conditions. Italian mine trials require site permissions and safety agreements.
+
+## 10. Governance and participation
+Propose a coordinating group, scientific review, facility representatives and thematic leads subject to agreement. Define membership, contributions, attribution, conflicts of interest, background and foreground IP, publication review, withdrawal and dispute handling. Participation does not imply funding, certification or endorsement. No advisory board or partnership is claimed.
+
+## 11. Roadmap
+NET-01 define charter and registry schema; NET-02 publish contribution and protocol templates; NET-03 invite candidate facilities and verify entries; NET-04 pilot comparative protocol; NET-05 publish approved metadata and benchmarks; NET-06 evaluate shared MOCC simulation; NET-07 develop joint research proposals and orbital links; NET-08 organize scientific exchange and training; NET-09 review network outcomes and sustainability. Track confirmed participants, approved protocols, reproducible datasets and actual joint projects.
+
+## 12. References and status
+[Research Heritage](RESEARCH-HERITAGE.md); [Community hub](community/README.md); DOC-15 Analog Facilities; DOC-17 Collaborations; DOC-18 IP; DOC-19 Roadmap; planned DOC-25 Orbital Stations. Public proposal, not an operational international consortium. Preserve historical documentation and distinguish actual activities from proposed programs.

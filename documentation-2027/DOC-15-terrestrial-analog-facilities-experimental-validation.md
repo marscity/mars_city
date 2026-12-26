@@ -1,0 +1,50 @@
+# MARS CITY — Terrestrial Analog Facilities and Experimental Validation
+DOC-15 | Revision 1.0 draft | Public
+
+## 1. Scope and heritage
+Establish a common research framework for terrestrial analog facilities, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. Support independent lunar collaborations and terrestrial technology transfer. Historical facility records and experimental results require inventory and attribution.
+
+## 2. Facility classification
+Proposed nonexclusive internal taxonomy: ANA-DES desert; ANA-ARC Arctic; ANA-ANT Antarctic; ANA-UND underground; ANA-AQU underwater; ANA-NBF neutral buoyancy; ANA-HAB controlled habitat; ANA-ALT high altitude; ANA-BIO biological; ANA-IND industrial and mining; ANA-VIR virtual; ANA-HYB hybrid physical-virtual; ANA-MOB mobile; ANA-LAB specialized laboratory. This is a proposed community taxonomy, not an accredited international standard.
+
+## 3. Analog fidelity
+Describe the target mission and represented stressors: isolation, confinement, terrain, communications latency, logistics, environmental conditions, operational workload and resource constraints. Record limitations and confounders. Terrestrial caves do not reproduce lunar vacuum or partial gravity; underwater buoyancy does not reproduce all reduced-gravity physiology; virtual environments do not establish physical performance.
+
+## 4. Potential Italian experimental facilities
+Evaluate Casnigo and Villa di Serio for underground robotics, drones, GNSS-denied mapping, telecommunications, environmental sensing, supervised ISRU-related operations, analog suit mobility and telemetry, and approved human research. Activities depend on ownership or municipal agreements, applicable regulations, permissions, site-specific risk assessments and emergency arrangements. No authorization or operational facility status is claimed. Coordinate with robotsforspace.space.
+
+## 5. International analog research
+Invite independent desert, Arctic, Antarctic, underwater, underground, high-altitude and controlled-habitat teams to contribute to the Global Space Analog Research Network. MDRS, FMARS, Concordia, ESA CAVES, NASA NEEMO, CHAPEA and EDEN ISS are candidate reference cases for further review, not claimed partners or currently available facilities.
+
+## 6. Facility registry
+Propose stable facility identifiers, operator and public contact, environment categories, target mission profiles, capabilities, limitations, available instrumentation, access conditions, public references, metadata version and last verification date. Obtain operator approval before publishing nonpublic details. Avoid sensitive coordinates, security layouts and personal information. Facility listing does not imply certification or endorsement.
+
+## 7. Experimental protocols
+Define research question, hypothesis, baseline, test configuration, variables, controls, replication, sample size rationale where applicable, calibration, acceptance criteria, uncertainty, data management, deviations and reporting. Use domain-appropriate ethics review, consent, safety approval and qualified supervision. Record negative results and limitations. Do not equate analog success with flight qualification.
+
+## 8. Mission lifecycle and MOCC
+Prepare mission objectives, roles, procedures, resources, communications and emergency arrangements; conduct readiness review; execute authorized activities; collect versioned telemetry and event logs; debrief and report. Use MOCC for planning, simulated or authorized monitoring and replay. Local safety systems and emergency authority remain independent. Separate simulated and measured data.
+
+## 9. Digital twins and distributed missions
+Evaluate geometry, terrain, equipment and environmental models, virtual rehearsals, and synchronized physical-virtual missions across facilities. Use interoperable interfaces and distinguish model predictions from observations. Proprietary engineering-platform architecture and pre-launch roadmap are excluded from this public document.
+
+## 10. Open science and validation
+Propose reviewed facility profiles, mission reports, protocols, approved datasets, benchmark scenarios and reusable interfaces in the community hub. Apply FAIR principles, provenance, units, calibration, uncertainty, versioning and explicit licenses. Large approved datasets may use DOI repositories. No identifiable or pseudonymized biomedical records in public repositories; controlled access and disclosure-risk review are required. Respect operator permissions, intellectual property and site security.
+
+## 11. Roadmap
+ANA-01 inventory historical facilities and experiments.
+ANA-02 define taxonomy and facility metadata.
+ANA-03 prepare mission and experiment templates.
+ANA-04 define safety, ethics and data review workflows.
+ANA-05 evaluate Italian underground test readiness.
+ANA-06 develop simulated MOCC mission and telemetry benchmarks.
+ANA-07 invite international facility contributions.
+ANA-08 conduct authorized controlled experiments and compare results.
+ANA-09 publish approved reproducible benchmarks and refine the framework.
+
+## 12. References and status
+DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-07 Robotics; DOC-08 XR; DOC-09 Radiation Protection; DOC-10 Space Biology; DOC-11 ECLSS; DOC-14 ISRU; DOC-16 Technology Transfer; DOC-20 Telecommunications; DOC-22 Space Suits; DOC-24 Open Science.
+[Earth Moon Mars program vision](PROGRAM-VISION-earth-moon-mars.md).
+[Community hub](community/README.md).
+https://robotsforspace.space/
+Preserve historical attribution and licensing. This is a proposed research and validation framework, not an accredited standard, facility certification or claim of established international partnerships.

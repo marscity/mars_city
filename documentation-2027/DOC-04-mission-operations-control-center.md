@@ -1,0 +1,75 @@
+# MARS CITY — Mission Operations Control Center (MOCC)
+
+**DOC-04 | Revision 1.0 draft | Public | References: DOC-01, DOC-02, DOC-03**
+
+## 1. Purpose and scope
+The MOCC is the proposed operational coordination framework for MARS CITY, connecting human and robotic missions, physical analog facilities, engineering simulations and scientific experiments. It builds on the historical software and design heritage documented from 2013. The program traces its origins to 2010 according to project leadership.
+
+## 2. Historical foundation
+The High Level Design (Mario Tambos, 16 June 2015) and Implementation Documentation (Mario Tambos, 22 June 2015) define a modular architecture emphasizing extensibility, separation of concerns and fault tolerance. They describe design requirements, not proof that every component was implemented or validated.
+
+The historical model distinguishes actors, observers, analysts and users, as well as composite entities such as astronauts and rovers. Interfaces connect external entities, subsystems, components and users.
+
+## 3. Five core subsystems
+### 3.1 Planning
+Define mission scope, steps, parameters and expected outcomes. Support serial and parallel activities, recurring and one-off plans, reusable templates and fully parameterized instances. Planning assistants evaluate feasibility, constraints, duration and resource requirements. The proposed modernization will use versioned plans, explicit dependencies and resource constraints.
+
+### 3.2 Operations
+Execute approved plans, monitor progress, compare expected outcomes with telemetry and identify deviations. Historical design separates Execution and Control and envisages telemetry and corrective assistants. The proposed system shall support operator-approved corrective procedures, pause and abort states, audit trails and clear responsibility boundaries. Safety-critical actions require independent safeguards and appropriate authorization.
+
+### 3.3 Resources
+Maintain device capabilities, command signatures, telemetry schemas, crew competencies and reusable macros. A macro encapsulates a sequence of actions with an overall expected outcome. Modernization shall introduce a versioned asset registry, availability and maintenance state, resource allocation and restricted access to personal information.
+
+### 3.4 Telemetry
+Acquire, store and deliver live and historical observations through internal and external adapters. Proposed telemetry contracts include source ID, timestamp, units, quality, provenance and simulated/physical mode. Support replay, aggregation, data gaps and stale-data indicators.
+
+### 3.5 Commands
+Acquire approved command requests, record them and deliver them to the intended recipient. Proposed lifecycle: requested, authorized, dispatched, acknowledged, completed, failed or expired. Use correlation IDs, command validation, duplicate handling, timeouts and explicit simulation isolation. Local safety interlocks must not depend on remote connectivity.
+
+## 4. Historical implementation and modernization
+The 2015 implementation document specifies Tango Controls for internal communications, EUROPA and NDDL for planning, and recommends PANIC for alarms. It also describes hierarchical UI widgets with aggregation capabilities and external-service proxies. Evaluate current Tango compatibility, modern planning engines, event messaging, time-series storage and browser-based interfaces. These are candidates, not final technology selections.
+
+## 5. Proposed integration architecture
+Physical and simulated assets connect through adapters to telemetry and command services. The resource registry and planning engine supply operational context. The operations engine coordinates execution and anomaly handling. Dashboards, digital twins and scientific interfaces consume authorized data. NASA Open MCT is a candidate visualization framework, not a replacement for planning, execution or safety services. Evaluate its APIs, license and integration feasibility before adoption.
+
+## 6. Scientific and industrial domains
+- Space architecture and habitat engineering: habitat configuration and operational status.
+- Space medicine: crew monitoring and restricted biomedical data; no autonomous clinical decisions.
+- Space suits and EVA: suit telemetry, communications and approved procedures.
+- Space telecommunications: link status, delay and disruption simulation, store-and-forward evaluation.
+- Robotics: asset status, supervised tasks and remote operations.
+- ISRU and space mining: process telemetry, resource accounting and experimental workflows.
+- Radiation protection: environmental observations and exposure model outputs with uncertainty.
+- Space biology and biomanufacturing: experiment status, environmental conditions and batch records.
+- Life support: atmospheric, thermal, water and energy monitoring.
+- Virtual reality and digital twins: operational visualization and replay.
+
+## 7. analogs.design integration
+Use versioned asset identifiers and model interfaces to associate engineering models with operational telemetry. Exchange scenario definitions, simulated observations, resource budgets and mission events. Preserve the distinction between predicted and measured data. Proposed workflow: design habitat, configure scenario, plan mission, simulate, review results, validate in controlled experiments and update models.
+
+## 8. AI and autonomy
+Historical planning and corrective assistants provide the conceptual foundation. Proposed assistants may summarize telemetry, identify deviations, assess schedules and recommend corrective procedures. Record inputs, model versions, uncertainty and operator decisions. Do not grant unrestricted command authority to AI. Validate recommendations against deterministic constraints and approved procedures.
+
+## 9. Safety, cybersecurity and data governance
+Use least privilege, authentication, authorization, encrypted transport where appropriate, audit logs, network segmentation and backup/recovery. Separate simulated and physical environments. Protect biomedical data through purpose limitation and access controls. Define degraded modes, communication-loss behavior and local emergency controls. Perform hazard analysis and security assessment before physical deployment.
+
+## 10. Verification and validation
+The historical implementation document leaves verification and validation to be defined. Proposed tests cover schema conformance, telemetry replay, scheduling constraints, alarm detection, command authorization, duplicate commands, link loss, subsystem failure, simulated/physical isolation and operator workflows. Acceptance criteria shall be defined per experiment. No operational readiness is claimed.
+
+## 11. Development roadmap
+MOCC-01: inventory historical components and dependencies.
+MOCC-02: define telemetry, resource and command contracts.
+MOCC-03: implement a simulation-only telemetry demonstrator.
+MOCC-04: evaluate Open MCT visualization integration.
+MOCC-05: implement planning and execution demonstrators.
+MOCC-06: integrate analogs.design scenarios and digital twins.
+MOCC-07: validate supervised robotics, suit and habitat adapters.
+MOCC-08: evaluate underground communications and ISRU experimental workflows subject to site authorization.
+MOCC-09: validate safety, cybersecurity and reproducibility.
+
+## 12. Historical references
+- [High Level Design Documentation](../MOCC/docs/MOCC_design.rst), Mario Tambos, 2015-06-16.
+- [Implementation Documentation](../MOCC/docs/MOCC_implementation.rst), Mario Tambos, 2015-06-22.
+- [Historical architecture diagrams](../MOCC/docs/images/).
+
+Original documents, copyright, licensing and contributor attribution shall be preserved. New proprietary implementations shall be managed separately. This document is a public proposed design baseline, not a certification or deployment record.

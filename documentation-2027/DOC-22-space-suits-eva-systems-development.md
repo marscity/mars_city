@@ -1,0 +1,57 @@
+# MARS CITY — Space Suits and EVA Systems Development
+DOC-22 | Revision 1.0 draft | Public
+
+## 1. Scope and heritage
+Expand the multidisciplinary research program initiated in 2010 through analog suit development, wearable systems and future EVA research for Earth, Moon and Mars. BG-Suit provides an analog technology heritage, not evidence of a flight-qualified pressure suit. The supplied research register records AMADEE participation in 2015 and 2018, SMOPS organization in 2022, Wearable Prototype for Space and Industrial Applications (Sintec Summer School, June 2022), and BG-Suit zero-G flight testing with University of Houston and Aurelia in 2024. Verify original test records, roles, configurations and results; do not assume BG-Suit was used in every mission. Preserve contributor attribution and applicable rights.
+
+![Integrated EVA systems](assets/diagrams/DOC-22-integrated-eva-systems.svg)
+
+*Figure 1 — Original conceptual research framework.*
+
+## 2. Research domains
+Analog suits; mobility and ergonomics; textiles and protective materials; wearable biomedical sensors; thermal management; helmet vision and displays; communications and localization; human-robot cooperation; dust mitigation; future pressure garment and portable life-support research. Distinguish analog equipment, industrial wearables and flight-system research.
+
+## 3. Human factors and mobility
+Evaluate range of motion, task performance, fatigue, fit, donning and doffing, glove dexterity, visibility, anthropometry and workload. Reduced-gravity experiments reproduce selected conditions only. Relevant supplied papers include Moon Gait (2017), Human Factors for Mars (2016), and Moon-Mars Habitability and Safety Requirements (2017). Verify findings before quantitative claims.
+
+## 4. Materials and protective systems
+Evaluate textile layers, abrasion, dust ingress, thermal properties, flexibility, durability and cleaning. Future pressure integrity, oxygen compatibility, fire behavior, impact protection and radiation protection require specialist design and qualification. Do not infer radiation or vacuum protection from analog suit materials.
+
+## 5. Biomedical monitoring
+Evaluate heart rate, oxygen saturation, skin temperature, motion, respiratory and workload indicators as appropriate to validated devices and protocols. Research references include supplied wearable sensor and AI studies on Parkinsonian gait. These do not establish EVA clinical validity. Obtain consent, protect health data and maintain qualified human oversight.
+
+## 6. Thermal and life-support research
+Study heat and moisture management, ventilation, energy use and human thermal balance. Future PLSS, pressure garments, oxygen supply and carbon dioxide removal are distinct safety-critical research topics, not existing BG-Suit capabilities. No human exposure to hazardous pressure or atmosphere without qualified facilities and approved procedures.
+
+## 7. Communications, localization and MOCC
+Evaluate voice, telemetry, wearable gateways, local and delayed networks, GNSS-denied localization, data quality, timestamps and link status. Use authorized interfaces and local independent safety. Historical health-monitor and suit simulator documentation provides a thematic software heritage; verify implementation and compatibility.
+
+![EVA telemetry](assets/diagrams/DOC-22-eva-telemetry.svg)
+
+*Figure 2 — Proposed telemetry and supervision architecture.*
+
+## 8. Digital twins, XR and human-robot cooperation
+Evaluate suit geometry, kinematic models, task simulation, immersive training, helmet displays, navigation assistance and supervised AI. Study cooperative EVA with rovers and robots, tool handling and mission procedures. Keep proprietary designs and pre-launch platform details restricted.
+
+## 9. Destination-specific requirements
+Earth analogs: safe mobility, instrumentation and environmental constraints. Moon: vacuum, dust, thermal extremes, reduced gravity and radiation. Mars: low atmospheric pressure, dust, thermal cycles, reduced gravity and communication delays. Define requirements separately; no analog test establishes flight readiness.
+
+## 10. Experimental validation
+```mermaid
+flowchart TD
+ A[Requirements and heritage evidence] --> B[Component and material tests]
+ B --> C[Instrumented analog prototype]
+ C --> D[Controlled human factors trials]
+ D --> E[Approved analog mission tests]
+ E --> F[Evidence and design review]
+ F --> B
+ F --> G[Specialist flight qualification research]
+```
+*Figure 3 — Proposed iterative development and validation cycle.*
+Use risk assessment, ethics approval where applicable, calibrated instruments, emergency procedures, documented uncertainty and independent safety review. Publish only approved non-sensitive results.
+
+## 11. Roadmap
+EVA-01 consolidate BG-Suit evidence and requirements; EVA-02 define wearable and telemetry interfaces; EVA-03 evaluate materials and mobility; EVA-04 instrumented analog demonstrator; EVA-05 MOCC simulated telemetry and XR training; EVA-06 controlled human factors and thermal studies; EVA-07 supervised robot cooperation and localization; EVA-08 authorized analog trials and industrial collaborations; EVA-09 reviewed research benchmarks and future flight-system feasibility studies.
+
+## 12. References and status
+[Research Heritage](RESEARCH-HERITAGE.md); DOC-04 MOCC; DOC-06 Medicine; DOC-07 Robotics; DOC-08 XR; DOC-09 Radiation; DOC-15 Analog Facilities; DOC-19 Roadmap; DOC-20 Telecommunications; DOC-21 Architecture. Public research framework. No flight qualification, medical certification, confirmed new partnerships or proprietary design disclosure is implied.

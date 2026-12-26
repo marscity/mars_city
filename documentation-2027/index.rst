@@ -27,7 +27,7 @@ for joint projects, experiments and technology development.
 - :doc:`Scientific publications and research heritage <RESEARCH-HERITAGE>`
 - :doc:`Scientific and industrial collaboration brief <COLLABORATION-BRIEF>`
 - :doc:`Global analog research community and contributions <community/README>`
-- `Discovery One <https://www.discovery-one.space/>`: support for companies and
+- `Discovery One <https://www.discovery-one.space/>`_ — support for companies and
   organisations entering the space sector.
 
 Technical documentation

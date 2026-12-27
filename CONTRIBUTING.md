@@ -1,6 +1,6 @@
 # MARS CITY - Contribution and Software Engineering Guidelines
 
-**Mars Planet Technologies | Rev. 1.0 | 27 December 2026**
+**Mars Planet Technologies | Rev. 1.1 | 27 December 2026**
 
 [GitHub repository](https://github.com/marscity/mars_city) · [Research documentation](https://marscity.readthedocs.io/projects/research/en/latest/)
 
@@ -10,13 +10,13 @@ MARS CITY is a research and technology programme coordinated by Mars Planet Tech
 
 Propose software, documentation, reproducible experiments, simulation scenarios, engineering interfaces, approved datasets, mission records, original photographs or improvements to the research framework. A contribution does not imply affiliation, endorsement, project membership, clinical approval or flight readiness.
 
-The historic software archive records work by the Italian Mars Society and original contributors. Preserve its history, notices and attribution. New documentation belongs on the documentation-2027 branch; substantive software or hardware work requires a separately agreed branch and scope.
+The programme evolves through research, engineering, simulation and field testing. Contributions should support its development objectives and be coordinated with the maintainers so that work can be integrated, tested and documented as it progresses.
 
 ## 2. Contribution workflow
 
 Search existing issues and documents before starting. Open a GitHub issue with the research objective, affected document or component, expected benefit, evidence and proposed acceptance criteria. Discuss major architectural changes or new dependencies before implementation.
 
-Fork the repository or create a permitted working branch. Use focused commits with descriptive messages; avoid unrelated formatting changes, rewriting historical records or committing generated build products. Open a pull request against the agreed target branch and link the relevant issue.
+Fork the repository or create a permitted working branch. Use focused commits with descriptive messages; avoid unrelated formatting changes, unrelated changes to existing records or committing generated build products. Open a pull request against the agreed target branch and link the relevant issue.
 
 In the pull request, summarize changes, describe testing and results, list known limitations and risks, disclose licenses and attribution, and state whether data, personal information or external dependencies are involved. Include screenshots for visual changes when useful.
 
@@ -55,9 +55,9 @@ Report suspected vulnerabilities or accidental disclosures privately to the resp
 
 ## 6. Intellectual property and attribution
 
-Contribute only material you are authorized to share. Identify authors, source, date, applicable license and any third-party restrictions. Preserve the existing repository LICENSE and historical copyright for covered code. Do not assume one license applies to every document, image, dataset or external dependency.
+Contribute only material you are authorized to share. Identify authors, source, date, applicable license and any third-party restrictions. Respect applicable licence terms and retain copyright notices and attribution. Do not assume one license applies to every document, image, dataset or external dependency.
 
-Before adding new material, confirm the applicable license with maintainers and rights holders. Do not relicense historical contributions, upload proprietary assets, transfer rights you do not own or claim authorship of another contributor’s work. For publication and partner names, use correct citations and approved acknowledgements.
+Before adding new material, confirm the applicable license with maintainers and rights holders. Do not change the licence of existing material without authorization, upload proprietary assets, transfer rights you do not own or claim authorship of another contributor’s work. For publication and partner names, use correct citations and approved acknowledgements.
 
 ## 7. Pre-submission checklist
 
@@ -66,4 +66,4 @@ Before adding new material, confirm the applicable license with maintainers and 
 - [ ] Documentation, tests or verification evidence supplied; limitations and safety implications identified.
 - [ ] Pull request reviewed by the responsible maintainer before publication. Be respectful, constructive and evidence-led in all collaboration.
 
-These guidelines are the initial public contribution baseline. Specific research protocols, data access, partner arrangements and licensing decisions require separate review.
+These guidelines apply throughout the development of MARS CITY and will be updated as the programme evolves. Specific research protocols, data access, partner arrangements and licensing decisions require separate review.

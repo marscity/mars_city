@@ -1,20 +1,29 @@
-# ![Logo Nuovo A.jpg](https://user-images.githubusercontent.com/17204042/34071258-9e00ad4e-e299-11e7-88e4-e83583e3d8ff.png) #
+<p align="left"><img src="assets/branding/mars-planet-technologies.webp" alt="Mars Planet Technologies logo" width="220"></p>
 
-MARS CITY is a system of systems and a key enabler for Mars exploration, carried out by Mars Planet Technologies (http://www.marsplanet.org). 
-It will serve as a state-of-the-art test bed for international researchers working on the five main obstacles for Mars exploration.
+# MARS CITY - Research and Technology Program
 
-For more information, please visit: http://www.mars-city.org/
+MARS CITY is a system-of-systems research programme carried out by **[Mars Planet Technologies](https://www.marsplanet.org/)**, building on the historical software and scientific heritage documented in this repository. It aims to support international collaboration on Earth analog environments, orbital research, the Moon and Mars.
 
-### Summary ###
+- **[Current public research documentation](https://marscity.readthedocs.io/projects/research/en/latest/)**
+- [Historical documentation archive](https://marscity.readthedocs.io/en/latest/)
+- [MARS CITY programme website](https://www.mars-city.org/)
 
-The MARS CITY  project is an extension of the Mars Society Mars Analog Research Station (M.A.R.S.) program, which envisions addressing the “Five Showstoppers for Mars” identified by the scientific community as:
+## Summary
 
-* Hypogravity
-* Radiation
-* Need for Regenerative & Bioregenerative Life Support
-* Martian Dust
-* Planetary Protection (Forward- and back-contamination)
+The historical MARS CITY project builds on the Mars Society Mars Analog Research Station (M.A.R.S.) programme and its five principal Mars exploration challenges:
 
-### Contribution Guidelines 
+- Hypogravity
+- Radiation
+- Regenerative and bioregenerative life support
+- Martian dust
+- Planetary protection (forward and back contamination)
 
-* [Software Engineering Guidelines](http://eras.readthedocs.org/en/latest/doc/guidelines.html)
+The expanded research programme preserves this scientific heritage while developing additional research areas across Earth, Orbit, Moon and Mars. The historical source code and contributor attribution are retained; the current research documentation is maintained on the `documentation-2027` branch.
+
+## Contribution Guidelines
+
+Please read the **[Contribution and Software Engineering Guidelines](CONTRIBUTING.md)** before proposing or submitting software, documentation, mission records, original research evidence or approved open datasets.
+
+[Read the published guidelines and download the PDF](https://marscity.readthedocs.io/projects/research/en/latest/community/CONTRIBUTING.html).
+
+The original historic software license and attribution remain applicable to the material they cover. See [LICENSE](LICENSE).

@@ -193,6 +193,7 @@ Main publisher of Mars Transactions, 2010–2011.
 ## Analog simulation missions and experiments
 
 Reported participation and activities from the programme inventory. Original mission reports, images, dates and institutional roles are subject to documentary review.
+- **M05** — [BG-Suit field test in a Canadian glacier environment, 2025](missions/BG-Suit-Canada-2025.md), with Nadia Maarouf. Original photographic record supplied by Mars Planet; precise site and quantitative test results not supplied.
 - **M04** — Test of the Bg-Suit in Zero G-flight, University of Houston, Aurelia, 2024.
 - **M03** — Organization of [SMOPS 2022 — Space Medicine Operations](missions/SMOPS-2022.md), MDRS Crew 245, Utah, USA. [Official mission report](https://reports.marssociety.org/2022/04/24/).
 - **M02** — Participation in 2018 AMADEE OeWF simulation mission.

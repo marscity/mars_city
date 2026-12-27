@@ -1,5 +1,5 @@
 # MARS CITY — Space Suits and EVA Systems Development
-**DOC-22 | Revision 2.1 | Public research framework | 26 December 2026**
+**DOC-22 | Revision 2.2 | Public research framework | 27 December 2026**
 
 ## 1. Scope and heritage
 Expand the multidisciplinary research program initiated in 2010 through analog suit development, wearable systems and future EVA research for Earth, Orbit, Moon and Mars. BG-Suit provides an analog technology heritage, not evidence of a flight-qualified pressure suit. The supplied research register records OeWF analog mission participation in 2015 and AMADEE participation in 2018, SMOPS organization in 2022, Wearable Prototype for Space and Industrial Applications (Sintec Summer School, June 2022), and BG-Suit zero-G flight testing with University of Houston and Aurelia in 2024. Verify original test records, roles, configurations and results; do not assume BG-Suit was used in every mission. Preserve contributor attribution and applicable rights.
@@ -29,6 +29,59 @@ See the [four-environment program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md)
 
 ## 2. Research domains
 Analog suits; mobility and ergonomics; textiles and protective materials; wearable biomedical sensors; thermal management; helmet vision and displays; communications and localization; human-robot cooperation; dust mitigation; future pressure garment and portable life-support research. Distinguish analog equipment, industrial wearables and flight-system research.
+
+(bg-suit-analog-garment-design-and-field-testing)=
+### BG-Suit — analog garment design and field testing
+
+The BG-Suit is an analog research garment designed for activities in terrestrial analog environments. The original 2024 English-language design brochure documents the intended textile architecture and ergonomic features.
+
+**Three-layer textile architecture**
+
+| Layer | Design described in the brochure |
+| --- | --- |
+| Outer | Warp-knit recycled polyamide and elastane, intended to balance strength, flexibility and mobility. |
+| Intermediate | Membrane designed for water resistance and fine-dust protection. |
+| Inner | Waffle-structured fabric intended to promote air circulation and thermal insulation. |
+
+The brochure describes abrasion resistance (more than 60,000 Martindale cycles), wind resistance, water and oil repellence, breathability, thermoregulation, lightness and fine-dust protection. These are brochure-stated characteristics, not independently verified performance data in this documentation; test protocols and reports were not supplied.
+
+```{figure} assets/technology/bg-suit/bg-suit-materials-2024.jpg
+:alt: Original 2024 BG-Suit brochure illustrating three textile layers and stated material properties
+:width: 100%
+:align: center
+
+Original BG-Suit brochure, page 2 — textile architecture and design characteristics.
+```
+
+**Ergonomic and modular design**
+
+- Front hook-and-loop closure intended to facilitate access with gloves.
+- Seam sealing at critical shoulder and arm seams.
+- Elastic tool loop, glove-compatible elastic cuff and lower-leg zipper intended to accommodate boots.
+- Removable modular pockets for arms and legs, selectable for different activities.
+- Ecodesign concept: recovery of polyamide through extrusion into filament for new objects, as a proposed end-of-life pathway.
+
+```{figure} assets/technology/bg-suit/bg-suit-ergonomics-2024.jpg
+:alt: Original 2024 BG-Suit brochure showing closure, seams, tools, cuffs, boot interface and modular pockets
+:width: 100%
+:align: center
+
+Original BG-Suit brochure, page 3 — ergonomic features, modular pocket system and ecodesign concept.
+```
+
+{download}`Download the original BG-Suit design brochure (2024, English, PDF) <assets/technology/bg-suit/bg-suit-brochure-2024.pdf>`
+
+**Field-test heritage: Canada, 2025**
+
+```{figure} assets/missions/bg-suit-canada-2025/glacier-ice-wall.webp
+:alt: BG-Suit worn in a Canadian glacier environment during the 2025 field test
+:width: 100%
+:align: center
+
+Field testing with Nadia Maarouf, Canada, 2025. Source: Nadia Maarouf / field-test archive, supplied by Mars Planet.
+```
+
+[View the complete 2025 Canadian glacier field-test gallery](missions/BG-Suit-Canada-2025.md). The photographs record actual terrestrial field use and provide context for future controlled evaluation of mobility, ergonomics and garment interfaces. They do not establish thermal ratings, protective certification or flight qualification.
 
 ## 3. Human factors and mobility
 Evaluate range of motion, task performance, fatigue, fit, donning and doffing, glove dexterity, visibility, anthropometry and workload. Reduced-gravity experiments reproduce selected conditions only. Relevant supplied papers include Moon Gait (2017), Human Factors for Mars (2016), and Moon-Mars Habitability and Safety Requirements (2017). Verify findings before quantitative claims.
@@ -84,3 +137,5 @@ These references connect the research area to the programme’s scientific liter
 ## Mission photographs and operational records
 
 [SMOPS 2022 — Space Medicine Operations](missions/SMOPS-2022.md): original photographs from the MDRS analog mission and links to the official Crew 245 mission documentation.
+
+[BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): original photographs from field testing with Nadia Maarouf in a Canadian glacier environment.

@@ -8,6 +8,7 @@ The MARS CITY mission archive brings together original photographs, mission reco
 :maxdepth: 1
 
 SMOPS 2022 — Space Medicine Operations <SMOPS-2022>
+BG-Suit — Canada glacier field test, 2025 <BG-Suit-Canada-2025>
 ```
 
 The archive is intended to expand as additional original mission material is made available. Field activities are documented in their historical context, with technical performance assessed separately against the supporting records.

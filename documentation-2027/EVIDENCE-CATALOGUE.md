@@ -23,6 +23,8 @@ The following original technical figures are reproduced unchanged from the publi
 
 - [SMOPS 2022 — Space Medicine Operations, MDRS Crew 245](missions/SMOPS-2022.md): four original photographic records and the historical planning brochure, with links to the official mission reports.
 
+- [BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): five original photographs from the field-test archive of Nadia Maarouf, with the {ref}`2024 design brochure and technical illustrations <bg-suit-analog-garment-design-and-field-testing>`.
+
 See the [analog missions archive](missions/README.md) for future additions.
 
 ## Photographic evidence: acquisition priorities
@@ -33,6 +35,7 @@ The following records are candidates for the photographic and experimental archi
 | --- | --- | --- |
 | SMOPS, 2022 ([photographic archive](missions/SMOPS-2022.md)) | Photographs published; further experiment records and photographer credits may be added | DOC-04, DOC-06, DOC-07, DOC-15, DOC-22, DOC-24 |
 | OeWF analog missions, 2015 and 2018 | Original field photographs and experiment reports; confirm official mission designations and participant roles | DOC-07, DOC-08, DOC-15, DOC-22, DOC-24 |
+| BG-Suit Canada glacier field test, 2025 ([photographic archive](missions/BG-Suit-Canada-2025.md)) | Five original photographs published; precise site, test protocol and quantitative measurements not supplied | DOC-06, DOC-15, DOC-22, DOC-24 |
 | BG-Suit zero-gravity flight testing, 2024 | Original test photographs, configuration record, flight context and approved experiment summary | DOC-06, DOC-22, DOC-25 |
 | Wearable prototype, 2022 | Original device photographs and presentation or test documentation | DOC-06, DOC-16, DOC-22 |
 | Underground analog and mining research | Authorized site photographs and records of actual activity, clearly distinguished from proposed test scenarios | DOC-07, DOC-14, DOC-15, DOC-20 |

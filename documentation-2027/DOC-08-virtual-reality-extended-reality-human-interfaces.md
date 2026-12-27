@@ -126,6 +126,13 @@ XR-09 validate performance, human factors and interoperability.
 
 Preserve historical copyright, licenses and contributor attribution. Keep proprietary implementations separate. This is a proposed research baseline, not a deployment record.
 
+## Demonstration videos
+
+- [A Mars Greenhouse in VR](https://www.youtube.com/watch?v=Zc_yroEN9n4) — virtual Martian greenhouse environment, distinct from the Lunar Gravity lunar greenhouse application shown above.
+- [Demo of our Mission Control Room in Virtual Reality](https://www.youtube.com/watch?v=NmrGW4DNg9k) — immersive mission control room demonstration.
+- [Mars Station in VR on Steam](https://www.youtube.com/watch?v=FwyS0zksYo0) — virtual Mars station application demonstration.
+- [Motigravity](https://www.youtube.com/watch?v=0YQ-6MM572M) — Motigravity system demonstration; see DOC-06 for the scientific studies.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

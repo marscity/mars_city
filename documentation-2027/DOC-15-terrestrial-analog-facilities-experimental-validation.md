@@ -68,6 +68,10 @@ DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-07 Robotics;
 https://robotsforspace.space/
 Preserve historical attribution and licensing. This is a proposed research and validation framework, not an accredited standard, facility certification or claim of established international partnerships.
 
+## Casnigo mine: Robots for Space
+
+The [PoliSpace / RoverTech field experiment](missions/Casnigo-Robotics.md) at Casnigo includes original photographs from the surface and underground environment. The separate [SISEI quadruped exploration report](https://sisei.space/simulation-test-inside-the-casnigo-mine/) records a robot dog activity and provides a video reference.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

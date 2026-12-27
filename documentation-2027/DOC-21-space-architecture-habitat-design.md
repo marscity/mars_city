@@ -66,6 +66,10 @@ ARC-01 heritage and requirements inventory; ARC-02 habitat typology and asset st
 ## 12. References and status
 [Research Heritage](RESEARCH-HERITAGE.md); DOC-05 Habitat Engineering; DOC-06 Medicine; DOC-08 XR; DOC-09 Radiation; DOC-10 Agriculture; DOC-11 ECLSS; DOC-14 ISRU; DOC-15 Analog Facilities; DOC-19 Roadmap; DOC-20 Telecommunications; DOC-22 EVA. Public research framework, not a certified habitat design. No partner participation is implied.
 
+## Virtual Mars station demonstration
+
+[Mars Station in VR on Steam](https://www.youtube.com/watch?v=FwyS0zksYo0) provides a visual reference for the programme’s immersive habitat design and presentation work.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

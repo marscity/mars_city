@@ -93,6 +93,10 @@ MOCC-09: validate safety, cybersecurity and reproducibility.
 
 Original documents, copyright, licensing and contributor attribution shall be preserved. New proprietary implementations shall be managed separately. This document is a public proposed design baseline, not a certification or deployment record.
 
+## Virtual reality demonstration
+
+[Demo of our Mission Control Room in Virtual Reality](https://www.youtube.com/watch?v=NmrGW4DNg9k) illustrates the programme’s virtual mission control room. The video is a demonstration of the immersive environment, not verification of the full MOCC operational architecture.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

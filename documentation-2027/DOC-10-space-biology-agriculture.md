@@ -89,6 +89,10 @@ DOC-05 Habitat Engineering; DOC-06 Space Medicine and Biotechnology; DOC-09 Radi
 [Community hub](community/README.md).
 Preserve historical attribution and licensing. This is a proposed research baseline, not a validated agricultural or life-support system.
 
+## Mars greenhouse in virtual reality
+
+[A Mars Greenhouse in VR](https://www.youtube.com/watch?v=Zc_yroEN9n4) is a separate Mars greenhouse VR demonstration from the programme, complementing the Lunar Gravity application images. Both provide virtual environments for research and training; neither constitutes a physical cultivation experiment.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

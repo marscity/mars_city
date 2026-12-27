@@ -73,6 +73,20 @@ ROB-09 validate authorized field trials and publish approved benchmarks.
 
 Preserve historical copyright, licenses and contributor attribution. New proprietary implementations remain separate. This is a proposed research baseline, not a deployment record.
 
+## Casnigo mine: field robotics
+
+The Robots for Space programme has conducted field activities at Casnigo with the student group [PoliSpace / RoverTech](https://polispace.it/rovertech-project/), Politecnico di Milano. The [photographic record and field context](missions/Casnigo-Robotics.md) document the rover outside and inside the mine.
+
+```{figure} assets/missions/casnigo-robotics/rover-underground.webp
+:alt: PoliSpace RoverTech rover on the floor of a rocky mine gallery
+:width: 100%
+:align: center
+
+RoverTech inside the Casnigo mine during the Robots for Space activity. Source: Mars Planet Technologies; rover credit: PoliSpace / RoverTech.
+```
+
+A separate quadruped exploration activity is described in the [SISEI field-test report and video reference](https://sisei.space/simulation-test-inside-the-casnigo-mine/).
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

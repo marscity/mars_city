@@ -25,6 +25,8 @@ The following original technical figures are reproduced unchanged from the publi
 
 - [BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): five original photographs from the field-test archive depicting analog astronaut Nadia Maarouf, with the {ref}`2024 design brochure and technical illustrations <bg-suit-analog-garment-design-and-field-testing>`.
 
+- [Casnigo mine — Robots for Space / PoliSpace RoverTech](missions/Casnigo-Robotics.md): four original photographs of the student team’s rover field activity outside and inside the mine.
+
 See the [analog missions archive](missions/README.md) for future additions.
 
 ## Published technology and simulation evidence
@@ -44,7 +46,7 @@ The following records are candidates for the photographic and experimental archi
 | BG-Suit Canada glacier field test, 2025 ([photographic archive](missions/BG-Suit-Canada-2025.md)) | Five original photographs published; precise site, test protocol and quantitative measurements not supplied | DOC-06, DOC-15, DOC-22, DOC-24 |
 | BG-Suit zero-gravity flight testing, 2024 | Original test photographs, configuration record, flight context and approved experiment summary | DOC-06, DOC-22, DOC-25 |
 | Wearable prototype, 2022 | Original device photographs and presentation or test documentation | DOC-06, DOC-16, DOC-22 |
-| Underground analog and mining research | Authorized site photographs and records of actual activity, clearly distinguished from proposed test scenarios | DOC-07, DOC-14, DOC-15, DOC-20 |
+| Underground analog and mining research ([Casnigo photographic record](missions/Casnigo-Robotics.md)) | Four original RoverTech photographs published; detailed experimental records may be added | DOC-07, DOC-14, DOC-15, DOC-20 |
 
 For each submission, retain the original file and register its source, date, place, photographer or rights holder, caption, participants (where appropriate), permission for public reuse, and supporting experiment record. Confirm the scope of consent for identifiable persons and remove sensitive operational or personal information from the public version. Publish only approved evidence; keep restricted photographs and supporting proprietary material under separate access controls.
 

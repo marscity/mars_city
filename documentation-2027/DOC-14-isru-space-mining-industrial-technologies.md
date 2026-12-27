@@ -68,6 +68,10 @@ DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-07 Robotics; DOC-09 Radiation Prote
 https://robotsforspace.space/
 Preserve historical attribution and licensing. This is a proposed research baseline, not a validated industrial system or a claim of resource reserves.
 
+## Casnigo terrestrial field activity
+
+The [Robots for Space field experiment at Casnigo](missions/Casnigo-Robotics.md) with PoliSpace / RoverTech documents rover activity in an underground environment. It provides a setting for developing robotic exploration scenarios relevant to future space-mining research; it is not evidence of extraterrestrial excavation or ISRU performance.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

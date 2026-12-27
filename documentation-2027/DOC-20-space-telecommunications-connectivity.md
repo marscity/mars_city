@@ -72,6 +72,10 @@ RFC 9172: https://www.rfc-editor.org/rfc/rfc9172
 CCSDS: https://ccsds.org/
 Public research framework, not a qualified communication system, spectrum authorization or confirmed partnership.
 
+## Underground robotics field context
+
+The [Casnigo field experiment with PoliSpace / RoverTech](missions/Casnigo-Robotics.md) documents a terrestrial environment relevant to future underground communications and teleoperation studies. No communications-performance measurements are included in the photographic record.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

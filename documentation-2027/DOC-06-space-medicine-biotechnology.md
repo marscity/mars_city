@@ -103,6 +103,10 @@ MED-09 validate under approved research protocols and controlled conditions.
 ## 11. Attribution and status
 Preserve historical copyright, licenses and contributor attribution. New proprietary implementations remain separate. This is a proposed research and engineering baseline, not a medical device specification or clinical validation record.
 
+## Motigravity demonstration video
+
+[Motigravity](https://www.youtube.com/watch?v=0YQ-6MM572M) shows the system as a demonstration. For experimental configurations, study populations and findings, refer to the publications cited above.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

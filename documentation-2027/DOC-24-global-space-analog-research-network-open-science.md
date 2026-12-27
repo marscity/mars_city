@@ -62,6 +62,10 @@ NET-01 define charter and registry schema; NET-02 publish contribution and proto
 ## 12. References and status
 [Research Heritage](RESEARCH-HERITAGE.md); [Community hub](community/README.md); DOC-15 Analog Facilities; DOC-17 Collaborations; DOC-18 IP; DOC-19 Roadmap; DOC-25 Orbital Stations. Public proposal, not an operational international consortium. Preserve historical documentation and distinguish actual activities from proposed programs.
 
+## Student engineering and field collaboration
+
+The Robots for Space activity at Casnigo brought the [PoliSpace / RoverTech student team](missions/Casnigo-Robotics.md) from Politecnico di Milano into a terrestrial robotics field environment. The original photographic record illustrates practical collaboration between student engineering teams and the programme.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

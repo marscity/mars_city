@@ -8,6 +8,7 @@ MARS CITY is a system-of-systems research programme coordinated by **[Mars Plane
 - [Engineering models and calculation benchmarks](https://marscity.readthedocs.io/projects/research/en/latest/engineering/README.html)
 - [Earlier technical documentation](https://marscity.readthedocs.io/en/latest/)
 - [MARS CITY programme website](https://www.mars-city.org/)
+- [Mars City Academy — specialist education and industrial skills development](https://marscity.academy/)
 
 ## Summary
 
@@ -19,7 +20,7 @@ MARS CITY builds on the Mars Society Mars Analog Research Station (M.A.R.S.) pro
 - Martian dust
 - Planetary protection (forward and back contamination)
 
-The programme continues to develop across Earth, Orbit, Moon and Mars, linking systems engineering, mission operations, laboratory and analog research, and collaborative technology development.
+The programme continues to develop across Earth, Orbit, Moon and Mars, linking systems engineering, mission operations, laboratory and analog research, and collaborative technology development. Mars City Academy supports education and knowledge transfer for researchers, professionals and industry.
 
 ## Contribution Guidelines
 

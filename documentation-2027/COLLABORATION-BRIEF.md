@@ -50,6 +50,8 @@ The [supplied bibliography](RESEARCH-HERITAGE.md) lists 26 papers, 11 conference
 
 **Industrial partners.** Companies and organizations interested in the space economy may engage through [Discovery One](https://www.discovery-one.space/), the Mars Planet Technologies program supporting entry to the sector. The [assessment portal](https://start.discovery-one.space/en) is a starting point for exploring capability fit and potential research or industrial work packages. Joint feasibility studies, demonstrators and controlled experiments can follow an agreed scope.
 
+**Education and industrial skills.** [Mars City Academy](https://marscity.academy/) is the MARS CITY educational platform for specialist training in space and advanced technologies. Its courses and potential tailored educational projects support knowledge transfer, workforce development and the formation of interdisciplinary research and industrial teams, complementing Discovery One and the programme's engineering activities.
+
 **Infrastructure and operators.** Earth analog facilities, lunar-focused organizations, station operators and payload integrators may explore shared or complementary requirements and experimental designs. Research, data rights, safety, funding and operational responsibilities must be agreed before work begins.
 
 ![Global research network](assets/diagrams/DOC-24-global-analog-network.svg)
@@ -63,6 +65,6 @@ The [supplied bibliography](RESEARCH-HERITAGE.md) lists 26 papers, 11 conference
 3. Review feasibility, funding, rights, ethics, safety and data permissions.
 4. Define a work plan with measurable outputs and evidence-based review gates.
 
-**Explore the program:** [marsplanet.org](https://marsplanet.org/) · [mars-city.org](https://mars-city.org/) · [Discovery One](https://www.discovery-one.space/) · [GitHub documentation](README.md) · [Historical Read the Docs archive](https://marscity.readthedocs.io/en/latest/).
+**Explore the program:** [marsplanet.org](https://marsplanet.org/) · [mars-city.org](https://mars-city.org/) · [Mars City Academy](https://marscity.academy/) · [Discovery One](https://www.discovery-one.space/) · [GitHub documentation](README.md) · [Historical Read the Docs archive](https://marscity.readthedocs.io/en/latest/).
 
 This public brief describes a research and collaboration framework. It does not imply agency endorsement, flight qualification, secured funding, ownership of third-party technology or confirmed future partnerships. Original historical contributions and rights are preserved.

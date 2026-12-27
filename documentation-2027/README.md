@@ -47,4 +47,4 @@ The public series retains its established identifiers. Restricted materials are 
 
 ## Collaborate
 
-Explore [Mars Planet Technologies](https://marsplanet.org/), [MARS CITY](https://mars-city.org/), [Discovery One](https://www.discovery-one.space/) and the [research community](community/README.md).
+Explore [Mars Planet Technologies](https://marsplanet.org/), [MARS CITY](https://mars-city.org/), [Mars City Academy](https://marscity.academy/) (education and professional skills development), [Discovery One](https://www.discovery-one.space/) and the [research community](community/README.md).

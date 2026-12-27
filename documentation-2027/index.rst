@@ -29,6 +29,8 @@ for joint projects, experiments and technology development.
 - :doc:`Scientific and industrial collaboration brief <COLLABORATION-BRIEF>`
 - :doc:`Global analog research community and contributions <community/README>`
 - :doc:`Contribution and Software Engineering Guidelines <community/CONTRIBUTING>`
+- `Mars City Academy <https://marscity.academy/>`_ — education, technical skills
+  development and a pathway to scientific and industrial collaboration.
 - `Discovery One <https://www.discovery-one.space/>`_ — support for companies and
   organisations entering the space sector.
 

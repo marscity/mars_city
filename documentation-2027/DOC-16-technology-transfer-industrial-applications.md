@@ -41,6 +41,10 @@ Use evidence-based Technology Readiness Level assessments where appropriate, sep
 ## 7. Industrial research services
 Potential services include technology scouting, space-sector entry assessments, engineering feasibility, simulation, analog testing, technical training, joint R&D and technology licensing. Mars Planet Technologies may develop commercial offerings separately from the public research framework. No pricing, proprietary product architecture or confidential commercial roadmap is disclosed.
 
+### Education and industrial skills development
+
+[Mars City Academy](https://marscity.academy/) provides specialist education in space and advanced technologies for industrial teams, students and researchers. As the educational component of MARS CITY, it supports knowledge transfer between research disciplines and industrial sectors. Technical training can be aligned with the [engineering reference series](engineering/README.md) and with company needs identified through Discovery One. Tailored workshops and applied learning may help organizations assess skill gaps, prepare teams for joint research, and identify feasible technology-transfer opportunities. See the [education and collaboration framework](DOC-17-scientific-industrial-collaborations.md).
+
 ## 8. Experimental facilities and digital integration
 Coordinate with DOC-15 for authorized analog testing and DOC-04 for simulated or authorized mission monitoring. Potential Casnigo and Villa di Serio activities require site permissions and safety assessment. Evaluate digital twins and interoperable data interfaces using approved public interface descriptions.
 

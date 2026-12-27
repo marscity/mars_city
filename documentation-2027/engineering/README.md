@@ -26,6 +26,10 @@ Each reference identifies the governing relationships, variables, units, assumpt
 
 The series makes the scientific basis accessible to researchers and collaborators. Its stable identifiers allow references to be cited in future experimental protocols and engineering documents. Published examples are independent of any specific implementation.
 
+## Education and knowledge transfer
+
+These references complement the specialist educational activities of [Mars City Academy](https://marscity.academy/), the programme's educational platform. They may serve as study material for technical courses, workshops, interdisciplinary exercises and industrial training initiatives, subject to the scope and limitations of each model. See [scientific and industrial collaboration](../DOC-17-scientific-industrial-collaborations.md).
+
 ## Programme references
 
 - [MOCC High Level Design, Mario Tambos, 16 June 2015](https://github.com/marscity/mars_city/blob/master/MOCC/docs/MOCC_design.rst).

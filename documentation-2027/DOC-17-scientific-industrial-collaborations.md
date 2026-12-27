@@ -44,6 +44,20 @@ Propose thematic groups for habitat engineering and architecture; MOCC and digit
 ## 6. Academic collaboration
 Explore joint research, thesis projects, doctoral research, internships, workshops, scientific publications and training through appropriate institutional agreements. Define supervision, ethics approval, authorship, access rights, funding and expected outcomes before work begins.
 
+### Mars City Academy — education and industrial collaboration
+
+[Mars City Academy](https://marscity.academy/) is the educational and professional development platform of the MARS CITY programme, developed by Mars Planet Technologies. It brings space research and advanced technologies into the training of engineers, researchers, students, entrepreneurs and industrial professionals, providing a common technical foundation for interdisciplinary collaboration.
+
+The Academy's [course portfolio](https://marscity.academy/courses) includes topics such as space architecture, lunar and Martian robotics, materials for space applications, space mining, XR, artificial intelligence, space medicine and the space economy. The programme's [public engineering references](engineering/README.md) can provide additional study material and a basis for technical discussions, exercises and future joint educational activities.
+
+Training can also support companies outside the space sector in understanding space-specific requirements, identifying relevant capabilities and preparing personnel for interdisciplinary development. Universities, industrial partners and subject specialists may explore tailored courses, workshops, applied exercises, student projects and related research activities under agreed scopes.
+
+One example of this educational approach is the Academy's [Space Technologies course associated with Seriana Space Valley](https://marscity.academy/course/tecnologie-spaziali), which connects space technology topics and industrial applications with local community engagement.
+
+The Academy supports knowledge transfer and skills development; Discovery One complements it through capability assessment and exploration of industrial opportunities. Together, they provide complementary pathways toward feasibility studies, research collaboration and technology development. Training participation is not a requirement for collaboration and does not imply space qualification, accreditation or an automatic partnership.
+
+**Further information:** [Mars City Academy](https://marscity.academy/) · [Course portfolio](https://marscity.academy/courses).
+
 ## 7. Industrial collaboration
 Coordinate with DOC-16 for capability mapping, feasibility studies, proof of concept, controlled testing and technology transfer. Agree responsibilities, background and foreground IP, confidentiality, regulatory requirements and commercial terms. Proprietary materials are excluded.
 
@@ -79,7 +93,7 @@ DOC-01 Project Overview; DOC-02 Heritage; DOC-15 Analog Facilities; DOC-16 Techn
 [Community hub](community/README.md).
 https://marsplanet.org/
 https://mars-city.org/
-https://marscity.academy/
+[Mars City Academy — education and professional development](https://marscity.academy/)
 https://robotsforspace.space/
 This is a proposed public collaboration framework, not a binding agreement, verified partner register or commitment of resources.
 

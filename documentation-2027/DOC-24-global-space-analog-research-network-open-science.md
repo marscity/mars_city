@@ -76,4 +76,4 @@ These references connect the research area to the programme’s scientific liter
 
 [SMOPS 2022 — Space Medicine Operations](missions/SMOPS-2022.md): original photographs from the MDRS analog mission and links to the official Crew 245 mission documentation.
 
-[BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): original photographs from field testing with Nadia Maarouf in a Canadian glacier environment.
+[BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): original photographs from field testing with analog astronaut Nadia Maarouf in a Canadian glacier environment.

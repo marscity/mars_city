@@ -1,18 +1,18 @@
 # BG-Suit — Canada glacier field test, 2025
 
-**Canada | 2025 | Field test with Nadia Maarouf**
+**Canada | 2025 | Field test with analog astronaut Nadia Maarouf**
 
 ```{figure} ../assets/missions/bg-suit-canada-2025/glacier-traverse.webp
 :alt: Blue BG-Suit worn with snowshoes and a backpack in a Canadian glacier landscape
 :width: 100%
 :align: center
 
-**BGS-2025-01.** Glacier traverse with snowshoes and field equipment, documenting the use of the BG-Suit in a snow-and-ice environment.
+**BGS-2025-01.** Analog astronaut Nadia Maarouf during a glacier traverse with snowshoes and field equipment, documenting the use of the BG-Suit in a snow-and-ice environment.
 ```
 
 ## Field-test context
 
-In 2025, Nadia Maarouf carried out BG-Suit field testing in a Canadian glacier environment. The original photographic record supplied by Mars Planet shows the analog garment during outdoor movement and field activities with mountaineering equipment. The activity extends the programme's terrestrial analog garment research into a cold, mountainous environment.
+In 2025, analog astronaut Nadia Maarouf carried out BG-Suit field testing in a Canadian glacier environment. The supplied photographs portray analog astronaut Nadia Maarouf and the glacier environment. The original photographic record supplied by Mars Planet Technologies shows the analog garment during outdoor movement and field activities with mountaineering equipment. The activity extends the programme's terrestrial analog garment research into a cold, mountainous environment.
 
 Such environments are relevant to the study of mobility, ergonomics and garment interfaces in demanding terrestrial conditions, and can inform future Earth, Moon and Mars analog research. They do not replicate vacuum, reduced gravity or planetary surface conditions.
 
@@ -23,7 +23,7 @@ Such environments are relevant to the study of mobility, ergonomics and garment 
 :width: 100%
 :align: center
 
-**BGS-2025-02.** Field activity alongside a blue ice wall, illustrating the garment's use with gloves, harness and separate climbing equipment.
+**BGS-2025-02.** Analog astronaut Nadia Maarouf during field activity alongside a blue ice wall, illustrating the garment's use with gloves, harness and separate climbing equipment.
 ```
 
 ```{figure} ../assets/missions/bg-suit-canada-2025/glacier-rope-fieldwork.webp
@@ -31,7 +31,7 @@ Such environments are relevant to the study of mobility, ergonomics and garment 
 :width: 62%
 :align: center
 
-**BGS-2025-03.** Full-length view of the BG-Suit worn with mountaineering equipment on the glacier.
+**BGS-2025-03.** Full-length view of analog astronaut Nadia Maarouf wearing the BG-Suit with mountaineering equipment on the glacier.
 ```
 
 ```{figure} ../assets/missions/bg-suit-canada-2025/glacier-interior.webp
@@ -47,7 +47,7 @@ Such environments are relevant to the study of mobility, ergonomics and garment 
 :width: 100%
 :align: center
 
-**BGS-2025-05.** Mars Planet Research & Innovation patch displayed during the Canadian glacier field test.
+**BGS-2025-05.** Analog astronaut Nadia Maarouf displays the Mars Planet Research & Innovation patch during the Canadian glacier field test.
 ```
 
 ## Research connections
@@ -67,6 +67,6 @@ See {ref}`DOC-22 — BG-Suit analog garment design and field testing <bg-suit-an
 
 ## Photographic provenance
 
-Credit: Nadia Maarouf / field-test archive, supplied by Mars Planet for public documentation. All five photographs are preserved in their supplied original files, without retouching or generated content. The original filenames, in gallery order, are 9.webp, 5.webp, 1793563381956.webp, 1793563291407.webp and 29.webp. Rights remain with their respective holders; publication does not grant a general reuse licence.
+Credit: Nadia Maarouf / field-test archive, supplied by Mars Planet Technologies for public documentation. All five photographs are preserved in their supplied original files, without retouching or generated content. The original filenames, in gallery order, are 9.webp, 5.webp, 1793563381956.webp, 1793563291407.webp and 29.webp. Rights remain with their respective holders; publication does not grant a general reuse licence.
 
 [Return to the mission archive](README.md) · [Historical technical evidence](../EVIDENCE-CATALOGUE.md)

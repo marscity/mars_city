@@ -1,8 +1,8 @@
 # MARS CITY — Scientific Publications and Research Heritage
 
-**Bibliographic register | Revision 2.1 | 26 December 2026**
+**Bibliographic register | Revision 2.2 | 27 December 2026**
 
-This register connects the research programme to its scientific literature, conference contributions and reported experimental activities. The starting inventory is the [Mars Planet publication list](https://marsplanet.org/research#publications). Stable identifiers (P, C and M) support cross-references across the technical documentation.
+This register connects the research programme to its scientific literature, conference contributions and reported experimental activities. The starting inventory is the [Mars Planet Technologies publication list](https://marsplanet.org/research#publications). Stable identifiers (P, C and M) support cross-references across the technical documentation.
 
 The bibliography has been reconciled against publisher records, scholarly indexes, institutional records and official conference material where available. A verified DOI identifies a publication; a conference listing confirms only the information present in that record. This review does not certify full-text findings, technology readiness, intellectual property rights or external partnerships. Related literature is distinguished from work authored by programme contributors.
 
@@ -17,9 +17,11 @@ The bibliography has been reconciled against publisher records, scholarly indexe
 
 ### P26
 
-Benyoucef, Y.; Harmouch, J.; Asadi, B.; Melliti, I.; Del Mastro, A.; et al. Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. *Life*, 16(2), 193 (2026).
+Benyoucef, Y.; Harmouch, J.; Asadi, B.; Melliti, I.; Del Mastro, A.; Herrero, P.; Carcasona-Otal, A.; Lapuente-Hernández, D. Selective Motor Entropy Modulation and Targeted Augmentation for the Identification of Parkinsonian Gait Patterns Using Multimodal Gait Analysis. *Life*, 16(2), 193 (2026).
 
 **DOI:** [10.3390/life16020193](https://doi.org/10.3390/life16020193) — bibliographic identifier verified.
+
+**Research context:** Motigravity-based inertial-sensor data and targeted augmentation; methodological proof of concept requiring independent validation. See [DOC-06](DOC-06-space-medicine-biotechnology.md).
 
 ### P25
 
@@ -107,7 +109,7 @@ Del Mastro, A.; Monaco, F.; Benyoucef, Y. A Multi-User Virtual Reality Experienc
 
 ### P11
 
-Brandín-De la Cruz, N.; et al. Immersive Virtual Reality and Antigravity Treadmill Training for Gait Rehabilitation in Parkinson's Disease: A Pilot and Feasibility Study. *Revista de Neurología*, 71(12), 447–454 (2020). Related research reference.
+Brandín-De la Cruz, N.; Secorro, N.; Calvo, S.; Benyoucef, Y.; Herrero, P.; Bellosta-López, P. Immersive Virtual Reality and Antigravity Treadmill Training for Gait Rehabilitation in Parkinson's Disease: A Pilot and Feasibility Study. *Revista de Neurología*, 71(12), 447–454 (2020). Related research involving Motigravity; the paper acknowledges Aldebran as equipment provider and Cross4Health for project support.
 
 **DOI:** [10.33588/rn.7112.2020352](https://doi.org/10.33588/rn.7112.2020352) — bibliographic identifier verified.
 
@@ -193,7 +195,7 @@ Main publisher of Mars Transactions, 2010–2011.
 ## Analog simulation missions and experiments
 
 Reported participation and activities from the programme inventory. Original mission reports, images, dates and institutional roles are subject to documentary review.
-- **M05** — [BG-Suit field test in a Canadian glacier environment, 2025](missions/BG-Suit-Canada-2025.md), with Nadia Maarouf. Original photographic record supplied by Mars Planet; precise site and quantitative test results not supplied.
+- **M05** — [BG-Suit field test in a Canadian glacier environment, 2025](missions/BG-Suit-Canada-2025.md), with analog astronaut Nadia Maarouf. Original photographic record supplied by Mars Planet Technologies; precise site and quantitative test results not supplied.
 - **M04** — Test of the Bg-Suit in Zero G-flight, University of Houston, Aurelia, 2024.
 - **M03** — Organization of [SMOPS 2022 — Space Medicine Operations](missions/SMOPS-2022.md), MDRS Crew 245, Utah, USA. [Official mission report](https://reports.marssociety.org/2022/04/24/).
 - **M02** — Participation in 2018 AMADEE OeWF simulation mission.

@@ -27,6 +27,7 @@ for joint projects, experiments and technology development.
 - :doc:`Scientific publications and research heritage <RESEARCH-HERITAGE>`
 - :doc:`Scientific and industrial collaboration brief <COLLABORATION-BRIEF>`
 - :doc:`Global analog research community and contributions <community/README>`
+- :doc:`Contribution and Software Engineering Guidelines <community/CONTRIBUTING>`
 - `Discovery One <https://www.discovery-one.space/>`_ — support for companies and
   organisations entering the space sector.
 
@@ -88,3 +89,4 @@ Technical documentation
    DOC-19 — Research and development roadmap <DOC-19-research-development-roadmap>
    DOC-24 — Global analog research and open science <DOC-24-global-space-analog-research-network-open-science>
    Community hub and contributions <community/README>
+   Contribution and software engineering guidelines <community/CONTRIBUTING>

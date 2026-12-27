@@ -1,5 +1,5 @@
 # MARS CITY — Space Suits and EVA Systems Development
-**DOC-22 | Revision 2.2 | Public research framework | 27 December 2026**
+**DOC-22 | Revision 2.3 | Public research framework | 27 December 2026**
 
 ## 1. Scope and heritage
 Expand the multidisciplinary research program initiated in 2010 through analog suit development, wearable systems and future EVA research for Earth, Orbit, Moon and Mars. BG-Suit provides an analog technology heritage, not evidence of a flight-qualified pressure suit. The supplied research register records OeWF analog mission participation in 2015 and AMADEE participation in 2018, SMOPS organization in 2022, Wearable Prototype for Space and Industrial Applications (Sintec Summer School, June 2022), and BG-Suit zero-G flight testing with University of Houston and Aurelia in 2024. Verify original test records, roles, configurations and results; do not assume BG-Suit was used in every mission. Preserve contributor attribution and applicable rights.
@@ -78,7 +78,7 @@ Original BG-Suit brochure, page 3 — ergonomic features, modular pocket system 
 :width: 100%
 :align: center
 
-Field testing with Nadia Maarouf, Canada, 2025. Source: Nadia Maarouf / field-test archive, supplied by Mars Planet.
+Analog astronaut Nadia Maarouf during BG-Suit field testing, Canada, 2025. Source: Nadia Maarouf / field-test archive, supplied by Mars Planet Technologies.
 ```
 
 [View the complete 2025 Canadian glacier field-test gallery](missions/BG-Suit-Canada-2025.md). The photographs record actual terrestrial field use and provide context for future controlled evaluation of mobility, ergonomics and garment interfaces. They do not establish thermal ratings, protective certification or flight qualification.
@@ -138,4 +138,4 @@ These references connect the research area to the programme’s scientific liter
 
 [SMOPS 2022 — Space Medicine Operations](missions/SMOPS-2022.md): original photographs from the MDRS analog mission and links to the official Crew 245 mission documentation.
 
-[BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): original photographs from field testing with Nadia Maarouf in a Canadian glacier environment.
+[BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): original photographs from field testing with analog astronaut Nadia Maarouf in a Canadian glacier environment.

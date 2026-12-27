@@ -1,5 +1,5 @@
 # MARS CITY — Virtual Reality, Extended Reality and Human Interfaces
-**DOC-08 | Revision 2.1 | Public research framework | 26 December 2026**
+**DOC-08 | Revision 2.2 | Public research framework | 27 December 2026**
 
 ## 1. Scope and heritage
 Develop immersive research, engineering, training and operational interfaces for MARS CITY. The program traces its origins to 2010 according to project leadership; software development is documented from 2013. The historical Health Monitor architecture (Mario Tambos, 2014) explicitly envisages biomedical visualization inside virtual environments. The Mars Virtual Systems application portfolio is an additional heritage area to inventory and verify, including legacy Oculus applications.
@@ -29,6 +29,28 @@ Virtual reality, augmented reality, mixed reality, human-machine interfaces, sci
 ## 3. Habitat engineering
 Integrate digital engineering models of exteriors and interiors, floor plans, terrain and immersive walkthroughs. Evaluate compatible 3D asset import, physically based materials, lighting, scale, collision handling and accessible navigation. Support surface, underground, underwater, inflatable and modular habitats. Separate visual realism from validated engineering accuracy.
 
+### Lunar Gravity: immersive lunar greenhouse application
+
+Lunar Gravity is a virtual reality application developed by the programme, featuring an interactive lunar greenhouse. The supplied application images show a virtual cultivation module with layered plant racks, a lunar landscape and an interactive harvesting scene. The environment is suitable as a research and training representation for crop-handling tasks, layout evaluation, human interfaces and procedure rehearsal.
+
+```{figure} assets/technology/immersive-research/lunar-gravity-greenhouse.webp
+:alt: Virtual lunar greenhouse with stacked plant-growth racks and Earth visible through the simulated module
+:width: 88%
+:align: center
+
+**Lunar Gravity.** Original application screenshot: simulated greenhouse interior and lunar environment. Source: Mars Planet Technologies / Mars Virtual Systems project archive.
+```
+
+```{figure} assets/technology/immersive-research/lunar-gravity-harvest.webp
+:alt: Virtual hand holding a strawberry among simulated plant-growth racks
+:width: 88%
+:align: center
+
+**Lunar Gravity.** Original application screenshot: interactive crop-handling scene, illustrating human-machine interaction in a virtual cultivation environment.
+```
+
+These images document the software representation, not a physical greenhouse, experimentally validated plant growth or actual lunar gravity. The related [2020 hydroponic greenhouse VR research](RESEARCH-HERITAGE.md#p10) provides scientific context; it was a Mars-oriented publication and is not asserted to describe this lunar application. See [DOC-10 Space Biology and Agriculture](DOC-10-space-biology-agriculture.md).
+
 ## 4. Mission operations
 Integrate authorized MOCC telemetry, mission timelines, alarms and equipment status with spatial interfaces. Distinguish live, replayed and simulated data. Physical commands require authorization, independent safeguards and clear operator feedback. Immersive interfaces must not replace local emergency controls.
 
@@ -37,6 +59,40 @@ Evaluate simulated rover, UAV and underwater vehicle interfaces, camera views, s
 
 ## 6. Space medicine and human factors
 Investigate workload, spatial orientation, cognitive performance, usability and physiological responses under approved research protocols. Address cybersickness, fatigue, accessibility and privacy. Do not publish identifiable or pseudonymized biomedical data in public repositories.
+
+### Luna VR Experience: immersive partial-gravity research concept
+
+Mars Virtual Systems' Luna VR Experience combines an immersive lunar scene with a tilted terrestrial support platform in a concept for exploring perception, posture and physiological responses relevant to lunar research. The following material consists of a supplied explanatory graphic and an original photograph of the demonstrator in use. The graphic labels potential physiological effects for investigation; it is not a measurement, a validated simulation of lunar gravity or a protocol for human testing. Actual gravitational acceleration remains terrestrial; posture and visual cues are distinct from physical reduced gravity.
+
+```{figure} assets/technology/immersive-research/luna-vr-experience.webp
+:alt: Mars Virtual Systems Luna VR Experience concept graphic showing a tilted support platform and virtual reality headset
+:width: 84%
+:align: center
+
+**Luna VR Experience.** Original explanatory graphic supplied by Mars Planet Technologies; labelled physiological responses are research topics, not measured outcomes.
+```
+
+```{figure} assets/technology/immersive-research/luna-vr-demonstration.webp
+:alt: Demonstration participant wearing a VR headset on an inclined support platform
+:width: 65%
+:align: center
+
+Original photograph of the Luna VR demonstrator. Source: Mars Planet Technologies / Mars Virtual Systems project archive. Participant identity and quantitative test data are not supplied.
+```
+
+Human studies require appropriate oversight, calibrated measurements, consent and documented exposure conditions. See the [space medicine framework](DOC-06-space-medicine-biotechnology.md).
+
+### Motigravity: immersive gait and rehabilitation research
+
+```{figure} assets/technology/immersive-research/motigravity-design.webp
+:alt: Rendering of the Motigravity design
+:width: 100%
+:align: center
+
+Motigravity design representation supplied by the programme; not the exact study apparatus.
+```
+
+Motigravity research links VR and body-weight support to gait-assessment research. The 2020 pilot, 2025 sensor/AI study and 2026 gait-pattern study are discussed, with their limitations and publication links, in [DOC-06 Space Medicine and Biotechnology](DOC-06-space-medicine-biotechnology.md). See also [P03](RESEARCH-HERITAGE.md#p03).
 
 ## 7. Training and education
 Develop reusable scenarios for habitat operations, EVA procedures, equipment inspection, scientific experiments and emergency training. Integrate selected educational scenarios with Mars City Academy. Define learning objectives, assessment criteria and limitations.

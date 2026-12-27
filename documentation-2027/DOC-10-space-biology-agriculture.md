@@ -1,5 +1,5 @@
 # MARS CITY — Space Biology and Agriculture
-**DOC-10 | Revision 2.1 | Public research framework | 26 December 2026**
+**DOC-10 | Revision 2.2 | Public research framework | 27 December 2026**
 
 ## 1. Scope
 Develop destination-independent biological and agricultural research for terrestrial analogs, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. Mars City Academy teaching activities are a prospective knowledge base; detailed materials and reuse permissions require review. Historical biological software and experimental records remain to be inventoried.
@@ -31,6 +31,28 @@ Evaluate hydroponics, aeroponics, substrate cultivation, vertical farming, light
 
 ## 4. Lunar and Martian agriculture
 Use configurable gravity, atmosphere, radiation, thermal and resource profiles. Investigate pressurized greenhouses and protected growth chambers. Regolith simulants require characterization, contaminant assessment and appropriate treatment; Martian perchlorates and lunar dust are relevant hazards. Untreated regolith is not assumed to be agricultural soil. ISRU resource availability and processing remain research assumptions.
+
+### Lunar Gravity: immersive lunar greenhouse application
+
+Lunar Gravity is a virtual reality application developed by the programme, featuring an interactive lunar greenhouse. The supplied application images show a virtual cultivation module with layered plant racks, a lunar landscape and an interactive harvesting scene. The environment is suitable as a research and training representation for crop-handling tasks, layout evaluation, human interfaces and procedure rehearsal.
+
+```{figure} assets/technology/immersive-research/lunar-gravity-greenhouse.webp
+:alt: Virtual lunar greenhouse with stacked plant-growth racks and Earth visible through the simulated module
+:width: 88%
+:align: center
+
+**Lunar Gravity.** Original application screenshot: simulated greenhouse interior and lunar environment. Source: Mars Planet Technologies / Mars Virtual Systems project archive.
+```
+
+```{figure} assets/technology/immersive-research/lunar-gravity-harvest.webp
+:alt: Virtual hand holding a strawberry among simulated plant-growth racks
+:width: 88%
+:align: center
+
+**Lunar Gravity.** Original application screenshot: interactive crop-handling scene, illustrating human-machine interaction in a virtual cultivation environment.
+```
+
+These images document the software representation, not a physical greenhouse, experimentally validated plant growth or actual lunar gravity. The related [2020 hydroponic greenhouse VR research](RESEARCH-HERITAGE.md#p10) provides scientific context; it was a Mars-oriented publication and is not asserted to describe this lunar application. See [DOC-08 Virtual Reality and Human Interfaces](DOC-08-virtual-reality-extended-reality-human-interfaces.md).
 
 ## 5. Microbiology and bioregenerative systems
 Investigate algae, cyanobacteria, microbial nutrient recycling, photobioreactors and biological waste processing. Evaluate carbon, oxygen, water and nutrient balances with DOC-11 ECLSS. Include contamination control, biosafety, food safety and planetary protection. Do not assume complete closure or reliable crew life support from unvalidated biological models.

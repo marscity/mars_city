@@ -23,9 +23,15 @@ The following original technical figures are reproduced unchanged from the publi
 
 - [SMOPS 2022 — Space Medicine Operations, MDRS Crew 245](missions/SMOPS-2022.md): four original photographic records and the historical planning brochure, with links to the official mission reports.
 
-- [BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): five original photographs from the field-test archive of Nadia Maarouf, with the {ref}`2024 design brochure and technical illustrations <bg-suit-analog-garment-design-and-field-testing>`.
+- [BG-Suit — Canada glacier field test, 2025](missions/BG-Suit-Canada-2025.md): five original photographs from the field-test archive depicting analog astronaut Nadia Maarouf, with the {ref}`2024 design brochure and technical illustrations <bg-suit-analog-garment-design-and-field-testing>`.
 
 See the [analog missions archive](missions/README.md) for future additions.
+
+## Published technology and simulation evidence
+
+- [Luna VR Experience and Lunar Gravity](DOC-08-virtual-reality-extended-reality-human-interfaces.md): original concept graphic, demonstrator photograph and virtual lunar greenhouse screenshots from the programme archive.
+- [Motigravity and space-medicine research](DOC-06-space-medicine-biotechnology.md): original design rendering and links to the 2020, 2025 and 2026 published studies.
+- [Lunar Gravity application](DOC-10-space-biology-agriculture.md): virtual cultivation and interactive crop-handling scenes. These are software images, not physical crop experiments.
 
 ## Photographic evidence: acquisition priorities
 

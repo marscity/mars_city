@@ -67,6 +67,10 @@ DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-09 Radiation
 [Community hub](community/README.md).
 Preserve historical attribution and licensing. Engineering models require verification and independent validation before any safety-critical use.
 
+## Quantitative resource models
+
+[ENG-01 — Habitat resource balances](engineering/ENG-01-resource-balances.md) examines the conservation of consumables, oxygen, carbon dioxide, water and optional plant regeneration. The reference includes an exchange diagram, worked synthetic examples and comparison context with the independent SIMOC project.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

@@ -4,15 +4,16 @@
 
 ![Program architecture](assets/diagrams/DOC-01-four-environments.svg)
 
-Welcome to the public 2027 expansion of the MARS CITY scientific and industrial research documentation. The program traces its origins to 2010 according to program leadership; the public software archive documents development from 2013. This edition expands the research scope while preserving original records and contributors.
+MARS CITY develops through successive scientific, engineering and industrial research activities. The programme traces its origins to 2010 according to programme leadership; public software records document development from 2013. The documentation evolves alongside research in terrestrial analog environments, orbit, the Moon and Mars.
 
+- [Engineering models and calculation benchmarks](engineering/README.md)
 - [Program scope](PROGRAM-SCOPE-earth-orbit-moon-mars.md)
 - [Scientific and technological publications](RESEARCH-HERITAGE.md)
 - [Original technical evidence catalogue](EVIDENCE-CATALOGUE.md)
 - [Global analog research community](community/README.md)
 - [Illustrated institutional collaboration brief](COLLABORATION-BRIEF.md)
-- [Historical documentation (Read the Docs)](https://marscity.readthedocs.io/en/latest/)
-- [Historical software archive](https://github.com/mars-planet/mars_city)
+- [Earlier technical documentation (Read the Docs)](https://marscity.readthedocs.io/en/latest/)
+- [Software repository](https://github.com/marscity/mars_city)
 
 ## Public research documents
 
@@ -46,4 +47,4 @@ The public series retains its established identifiers. Restricted materials are 
 
 ## Collaborate
 
-Explore [Mars Planet Technologies](https://marsplanet.org/), [MARS CITY](https://mars-city.org/), [Discovery One](https://www.discovery-one.space/) and the [research community](community/README.md). Historical code license and attribution remain intact.
+Explore [Mars Planet Technologies](https://marsplanet.org/), [MARS CITY](https://mars-city.org/), [Discovery One](https://www.discovery-one.space/) and the [research community](community/README.md).

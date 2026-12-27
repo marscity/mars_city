@@ -46,6 +46,10 @@ Inventory legacy components, define interface contracts, implement simulated tel
 
 Preserve original copyright, licenses and attribution. New proprietary implementations belong in separate private repositories.
 
+## Engineering integration and quantitative interfaces
+
+The [engineering reference series](engineering/README.md) extends the programme's functional architecture with quantitative resource, thermal, radiation, geometry and telemetry studies. [ENG-07 — Model integration and verification](engineering/ENG-07-model-verification.md) defines conceptual exchange quantities and conservation checks. [ENG-02 — Mission control and Tango Controls](engineering/ENG-02-mission-control.md) examines distributed instrumentation, the same functional decomposition as the 2015 MOCC design, and supervised device interfaces.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

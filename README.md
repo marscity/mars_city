@@ -2,15 +2,16 @@
 
 # MARS CITY - Research and Technology Program
 
-MARS CITY is a system-of-systems research programme carried out by **[Mars Planet Technologies](https://www.marsplanet.org/)**, building on the historical software and scientific heritage documented in this repository. It aims to support international collaboration on Earth analog environments, orbital research, the Moon and Mars.
+MARS CITY is a system-of-systems research programme coordinated by **[Mars Planet Technologies](https://www.marsplanet.org/)**. It has developed through successive research, software engineering, simulation and analog field activities and supports international collaboration on Earth analog environments, orbital research, the Moon and Mars.
 
 - **[Current public research documentation](https://marscity.readthedocs.io/projects/research/en/latest/)**
-- [Historical documentation archive](https://marscity.readthedocs.io/en/latest/)
+- [Engineering models and calculation benchmarks](https://marscity.readthedocs.io/projects/research/en/latest/engineering/README.html)
+- [Earlier technical documentation](https://marscity.readthedocs.io/en/latest/)
 - [MARS CITY programme website](https://www.mars-city.org/)
 
 ## Summary
 
-The historical MARS CITY project builds on the Mars Society Mars Analog Research Station (M.A.R.S.) programme and its five principal Mars exploration challenges:
+MARS CITY builds on the Mars Society Mars Analog Research Station (M.A.R.S.) programme and addresses five principal Mars exploration challenges:
 
 - Hypogravity
 - Radiation
@@ -18,7 +19,7 @@ The historical MARS CITY project builds on the Mars Society Mars Analog Research
 - Martian dust
 - Planetary protection (forward and back contamination)
 
-The expanded research programme preserves this scientific heritage while developing additional research areas across Earth, Orbit, Moon and Mars. The historical source code and contributor attribution are retained; the current research documentation is maintained on the `documentation-2027` branch.
+The programme continues to develop across Earth, Orbit, Moon and Mars, linking systems engineering, mission operations, laboratory and analog research, and collaborative technology development.
 
 ## Contribution Guidelines
 
@@ -26,4 +27,4 @@ Please read the **[Contribution and Software Engineering Guidelines](CONTRIBUTIN
 
 [Read the published guidelines and download the PDF](https://marscity.readthedocs.io/projects/research/en/latest/community/CONTRIBUTING.html).
 
-The original historic software license and attribution remain applicable to the material they cover. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE) for applicable repository code licence terms.

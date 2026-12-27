@@ -93,6 +93,10 @@ Preserve historical attribution and licensing. This is a proposed research basel
 
 [A Mars Greenhouse in VR](https://www.youtube.com/watch?v=Zc_yroEN9n4) is a separate Mars greenhouse VR demonstration from the programme, complementing the Lunar Gravity application images. Both provide virtual environments for research and training; neither constitutes a physical cultivation experiment.
 
+## Quantitative agricultural models
+
+[ENG-03 — Space agriculture](engineering/ENG-03-space-agriculture.md) develops relationships for daily light integral, dry biomass estimates, idealized gas exchange, water and energy balances. Its diagram connects biological production to habitat and mission requirements without assuming a validated crop model.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

@@ -73,6 +73,10 @@ Preserve historical documents, copyright, licenses and contributor attribution. 
 
 [Mars Station in VR on Steam](https://www.youtube.com/watch?v=FwyS0zksYo0) illustrates virtual Mars habitat visualization and interaction. See [DOC-08](DOC-08-virtual-reality-extended-reality-human-interfaces.md) for additional immersive applications.
 
+## Engineering calculations and digital-twin research
+
+[ENG-01](engineering/ENG-01-resource-balances.md) develops resource inventory models; [ENG-06](engineering/ENG-06-thermal-energy.md) covers thermal and electrical balances. [ENG-02](engineering/ENG-02-mission-control.md) relates predicted, synthetic and measured quantities to monitoring and Tango-compatible research instrumentation. These models provide a scientific basis for further experiments.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

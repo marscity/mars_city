@@ -70,6 +70,10 @@ ARC-01 heritage and requirements inventory; ARC-02 habitat typology and asset st
 
 [Mars Station in VR on Steam](https://www.youtube.com/watch?v=FwyS0zksYo0) provides a visual reference for the programme’s immersive habitat design and presentation work.
 
+## Quantitative architecture and screening models
+
+[ENG-05 — Space architecture](engineering/ENG-05-space-architecture.md) sets out geometry, material quantities, idealized shell stresses and static loads; [ENG-06 — Thermal and electrical balances](engineering/ENG-06-thermal-energy.md) and [ENG-04 — Radioprotection](engineering/ENG-04-radioprotection.md) describe complementary methods. Illustrative calculation benchmarks support research comparisons, not physical design qualification.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

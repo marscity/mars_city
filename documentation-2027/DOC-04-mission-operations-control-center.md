@@ -3,7 +3,7 @@
 **DOC-04 | Revision 2.1 | Public research framework | 26 December 2026 | References: DOC-01, DOC-02, DOC-03**
 
 ## 1. Purpose and scope
-The MOCC is the proposed operational coordination framework for MARS CITY, connecting human and robotic missions, physical analog facilities, engineering simulations and scientific experiments. It builds on the historical software and design heritage documented from 2013. The program traces its origins to 2010 according to project leadership.
+The MOCC is the proposed operational coordination framework for MARS CITY, connecting human and robotic missions, physical analog facilities, engineering simulations and scientific experiments. It has developed through successive software and design studies documented from 2013. The program traces its origins to 2010 according to project leadership.
 
 ## Earth–Orbit–Moon–Mars application profiles
 
@@ -91,11 +91,23 @@ MOCC-09: validate safety, cybersecurity and reproducibility.
 - [Implementation Documentation](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/MOCC_implementation.rst), Mario Tambos, 2015-06-22.
 - [Historical architecture diagrams](https://github.com/mars-planet/mars_city/blob/master/MOCC/docs/images/).
 
-Original documents, copyright, licensing and contributor attribution shall be preserved. New proprietary implementations shall be managed separately. This document is a public proposed design baseline, not a certification or deployment record.
+This document describes a public research design baseline, not a certification or deployment record.
 
 ## Virtual reality demonstration
 
 [Demo of our Mission Control Room in Virtual Reality](https://www.youtube.com/watch?v=NmrGW4DNg9k) illustrates the programme’s virtual mission control room. The video is a demonstration of the immersive environment, not verification of the full MOCC operational architecture.
+
+## Quantitative operational models and Tango interoperability
+
+The [ENG-02 technical reference](engineering/ENG-02-mission-control.md) develops the five MOCC subsystems into a conceptual relationship with resource predictions, synthetic and experimental telemetry, and supervised instrument access. It also examines where Tango Controls could remain useful in habitat and agricultural facilities, controlled radiation and structural experiments, and robotics in analog mines.
+
+![MOCC five-subsystem development](assets/diagrams/ENG-02-mocc.svg)
+
+*Functional evolution of the 2015 MOCC architecture. Commands to physical systems remain subject to authorization and independent local safeguards.*
+
+![Candidate Tango Controls instrumentation architecture](assets/diagrams/ENG-02-tango.svg)
+
+*Proposed interoperability path; device middleware and dashboards are distinct from safety control. See [ENG-02](engineering/ENG-02-mission-control.md) for boundaries and verification.*
 
 ## Selected scientific heritage
 

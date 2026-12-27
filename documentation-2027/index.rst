@@ -5,17 +5,17 @@ MARS CITY — Research and Technology Program
 
 MARS CITY connects research, engineering and industrial collaboration in
 human space exploration. Its origins date to 2010, and the Italian Mars Society's
-public software archive documents development from 2013. The 2027 programme
-expands this foundation to address terrestrial analog environments, orbital
-platforms, lunar infrastructure and future Martian settlements.
+public software archive documents development from 2013. The programme continues to develop through research in terrestrial analog
+environments, orbital platforms, lunar infrastructure and future Martian
+settlements.
 
 .. image:: assets/diagrams/DOC-01-four-environments.svg
    :alt: Four application environments: Earth, Orbit, Moon and Mars
 
-The documentation brings together scientific publications, historical technical
-records and proposed research directions. The original software documentation
+The documentation brings together scientific publications, technical records, engineering calculation methods
+and developing research directions. The original software documentation
 remains available in the
-`historical archive <https://marscity.readthedocs.io/en/latest/>`_.
+`earlier technical documentation <https://marscity.readthedocs.io/en/latest/>`_.
 
 Research and collaboration
 --------------------------
@@ -24,6 +24,7 @@ Universities, research centres, analog mission operators and industry are
 invited to explore the programme's research areas and identify opportunities
 for joint projects, experiments and technology development.
 
+- :doc:`Engineering models and calculation benchmarks <engineering/README>`
 - :doc:`Scientific publications and research heritage <RESEARCH-HERITAGE>`
 - :doc:`Scientific and industrial collaboration brief <COLLABORATION-BRIEF>`
 - :doc:`Global analog research community and contributions <community/README>`
@@ -69,6 +70,19 @@ Technical documentation
    DOC-09 — Radioprotection and radiobiology <DOC-09-space-radiation-protection-radiobiology>
    DOC-10 — Space biology and agriculture <DOC-10-space-biology-agriculture>
    DOC-11 — Environmental control and life support <DOC-11-environmental-control-life-support-systems>
+
+.. toctree::
+   :maxdepth: 1
+   :caption: Engineering models and calculations
+
+   Engineering reference series <engineering/README>
+   ENG-01 — Habitat resource balances <engineering/ENG-01-resource-balances>
+   ENG-02 — Mission control and Tango Controls <engineering/ENG-02-mission-control>
+   ENG-03 — Space agriculture <engineering/ENG-03-space-agriculture>
+   ENG-04 — Space radioprotection <engineering/ENG-04-radioprotection>
+   ENG-05 — Space architecture and structural screening <engineering/ENG-05-space-architecture>
+   ENG-06 — Thermal and energy balances <engineering/ENG-06-thermal-energy>
+   ENG-07 — Model integration and verification <engineering/ENG-07-model-verification>
 
 .. toctree::
    :maxdepth: 1

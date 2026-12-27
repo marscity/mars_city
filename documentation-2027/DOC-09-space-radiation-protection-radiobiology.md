@@ -71,6 +71,10 @@ DOC-04 MOCC; DOC-05 Habitat Engineering; DOC-06 Space Medicine; DOC-14 ISRU; DOC
 [Community hub](community/README.md).
 Preserve historical attribution and licensing. This is a proposed research baseline, not a validated radiation protection system or flight qualification record.
 
+## Quantitative radioprotection reference
+
+[ENG-04 — Space radioprotection](engineering/ENG-04-radioprotection.md) sets out areal density, material mass and compatible exposure accounting, with a diagram separating geometry, an independent transport assessment and mission-level bookkeeping. It includes synthetic arithmetic examples and explicitly distinguishes shielding mass from calculated dose.
+
 ## Selected scientific heritage
 
 These references connect the research area to the programme’s scientific literature. The [research register](RESEARCH-HERITAGE.md) records the source and bibliographic status of each entry. Relevance does not establish implementation, qualification or endorsement.

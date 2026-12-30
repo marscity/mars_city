@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore orbital space stations and microgravity technology research, including payload pathways, space medicine, biotechnology, manufacturing and habitat engineering."
+    "property=og:title": "MARS CITY — Orbital Space Stations and Microgravity Technologies"
+    "property=og:description": "Explore orbital space stations and microgravity technology research, including payload pathways, space medicine, biotechnology, manufacturing and habitat engineering."
+---
+
 # MARS CITY — Orbital Space Stations and Microgravity Technologies
 **DOC-25 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore orbital space stations and microgravity technology research, including payload pathways, space medicine, biotechnology, manufacturing and habitat engineering.
+
+Related research: [Space medicine and biotechnology (DOC-06)](DOC-06-space-medicine-biotechnology.md); [Space telecommunications and connectivity (DOC-20)](DOC-20-space-telecommunications-connectivity.md).
 
 ## 1. Vision and scope
 Expand the multidisciplinary program initiated in 2010 to Earth, Orbit, Moon and Mars. Develop research methods, engineering tools, payload concepts and interoperable technologies for crewed and uncrewed orbital platforms, commercial stations and cislunar infrastructure. No station ownership, flight access or provider partnership is claimed.

@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore environmental control and life support systems (ECLSS), including air, water, waste, resource balances, bioregenerative loops and habitat monitoring research."
+    "property=og:title": "MARS CITY — Environmental Control and Life Support Systems (ECLSS)"
+    "property=og:description": "Explore environmental control and life support systems (ECLSS), including air, water, waste, resource balances, bioregenerative loops and habitat monitoring research."
+---
+
 # MARS CITY — Environmental Control and Life Support Systems (ECLSS)
 **DOC-11 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore environmental control and life support systems (ECLSS), including air, water, waste, resource balances, bioregenerative loops and habitat monitoring research.
+
+Related research: [Habitat resource balances (ENG-01)](engineering/ENG-01-resource-balances.md); [Thermal and energy balances (ENG-06)](engineering/ENG-06-thermal-energy.md).
 
 ## 1. Scope
 Develop destination-independent habitat life-support engineering for terrestrial analogs, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. Historical ECLSS-specific software and experimental records require inventory. This document defines a proposed research baseline, not a qualified life-support system.

@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space robotics and autonomous unmanned systems for analog missions, underground experiments and planetary exploration, including rovers, drones and mission telemetry."
+    "property=og:title": "MARS CITY — Robotics, Autonomous and Unmanned Systems"
+    "property=og:description": "Explore space robotics and autonomous unmanned systems for analog missions, underground experiments and planetary exploration, including rovers, drones and mission telemetry."
+---
+
 # MARS CITY — Robotics, Autonomous and Unmanned Systems
 **DOC-07 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore space robotics and autonomous unmanned systems for analog missions, underground experiments and planetary exploration, including rovers, drones and mission telemetry.
+
+Related research: [Space mining and in-situ resource utilization (ISRU) (DOC-14)](DOC-14-isru-space-mining-industrial-technologies.md); [Terrestrial space analog facilities (DOC-15)](DOC-15-terrestrial-analog-facilities-experimental-validation.md).
 
 ## 1. Scope and heritage
 Develop a civil scientific and industrial robotics research framework for planetary exploration and terrestrial analog missions. The historical MOCC design (2015) identifies rovers as composite actors and observers and defines resources, telemetry, commands and mission planning. Historical robotics implementations require further inventory and verification. The program traces its origins to 2010 according to project leadership; software development is documented from 2013.

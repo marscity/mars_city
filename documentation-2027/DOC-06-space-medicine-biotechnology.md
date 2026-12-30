@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space medicine and biotechnology research: crew health monitoring, space physiology, radiation, telemedicine, countermeasures and biomedical digital twins."
+    "property=og:title": "MARS CITY — Space Medicine and Space Biotechnology"
+    "property=og:description": "Explore space medicine and biotechnology research: crew health monitoring, space physiology, radiation, telemedicine, countermeasures and biomedical digital twins."
+---
+
 # MARS CITY — Space Medicine and Space Biotechnology
 **DOC-06 | Revision 2.2 | Public research framework | 27 December 2026**
+
+**Research focus.** Explore space medicine and biotechnology research: crew health monitoring, space physiology, radiation, telemedicine, countermeasures and biomedical digital twins.
+
+Related research: [Space radiation protection and radiobiology (DOC-09)](DOC-09-space-radiation-protection-radiobiology.md); [Orbital space stations and microgravity (DOC-25)](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 1. Scope and heritage
 The program traces its origins to 2010 according to project leadership; software development is documented from 2013. The [Health Monitor architecture](https://github.com/mars-planet/mars_city/blob/master/servers/health_monitor/doc/sad.rst), Mario Tambos, created 18 May 2014 and updated 20 August 2014, describes crew health monitoring, EVA suit telemetry, a Tango data collector, database, overview and detailed GUI, VR visualization and Raspberry Pi-compatible suit simulation. It identifies ECG, EEG, accelerometry and heart rate in its development plan. These are documented design and development records, not evidence of clinical validation.

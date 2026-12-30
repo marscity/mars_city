@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore opportunities and proposed methods for scientific and industrial collaboration in space research, universities, analog facilities and technology development."
+    "property=og:title": "MARS CITY — Scientific and Industrial Collaborations"
+    "property=og:description": "Explore opportunities and proposed methods for scientific and industrial collaboration in space research, universities, analog facilities and technology development."
+---
+
 # MARS CITY — Scientific and Industrial Collaborations
 **DOC-17 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore opportunities and proposed methods for scientific and industrial collaboration in space research, universities, analog facilities and technology development.
+
+Related research: [Global space analog research and open science (DOC-24)](DOC-24-global-space-analog-research-network-open-science.md); [Technology transfer and industrial applications (DOC-16)](DOC-16-technology-transfer-industrial-applications.md).
 
 ## 1. Purpose and heritage
 Establish an international collaboration framework for the MARS CITY research initiative, whose origins date to 2010 and historical software records to 2013. Preserve Italian Mars Society historical attribution and distinguish Mars Planet Technologies industrial development. Historical evidence and rights require verification.

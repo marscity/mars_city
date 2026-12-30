@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "First-order habitat resource balance calculations for oxygen, carbon dioxide, water and bioregenerative life support, with synthetic examples and verification limits."
+    "property=og:title": "ENG-01 — Habitat resource balances and bioregenerative life support"
+    "property=og:description": "First-order habitat resource balance calculations for oxygen, carbon dioxide, water and bioregenerative life support, with synthetic examples and verification limits."
+---
+
 # ENG-01 — Habitat resource balances and bioregenerative life support
 
 **Public engineering reference | Related: DOC-11, DOC-05, DOC-04**
+
+**Research focus.** First-order habitat resource balance calculations for oxygen, carbon dioxide, water and bioregenerative life support, with synthetic examples and verification limits.
+
+Related research: [Environmental control and life support (ECLSS) (DOC-11)](../DOC-11-environmental-control-life-support-systems.md); [Space agriculture calculations (ENG-03)](ENG-03-space-agriculture.md).
 
 ## 1. Research connection
 

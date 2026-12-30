@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore terrestrial space analog facilities and experimental validation: facility classification, analog fidelity, mission protocols, underground research and data sharing."
+    "property=og:title": "MARS CITY — Terrestrial Analog Facilities and Experimental Validation"
+    "property=og:description": "Explore terrestrial space analog facilities and experimental validation: facility classification, analog fidelity, mission protocols, underground research and data sharing."
+---
+
 # MARS CITY — Terrestrial Analog Facilities and Experimental Validation
 **DOC-15 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore terrestrial space analog facilities and experimental validation: facility classification, analog fidelity, mission protocols, underground research and data sharing.
+
+Related research: [Global space analog research and open science (DOC-24)](DOC-24-global-space-analog-research-network-open-science.md); [Multidisciplinary model verification (ENG-07)](engineering/ENG-07-model-verification.md).
 
 ## 1. Scope and heritage
 Establish a common research framework for terrestrial analog facilities, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. Support independent lunar collaborations and terrestrial technology transfer. Historical facility records and experimental results require inventory and attribution.

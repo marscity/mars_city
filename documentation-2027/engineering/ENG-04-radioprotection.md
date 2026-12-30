@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Introductory space radiation shielding calculations for material areal density and exposure accounting; distinguish arithmetic examples from validated radiation transport."
+    "property=og:title": "ENG-04 — Space radioprotection: materials and exposure accounting"
+    "property=og:description": "Introductory space radiation shielding calculations for material areal density and exposure accounting; distinguish arithmetic examples from validated radiation transport."
+---
+
 # ENG-04 — Space radioprotection: materials and exposure accounting
 
 **Public engineering reference | Related: DOC-09, DOC-21**
+
+**Research focus.** Introductory space radiation shielding calculations for material areal density and exposure accounting; distinguish arithmetic examples from validated radiation transport.
+
+Related research: [Space radiation protection and radiobiology (DOC-09)](../DOC-09-space-radiation-protection-radiobiology.md); [Habitat structural screening (ENG-05)](ENG-05-space-architecture.md).
 
 ## 1. Research connection
 

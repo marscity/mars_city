@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space radiation protection and radiobiology research, including GCR and solar particles, lunar and Martian shielding, dosimetry, transport models and biological effects."
+    "property=og:title": "MARS CITY — Space Radiation Protection and Radiobiology"
+    "property=og:description": "Explore space radiation protection and radiobiology research, including GCR and solar particles, lunar and Martian shielding, dosimetry, transport models and biological effects."
+---
+
 # MARS CITY — Space Radiation Protection and Radiobiology
 **DOC-09 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore space radiation protection and radiobiology research, including GCR and solar particles, lunar and Martian shielding, dosimetry, transport models and biological effects.
+
+Related research: [Radiation shielding and exposure accounting (ENG-04)](engineering/ENG-04-radioprotection.md); [Space suits and EVA systems (DOC-22)](DOC-22-space-suits-eva-systems-development.md).
 
 ## 1. Scope
 Develop destination-independent radiation research, engineering and operational capabilities for Earth, Orbit, Moon and Mars, supporting near-term lunar collaboration and the long-term mars-city.org vision. Mars City Academy Space Radiobiology and Space Radioprotection teaching materials are a proposed knowledge base; their detailed content and reuse permissions require review. Historical radiation-related software remains to be inventoried.

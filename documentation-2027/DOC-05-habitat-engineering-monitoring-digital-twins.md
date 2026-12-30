@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Explore habitat engineering and digital twin research for Earth, orbit, Moon and Mars, linking environmental monitoring, engineering models, alarms and mission operations."
+    "property=og:title": "MARS CITY — Habitat Engineering, Monitoring and Digital Twins"
+    "property=og:description": "Explore habitat engineering and digital twin research for Earth, orbit, Moon and Mars, linking environmental monitoring, engineering models, alarms and mission operations."
+---
+
 # MARS CITY — Habitat Engineering, Monitoring and Digital Twins
 
 **DOC-05 | Revision 2.1 | Public research framework | 26 December 2026 | References: DOC-01 to DOC-04**
+
+**Research focus.** Explore habitat engineering and digital twin research for Earth, orbit, Moon and Mars, linking environmental monitoring, engineering models, alarms and mission operations.
+
+Related research: [Habitat resource balances (ENG-01)](engineering/ENG-01-resource-balances.md); [Thermal and energy balances (ENG-06)](engineering/ENG-06-thermal-energy.md).
 
 ## 1. Purpose
 Define the proposed integrated habitat engineering and monitoring architecture connecting physical analog facilities, simulation, digital engineering tools and mission operations. The program traces its origins to 2010 according to project leadership; software development is documented from 2013.

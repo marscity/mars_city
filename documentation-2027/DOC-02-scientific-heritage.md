@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Trace MARS CITY's documented scientific and software heritage, including crew health monitoring, habitat telemetry, mission control architecture and historical design records."
+    "property=og:title": "Scientific and Technological Heritage"
+    "property=og:description": "Trace MARS CITY's documented scientific and software heritage, including crew health monitoring, habitat telemetry, mission control architecture and historical design records."
+---
+
 # Scientific and Technological Heritage
 
 **DOC-02 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Trace MARS CITY's documented scientific and software heritage, including crew health monitoring, habitat telemetry, mission control architecture and historical design records.
+
+Related research: [Space systems engineering architecture (DOC-03)](DOC-03-system-architecture.md); [Mission operations control centre (MOCC) (DOC-04)](DOC-04-mission-operations-control-center.md).
 
 The historical archive documents software development from 2013 and includes health monitoring architecture (2014), mission operations and habitat monitoring architecture (2015). The program's origins date to 2010 according to project leadership. The initial development phase was interrupted in 2014 according to that account; the archive also contains subsequent documentation from 2015–2017. This chronology is distinct from the expanding scientific and industrial research portfolio.
 

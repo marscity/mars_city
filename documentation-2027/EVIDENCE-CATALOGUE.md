@@ -1,3 +1,11 @@
+---
+myst:
+  html_meta:
+    description: "Explore the MARS CITY historical technical evidence catalogue, which links original software architecture, mission records, photographs and documented design heritage."
+    "property=og:title": "Historical technical evidence catalogue"
+    "property=og:description": "Explore the MARS CITY historical technical evidence catalogue, which links original software architecture, mission records, photographs and documented design heritage."
+---
+
 # Historical technical evidence catalogue
 
 The following original technical figures are reproduced unchanged from the public historic GitHub archive. Their accompanying historical design documents identify their authors. The repository's [historical license](https://github.com/mars-planet/mars_city/blob/master/LICENSE) and any specific asset rights remain applicable. Reproductions are documentary evidence of archived design work; they are not current prototypes, test results or flight qualification. Mission photographs are catalogued separately below.

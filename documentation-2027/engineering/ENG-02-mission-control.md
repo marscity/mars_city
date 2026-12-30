@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Engineering reference for mission control and telemetry: time-series comparison, synthetic observations, Tango Controls and model verification workflows."
+    "property=og:title": "ENG-02 — Mission control, telemetry and Tango Controls"
+    "property=og:description": "Engineering reference for mission control and telemetry: time-series comparison, synthetic observations, Tango Controls and model verification workflows."
+---
+
 # ENG-02 — Mission control, telemetry and Tango Controls
 
 **Public engineering reference | Related: DOC-03, DOC-04, DOC-05**
+
+**Research focus.** Engineering reference for mission control and telemetry: time-series comparison, synthetic observations, Tango Controls and model verification workflows.
+
+Related research: [Mission operations control centre (MOCC) (DOC-04)](../DOC-04-mission-operations-control-center.md); [Multidisciplinary model verification (ENG-07)](ENG-07-model-verification.md).
 
 ## 1. From functional architecture to operational research
 

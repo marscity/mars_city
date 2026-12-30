@@ -1,3 +1,11 @@
+---
+myst:
+  html_meta:
+    description: "Explore the MARS CITY scientific publication and research heritage register, with bibliographic records, DOI references, conference contributions and historical evidence."
+    "property=og:title": "MARS CITY — Scientific Publications and Research Heritage"
+    "property=og:description": "Explore the MARS CITY scientific publication and research heritage register, with bibliographic records, DOI references, conference contributions and historical evidence."
+---
+
 # MARS CITY — Scientific Publications and Research Heritage
 
 **Bibliographic register | Revision 2.2 | 27 December 2026**

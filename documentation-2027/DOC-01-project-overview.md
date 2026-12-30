@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Explore the MARS CITY research and technology programme: terrestrial space analogs, orbital research, lunar habitats, Mars exploration and multidisciplinary engineering collaboration."
+    "property=og:title": "MARS CITY — Project Overview and Development Vision"
+    "property=og:description": "Explore the MARS CITY research and technology programme: terrestrial space analogs, orbital research, lunar habitats, Mars exploration and multidisciplinary engineering collaboration."
+---
+
 # MARS CITY — Project Overview and Development Vision
 
 **DOC-01 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore the MARS CITY research and technology programme: terrestrial space analogs, orbital research, lunar habitats, Mars exploration and multidisciplinary engineering collaboration.
+
+Related research: [Space systems engineering architecture (DOC-03)](DOC-03-system-architecture.md); [Research and development roadmap (DOC-19)](DOC-19-research-development-roadmap.md).
 
 **From Earth to Orbit, the Moon and Mars**
 

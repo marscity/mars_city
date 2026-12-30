@@ -1,6 +1,11 @@
 MARS CITY — Research and Technology Program
 ===========================================
 
+.. meta::
+   :description: MARS CITY is a public space research and engineering portal covering terrestrial analogs, orbital stations, lunar and Martian habitats, mission operations and life sciences.
+   :property=og:title: MARS CITY — Space Exploration Research and Engineering
+   :property=og:description: MARS CITY is a public space research and engineering portal covering terrestrial analogs, orbital stations, lunar and Martian habitats, mission operations and life sciences.
+
 **From Earth to Orbit, the Moon and Mars**
 
 MARS CITY connects research, engineering and industrial collaboration in
@@ -13,7 +18,7 @@ settlements.
    :alt: Four application environments: Earth, Orbit, Moon and Mars
 
 The documentation brings together scientific publications, technical records, engineering calculation methods
-and developing research directions. The original software documentation
+and developing research directions. The goal is to build an international reference portal for research and engineering applied to space exploration. Researchers can explore space architecture and habitat design, mission operations, digital twins, robotics, life support, space medicine, radiation protection, space agriculture, ISRU, telecommunications and orbital microgravity research. Public engineering references include synthetic calculation benchmarks and clearly identify their limitations. The original software documentation
 remains available in the
 `earlier technical documentation <https://marscity.readthedocs.io/en/latest/>`_.
 

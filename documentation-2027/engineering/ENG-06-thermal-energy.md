@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Conceptual habitat thermal and electrical energy balance calculations for conduction, heating and cooling, generation and battery storage, with synthetic examples."
+    "property=og:title": "ENG-06 — Thermal and electrical energy balances"
+    "property=og:description": "Conceptual habitat thermal and electrical energy balance calculations for conduction, heating and cooling, generation and battery storage, with synthetic examples."
+---
+
 # ENG-06 — Thermal and electrical energy balances
 
 **Public engineering reference | Related: DOC-05, DOC-21, DOC-11**
+
+**Research focus.** Conceptual habitat thermal and electrical energy balance calculations for conduction, heating and cooling, generation and battery storage, with synthetic examples.
+
+Related research: [Habitat engineering and digital twins (DOC-05)](../DOC-05-habitat-engineering-monitoring-digital-twins.md); [Habitat resource balances (ENG-01)](ENG-01-resource-balances.md).
 
 ## 1. Research connection
 

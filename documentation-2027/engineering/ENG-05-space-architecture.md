@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Preliminary space habitat architecture calculations for geometry, material quantities and ideal thin-shell screening, with synthetic benchmarks and explicit limitations."
+    "property=og:title": "ENG-05 — Space architecture and structural screening"
+    "property=og:description": "Preliminary space habitat architecture calculations for geometry, material quantities and ideal thin-shell screening, with synthetic benchmarks and explicit limitations."
+---
+
 # ENG-05 — Space architecture and structural screening
 
 **Public engineering reference | Related: DOC-21, DOC-05, DOC-09**
+
+**Research focus.** Preliminary space habitat architecture calculations for geometry, material quantities and ideal thin-shell screening, with synthetic benchmarks and explicit limitations.
+
+Related research: [Space architecture and habitat design (DOC-21)](../DOC-21-space-architecture-habitat-design.md); [Thermal and energy balances (ENG-06)](ENG-06-thermal-energy.md).
 
 ## 1. Research connection
 

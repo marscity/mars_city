@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space technology transfer and industrial applications, from terrestrial engineering and environmental monitoring to research services, education and validation."
+    "property=og:title": "MARS CITY — Technology Transfer and Industrial Applications"
+    "property=og:description": "Explore space technology transfer and industrial applications, from terrestrial engineering and environmental monitoring to research services, education and validation."
+---
+
 # MARS CITY — Technology Transfer and Industrial Applications
 **DOC-16 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore space technology transfer and industrial applications, from terrestrial engineering and environmental monitoring to research services, education and validation.
+
+Related research: [Scientific and industrial collaboration (DOC-17)](DOC-17-scientific-industrial-collaborations.md); [Research and development roadmap (DOC-19)](DOC-19-research-development-roadmap.md).
 
 ## 1. Scope and heritage
 Connect the MARS CITY research program, whose origins date to 2010 and whose historical software records date to 2013, with terrestrial innovation, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. Preserve Italian Mars Society historical attribution and distinguish Mars Planet Technologies industrial development. Historical ownership and implementation records require verification.

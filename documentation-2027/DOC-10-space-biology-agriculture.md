@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space biology and controlled-environment agriculture research for Earth, orbit, Moon and Mars: plant growth, greenhouses, microbiology and bioregenerative systems."
+    "property=og:title": "MARS CITY — Space Biology and Agriculture"
+    "property=og:description": "Explore space biology and controlled-environment agriculture research for Earth, orbit, Moon and Mars: plant growth, greenhouses, microbiology and bioregenerative systems."
+---
+
 # MARS CITY — Space Biology and Agriculture
 **DOC-10 | Revision 2.2 | Public research framework | 27 December 2026**
+
+**Research focus.** Explore space biology and controlled-environment agriculture research for Earth, orbit, Moon and Mars: plant growth, greenhouses, microbiology and bioregenerative systems.
+
+Related research: [Space agriculture calculations (ENG-03)](engineering/ENG-03-space-agriculture.md); [Environmental control and life support (ECLSS) (DOC-11)](DOC-11-environmental-control-life-support-systems.md).
 
 ## 1. Scope
 Develop destination-independent biological and agricultural research for terrestrial analogs, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. Mars City Academy teaching activities are a prospective knowledge base; detailed materials and reuse permissions require review. Historical biological software and experimental records remain to be inventoried.

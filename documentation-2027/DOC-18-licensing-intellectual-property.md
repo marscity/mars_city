@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore the MARS CITY framework for open research, historical software attribution, licensing, intellectual property, data governance and publication review."
+    "property=og:title": "MARS CITY — Licensing and Intellectual Property"
+    "property=og:description": "Explore the MARS CITY framework for open research, historical software attribution, licensing, intellectual property, data governance and publication review."
+---
+
 # MARS CITY — Licensing and Intellectual Property
 **DOC-18 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore the MARS CITY framework for open research, historical software attribution, licensing, intellectual property, data governance and publication review.
+
+Related research: [Scientific and industrial collaboration (DOC-17)](DOC-17-scientific-industrial-collaborations.md); [Global space analog research and open science (DOC-24)](DOC-24-global-space-analog-research-network-open-science.md).
 
 ## 1. Purpose
 Enable open scientific collaboration while protecting legitimate intellectual property and preserving historical attribution. This proposed framework is not a legal determination or a blanket license.

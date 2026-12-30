@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore the MARS CITY research and development roadmap: work packages, cross-domain dependencies, validation milestones and technology maturity across four environments."
+    "property=og:title": "MARS CITY — Research and Development Roadmap"
+    "property=og:description": "Explore the MARS CITY research and development roadmap: work packages, cross-domain dependencies, validation milestones and technology maturity across four environments."
+---
+
 # MARS CITY — Research and Development Roadmap
 **DOC-19 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore the MARS CITY research and development roadmap: work packages, cross-domain dependencies, validation milestones and technology maturity across four environments.
+
+Related research: [Space systems engineering architecture (DOC-03)](DOC-03-system-architecture.md); [Multidisciplinary model verification (ENG-07)](engineering/ENG-07-model-verification.md).
 
 ## 1. Purpose and heritage
 Integrate the research program originating in 2010, historical software records from 2013, and new Earth, Orbit, Moon and Mars research. Preserve Italian Mars Society attribution and distinguish Mars Planet Technologies industrial development. See [Research Heritage](RESEARCH-HERITAGE.md). The supplied bibliography supports thematic continuity, not verified technology readiness or ownership.

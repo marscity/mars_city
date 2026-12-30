@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "A public engineering reference for multidisciplinary habitat model integration, conservation checks, data exchange, verification cases and experimental testing."
+    "property=og:title": "ENG-07 — Multidisciplinary model integration and verification"
+    "property=og:description": "A public engineering reference for multidisciplinary habitat model integration, conservation checks, data exchange, verification cases and experimental testing."
+---
+
 # ENG-07 — Multidisciplinary model integration and verification
 
 **Public engineering reference | Related: DOC-03, DOC-04, DOC-05, DOC-15**
+
+**Research focus.** A public engineering reference for multidisciplinary habitat model integration, conservation checks, data exchange, verification cases and experimental testing.
+
+Related research: [Space systems engineering architecture (DOC-03)](../DOC-03-system-architecture.md); [Terrestrial space analog facilities (DOC-15)](../DOC-15-terrestrial-analog-facilities-experimental-validation.md).
 
 ## 1. Integrating the disciplines
 

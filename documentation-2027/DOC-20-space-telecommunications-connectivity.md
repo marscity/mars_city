@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space telecommunications research, including delay-tolerant networking (DTN), satellite and relay systems, RF and optical links, and remote habitat networks."
+    "property=og:title": "MARS CITY — Space Telecommunications and Connectivity"
+    "property=og:description": "Explore space telecommunications research, including delay-tolerant networking (DTN), satellite and relay systems, RF and optical links, and remote habitat networks."
+---
+
 # MARS CITY — Space Telecommunications and Connectivity
 **DOC-20 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore space telecommunications research, including delay-tolerant networking (DTN), satellite and relay systems, RF and optical links, and remote habitat networks.
+
+Related research: [Mission operations control centre (MOCC) (DOC-04)](DOC-04-mission-operations-control-center.md); [Orbital space stations and microgravity (DOC-25)](DOC-25-orbital-space-stations-microgravity-technologies.md).
 
 ## 1. Scope and scientific heritage
 Expand the research program initiated in 2010 with communication methodologies for terrestrial analogs, near-term lunar exploration and long-term Mars missions. The supplied research register includes Monaco and Del Mastro, Deep Space Learning — Disruption Tolerant Networking (DTN) for Interplanetary Communities of Practices, IAC 2019. This establishes thematic continuity; full-text findings and historical implementation require verification. Preserve historical Italian Mars Society attribution and distinguish new industrial development.

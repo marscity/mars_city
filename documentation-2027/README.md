@@ -1,3 +1,11 @@
+---
+myst:
+  html_meta:
+    description: "Explore the public MARS CITY research portal, its document register, engineering methods and collaboration opportunities across Earth, orbit, the Moon and Mars."
+    "property=og:title": "MARS CITY — Research and Technology Program"
+    "property=og:description": "Explore the public MARS CITY research portal, its document register, engineering methods and collaboration opportunities across Earth, orbit, the Moon and Mars."
+---
+
 # MARS CITY — Research and Technology Program
 
 **From Earth to Orbit, the Moon and Mars**

@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore artificial intelligence research for space systems: mission planning, engineering decision support, robotics, scientific agents, edge AI and verification."
+    "property=og:title": "MARS CITY — Artificial Intelligence and Autonomous Systems"
+    "property=og:description": "Explore artificial intelligence research for space systems: mission planning, engineering decision support, robotics, scientific agents, edge AI and verification."
+---
+
 # MARS CITY — Artificial Intelligence and Autonomous Systems
 **DOC-12 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore artificial intelligence research for space systems: mission planning, engineering decision support, robotics, scientific agents, edge AI and verification.
+
+Related research: [Mission operations control centre (MOCC) (DOC-04)](DOC-04-mission-operations-control-center.md); [Space robotics and autonomous systems (DOC-07)](DOC-07-robotics-autonomous-unmanned-systems.md).
 
 ## 1. Scope and heritage
 Develop destination-independent AI capabilities for terrestrial analog research, near-term lunar collaboration and the long-term Mars settlement vision at mars-city.org. The historical MOCC design (Mario Tambos, 2015) proposed AI assistants for planning feasibility, resource assessment, anomaly detection and corrective actions. Historical implementation status requires verification. The proposed MARS CITY Intelligence Framework extends these concepts across scientific and engineering domains.

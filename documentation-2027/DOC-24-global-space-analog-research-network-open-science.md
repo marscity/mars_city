@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore a proposed global space analog research network, shared experimental methods, facility registries, open science and cross-disciplinary collaboration."
+    "property=og:title": "MARS CITY — Global Space Analog Research Network and Open Science"
+    "property=og:description": "Explore a proposed global space analog research network, shared experimental methods, facility registries, open science and cross-disciplinary collaboration."
+---
+
 # MARS CITY — Global Space Analog Research Network and Open Science
 **DOC-24 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore a proposed global space analog research network, shared experimental methods, facility registries, open science and cross-disciplinary collaboration.
+
+Related research: [Terrestrial space analog facilities (DOC-15)](DOC-15-terrestrial-analog-facilities-experimental-validation.md); [Scientific and industrial collaboration (DOC-17)](DOC-17-scientific-industrial-collaborations.md).
 
 ## 1. Vision and heritage
 Expand the research program initiated in 2010 into a proposed international collaborative infrastructure linking terrestrial analogs, orbital research and future lunar and Martian applications. The supplied research register records analog mission participation, SMOPS organization, a 2019 GNF on Martian and Lunar Analogues, and publications on analog mission risk, Kupol Mine and Antarctic human factors. Verify original records and attribution. No external membership is assumed.

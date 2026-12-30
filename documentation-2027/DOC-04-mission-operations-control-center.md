@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Explore mission operations control centre (MOCC) research for space analogs and planetary missions: planning, operations, resources, telemetry, commands and verification."
+    "property=og:title": "MARS CITY — Mission Operations Control Center (MOCC)"
+    "property=og:description": "Explore mission operations control centre (MOCC) research for space analogs and planetary missions: planning, operations, resources, telemetry, commands and verification."
+---
+
 # MARS CITY — Mission Operations Control Center (MOCC)
 
 **DOC-04 | Revision 2.1 | Public research framework | 26 December 2026 | References: DOC-01, DOC-02, DOC-03**
+
+**Research focus.** Explore mission operations control centre (MOCC) research for space analogs and planetary missions: planning, operations, resources, telemetry, commands and verification.
+
+Related research: [Mission control, telemetry and Tango Controls (ENG-02)](engineering/ENG-02-mission-control.md); [Space telecommunications and connectivity (DOC-20)](DOC-20-space-telecommunications-connectivity.md).
 
 ## 1. Purpose and scope
 The MOCC is the proposed operational coordination framework for MARS CITY, connecting human and robotic missions, physical analog facilities, engineering simulations and scientific experiments. It has developed through successive software and design studies documented from 2013. The program traces its origins to 2010 according to project leadership.

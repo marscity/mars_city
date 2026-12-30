@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space architecture and lunar, Martian and orbital habitat design: functional layouts, structures, shielding, environmental systems, ISRU and digital engineering."
+    "property=og:title": "MARS CITY — Space Architecture and Habitat Design"
+    "property=og:description": "Explore space architecture and lunar, Martian and orbital habitat design: functional layouts, structures, shielding, environmental systems, ISRU and digital engineering."
+---
+
 # MARS CITY — Space Architecture and Habitat Design
 **DOC-21 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore space architecture and lunar, Martian and orbital habitat design: functional layouts, structures, shielding, environmental systems, ISRU and digital engineering.
+
+Related research: [Habitat structural screening (ENG-05)](engineering/ENG-05-space-architecture.md); [Space radiation protection and radiobiology (DOC-09)](DOC-09-space-radiation-protection-radiobiology.md).
 
 ## 1. Purpose and scientific heritage
 Expand the multidisciplinary program initiated in 2010 toward integrated habitat architecture and engineering for terrestrial analogs, near-term lunar exploration and long-term Mars settlement. Relevant supplied research includes Moon-Mars Habitability and Safety Requirements and Virtual Reality as a Test System (IAASS 2017), Virtual Reality to Simulate an Inflatable Modular Hydroponics Greenhouse on Mars (ASME 2020), The Kupol Mine (IAC 2017), and Terrestrial Education and Marine Structural Design (2025). These are thematic references; full-text findings and bibliographic details require verification. Preserve historical Italian Mars Society attribution and distinguish new industrial development.

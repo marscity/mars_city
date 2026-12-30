@@ -1,3 +1,11 @@
+---
+myst:
+  html_meta:
+    description: "Explore MARS CITY's scientific and industrial collaboration brief for universities, research centres, space analog operators and companies across Earth, orbit, Moon and Mars."
+    "property=og:title": "MARS CITY"
+    "property=og:description": "Explore MARS CITY's scientific and industrial collaboration brief for universities, research centres, space analog operators and companies across Earth, orbit, Moon and Mars."
+---
+
 # MARS CITY
 ## From Earth to Orbit, the Moon and Mars
 

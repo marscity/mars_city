@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "Explore a proposed systems engineering architecture for space analogs and habitats, with mission operations, telemetry interfaces, engineering models and staged verification."
+    "property=og:title": "MARS CITY — DOC-03 System Architecture"
+    "property=og:description": "Explore a proposed systems engineering architecture for space analogs and habitats, with mission operations, telemetry interfaces, engineering models and staged verification."
+---
+
 # MARS CITY — DOC-03 System Architecture
 
 **DOC-03 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore a proposed systems engineering architecture for space analogs and habitats, with mission operations, telemetry interfaces, engineering models and staged verification.
+
+Related research: [Mission operations control centre (MOCC) (DOC-04)](DOC-04-mission-operations-control-center.md); [Multidisciplinary model verification (ENG-07)](engineering/ENG-07-model-verification.md).
 
 Proposed architecture, not a deployed system.
 

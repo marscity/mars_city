@@ -1,6 +1,18 @@
+---
+myst:
+  html_meta:
+    description: "First-order space agriculture calculations for photosynthetic lighting, biomass productivity, gas exchange, energy and water, with a synthetic arithmetic example."
+    "property=og:title": "ENG-03 — Space agriculture and controlled-environment systems"
+    "property=og:description": "First-order space agriculture calculations for photosynthetic lighting, biomass productivity, gas exchange, energy and water, with a synthetic arithmetic example."
+---
+
 # ENG-03 — Space agriculture and controlled-environment systems
 
 **Public engineering reference | Related: DOC-10, DOC-11**
+
+**Research focus.** First-order space agriculture calculations for photosynthetic lighting, biomass productivity, gas exchange, energy and water, with a synthetic arithmetic example.
+
+Related research: [Space biology and agriculture (DOC-10)](../DOC-10-space-biology-agriculture.md); [Habitat resource balances (ENG-01)](ENG-01-resource-balances.md).
 
 ## 1. Research connection
 

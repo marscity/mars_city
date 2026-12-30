@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space suits and extravehicular activity (EVA) research: BG-Suit analog heritage, wearable monitoring, human factors, materials, mobility and validation."
+    "property=og:title": "MARS CITY — Space Suits and EVA Systems Development"
+    "property=og:description": "Explore space suits and extravehicular activity (EVA) research: BG-Suit analog heritage, wearable monitoring, human factors, materials, mobility and validation."
+---
+
 # MARS CITY — Space Suits and EVA Systems Development
 **DOC-22 | Revision 2.3 | Public research framework | 27 December 2026**
+
+**Research focus.** Explore space suits and extravehicular activity (EVA) research: BG-Suit analog heritage, wearable monitoring, human factors, materials, mobility and validation.
+
+Related research: [Space medicine and biotechnology (DOC-06)](DOC-06-space-medicine-biotechnology.md); [Space radiation protection and radiobiology (DOC-09)](DOC-09-space-radiation-protection-radiobiology.md).
 
 ## 1. Scope and heritage
 Expand the multidisciplinary research program initiated in 2010 through analog suit development, wearable systems and future EVA research for Earth, Orbit, Moon and Mars. BG-Suit provides an analog technology heritage, not evidence of a flight-qualified pressure suit. The supplied research register records OeWF analog mission participation in 2015 and AMADEE participation in 2018, SMOPS organization in 2022, Wearable Prototype for Space and Industrial Applications (Sintec Summer School, June 2022), and BG-Suit zero-G flight testing with University of Houston and Aurelia in 2024. Verify original test records, roles, configurations and results; do not assume BG-Suit was used in every mission. Preserve contributor attribution and applicable rights.

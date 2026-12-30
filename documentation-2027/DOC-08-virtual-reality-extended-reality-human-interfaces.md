@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore virtual reality and extended reality (XR) for space habitat design, scientific experiments, human factors, partial-gravity research and mission training."
+    "property=og:title": "MARS CITY — Virtual Reality, Extended Reality and Human Interfaces"
+    "property=og:description": "Explore virtual reality and extended reality (XR) for space habitat design, scientific experiments, human factors, partial-gravity research and mission training."
+---
+
 # MARS CITY — Virtual Reality, Extended Reality and Human Interfaces
 **DOC-08 | Revision 2.2 | Public research framework | 27 December 2026**
+
+**Research focus.** Explore virtual reality and extended reality (XR) for space habitat design, scientific experiments, human factors, partial-gravity research and mission training.
+
+Related research: [Space architecture and habitat design (DOC-21)](DOC-21-space-architecture-habitat-design.md); [Space medicine and biotechnology (DOC-06)](DOC-06-space-medicine-biotechnology.md).
 
 ## 1. Scope and heritage
 Develop immersive research, engineering, training and operational interfaces for MARS CITY. The program traces its origins to 2010 according to project leadership; software development is documented from 2013. The historical Health Monitor architecture (Mario Tambos, 2014) explicitly envisages biomedical visualization inside virtual environments. The Mars Virtual Systems application portfolio is an additional heritage area to inventory and verify, including legacy Oculus applications.

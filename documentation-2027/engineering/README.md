@@ -1,3 +1,11 @@
+---
+myst:
+  html_meta:
+    description: "Public space engineering calculation references and synthetic benchmarks for habitat resources, mission control, agriculture, radiation, structures, thermal energy and model verification."
+    "property=og:title": "Engineering models and calculation benchmarks"
+    "property=og:description": "Public space engineering calculation references and synthetic benchmarks for habitat resources, mission control, agriculture, radiation, structures, thermal energy and model verification."
+---
+
 # Engineering models and calculation benchmarks
 
 **MARS CITY | Engineering reference series | Public research methods**

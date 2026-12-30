@@ -1,5 +1,17 @@
+---
+myst:
+  html_meta:
+    description: "Explore space mining and in-situ resource utilization (ISRU): planetary geology, prospecting, excavation, resource processing, construction and terrestrial analog validation."
+    "property=og:title": "MARS CITY — ISRU, Space Mining and Industrial Technologies"
+    "property=og:description": "Explore space mining and in-situ resource utilization (ISRU): planetary geology, prospecting, excavation, resource processing, construction and terrestrial analog validation."
+---
+
 # MARS CITY — ISRU, Space Mining and Industrial Technologies
 **DOC-14 | Revision 2.1 | Public research framework | 26 December 2026**
+
+**Research focus.** Explore space mining and in-situ resource utilization (ISRU): planetary geology, prospecting, excavation, resource processing, construction and terrestrial analog validation.
+
+Related research: [Space robotics and autonomous systems (DOC-07)](DOC-07-robotics-autonomous-unmanned-systems.md); [Terrestrial space analog facilities (DOC-15)](DOC-15-terrestrial-analog-facilities-experimental-validation.md).
 
 ## 1. Scope and heritage
 Develop destination-independent research and industrial technologies for terrestrial validation, near-term lunar exploration and the long-term Mars settlement vision at mars-city.org. In-situ resource utilization (ISRU) is a distinct research domain connecting geology, robotics, engineering, energy, manufacturing and habitat sustainability. Historical mining-related software and research records require inventory. No operational extraterrestrial mining capability is claimed.

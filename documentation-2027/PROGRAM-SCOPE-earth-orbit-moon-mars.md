@@ -1,3 +1,11 @@
+---
+myst:
+  html_meta:
+    description: "Explore MARS CITY's four complementary research environments: terrestrial space analogs, orbital research, lunar exploration and Martian habitats."
+    "property=og:title": "MARS CITY — From Earth to Orbit, the Moon and Mars"
+    "property=og:description": "Explore MARS CITY's four complementary research environments: terrestrial space analogs, orbital research, lunar exploration and Martian habitats."
+---
+
 # MARS CITY — From Earth to Orbit, the Moon and Mars
 
 Public program scope | Revision 2.0 draft

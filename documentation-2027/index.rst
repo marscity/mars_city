@@ -2,6 +2,7 @@ MARS CITY — Research and Technology Program
 ===========================================
 
 .. meta::
+   :google-site-verification: VR7oKdzW_pijS6RqmtUtyne6T5y3rS4W7cbAcLSlPec
    :description: MARS CITY is a public space research and engineering portal covering terrestrial analogs, orbital stations, lunar and Martian habitats, mission operations and life sciences.
    :property=og:title: MARS CITY — Space Exploration Research and Engineering
    :property=og:description: MARS CITY is a public space research and engineering portal covering terrestrial analogs, orbital stations, lunar and Martian habitats, mission operations and life sciences.
